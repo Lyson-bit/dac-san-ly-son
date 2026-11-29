@@ -1,0 +1,118 @@
+{
+    "cap_nhat":  "2026-11-29T14:44:13",
+    "so_tap":  2,
+    "tap":  [
+                {
+                    "tap":  1,
+                    "unit":  1,
+                    "chu_de":  "Giao tiếp 1",
+                    "tieu_de":  "Minh xin làm thêm ở quán cà phê",
+                    "ngay":  "2026-11-29",
+                    "giay":  163,
+                    "video":  "tep_tap_001_fd8743f2.mp4",
+                    "bia":  "tep_tap_001_fd8743f2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Additional",
+                                   "ipa":  "/əˈdɪʃ.ən.əl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "thêm, bổ sung",
+                                   "vd_en":  "I need additional time.",
+                                   "vd_vn":  "Tôi cần thêm thời gian."
+                               },
+                               {
+                                   "tu":  "Admit",
+                                   "ipa":  "/ədˈmɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "thừa nhận",
+                                   "vd_en":  "He admits his mistake.",
+                                   "vd_vn":  "Anh ấy thừa nhận lỗi của mình."
+                               },
+                               {
+                                   "tu":  "Agree",
+                                   "ipa":  "/əˈɡriː/",
+                                   "loai":  "verb",
+                                   "nghia":  "đồng ý",
+                                   "vd_en":  "I agree with you.",
+                                   "vd_vn":  "Mình đồng ý với bạn."
+                               },
+                               {
+                                   "tu":  "Announce",
+                                   "ipa":  "/əˈnaʊns/",
+                                   "loai":  "verb",
+                                   "nghia":  "thông báo",
+                                   "vd_en":  "They announce the winner today.",
+                                   "vd_vn":  "Họ thông báo người thắng cuộc hôm nay."
+                               },
+                               {
+                                   "tu":  "Apologize",
+                                   "ipa":  "/əˈpɑː.lə.dʒaɪz/",
+                                   "loai":  "verb",
+                                   "nghia":  "xin lỗi",
+                                   "vd_en":  "I apologize for being late.",
+                                   "vd_vn":  "Tôi xin lỗi vì đến muộn."
+                               },
+                               {
+                                   "tu":  "Approve",
+                                   "ipa":  "/əˈpruːv/",
+                                   "loai":  "verb",
+                                   "nghia":  "chấp thuận, duyệt",
+                                   "vd_en":  "My boss approved the plan.",
+                                   "vd_vn":  "Sếp đã duyệt kế hoạch."
+                               }
+                           ]
+                },
+                {
+                    "tap":  2,
+                    "unit":  1,
+                    "chu_de":  "Giao tiếp 1",
+                    "tieu_de":  "Ngày đầu đi phát tờ quảng cáo",
+                    "ngay":  "2026-11-29",
+                    "giay":  137,
+                    "video":  "tep_tap_002_08552fec.mp4",
+                    "bia":  "tep_tap_002_08552fec.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Argue",
+                                   "ipa":  "/ˈɑːrɡ.juː/",
+                                   "loai":  "verb",
+                                   "nghia":  "tranh cãi, tranh luận",
+                                   "vd_en":  "They often argue about money.",
+                                   "vd_vn":  "Họ hay cãi nhau về tiền."
+                               },
+                               {
+                                   "tu":  "Blame",
+                                   "ipa":  "/bleɪm/",
+                                   "loai":  "verb",
+                                   "nghia":  "đổ lỗi, trách",
+                                   "vd_en":  "Don\u0027t blame me!",
+                                   "vd_vn":  "Đừng đổ lỗi cho tôi!"
+                               },
+                               {
+                                   "tu":  "Brief",
+                                   "ipa":  "/briːf/",
+                                   "loai":  "verb",
+                                   "nghia":  "tóm tắt, dặn ngắn gọn",
+                                   "vd_en":  "The boss briefed the team.",
+                                   "vd_vn":  "Sếp dặn ngắn gọn công việc cho nhóm."
+                               },
+                               {
+                                   "tu":  "Brochure",
+                                   "ipa":  "/broʊˈʃʊr/",
+                                   "loai":  "noun",
+                                   "nghia":  "tờ quảng cáo, sách mỏng",
+                                   "vd_en":  "Please take a brochure.",
+                                   "vd_vn":  "Mời bạn lấy một tờ quảng cáo."
+                               },
+                               {
+                                   "tu":  "Certain",
+                                   "ipa":  "/ˈsɝː.tən/",
+                                   "loai":  "adjective",
+                                   "nghia":  "chắc chắn",
+                                   "vd_en":  "I am certain he will come.",
+                                   "vd_vn":  "Tôi chắc chắn anh ấy sẽ đến."
+                               }
+                           ]
+                }
+            ]
+}
