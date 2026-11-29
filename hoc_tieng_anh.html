@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<!-- (trang web Lý Sơn) v1.92: Học tiếng Anh cùng Tép – danh sách tập đọc từ videos/el/danh_sach.json (skill /el tự cập nhật mỗi tập mới, không phải sửa trang này).
+<!-- (trang web Lý Sơn) v1.92: Học tiếng Anh cùng Đạt (v1.93 đổi tên từ "cùng Tép") – danh sách tập đọc từ videos/el/danh_sach.json (skill /el tự cập nhật mỗi tập mới, không phải sửa trang này).
      CSP: chỉ chạy mã của chính trang, phông Google; video, ảnh, dữ liệu cùng nguồn. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
-<title>Học tiếng Anh cùng Tép – Đặc Sản Lý Sơn</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev https://script.google.com https://script.googleusercontent.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Học tiếng Anh cùng Đạt – Đặc Sản Lý Sơn</title>
 <meta name="description" content="Mỗi ngày một tập phim ngắn: Minh và Lan ở quán cà phê, chêm từ tiếng Anh mới, Tép ôn lại có phiên âm. Trên trang Đặc Sản Lý Sơn Quê Tôi.">
 <meta name="theme-color" content="#0D6B72">
 <link rel="icon" href="icons/logo-v2-32.png">
@@ -69,6 +69,33 @@ a{color:var(--sea)}
 .like .so{font-variant-numeric:tabular-nums;opacity:.9}
 .card .c-tim{color:#E0475B;font-weight:700;margin-left:4px}
 @media (prefers-reduced-motion:reduce){.like.nay{animation:none}}
+/* Góp ý cuối mỗi tập (v1.93) – dùng chung Sheet "Phan hoi Ly Son", nội dung gắn mã "[EL NNN]", người bán duyệt mới hiện */
+.gy{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.gy.nhay{animation:gyNhay 1.6s ease}
+@keyframes gyNhay{0%,100%{box-shadow:0 0 0 0 transparent}30%{box-shadow:0 0 0 4px var(--sea-soft)}}
+.gy h3{margin:0;font:700 1.08rem var(--f-display)}
+.gy .gy-sub{margin:2px 0 10px;color:var(--muted);font-size:.84rem}
+.gy-list{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px}
+.gy-list li{border-left:3px solid var(--sea-soft);padding:2px 0 2px 10px;font-size:.9rem}
+.gy-list li b{font-weight:600}
+.gy-list li .tg{margin-left:6px;font-size:.72rem;font-weight:600;color:var(--gold)}
+.gy-list li .ng{margin-left:6px;font-size:.74rem;color:var(--muted)}
+.gy-list li p{margin:2px 0 0}
+.gy-list li .tl{color:var(--sea);font-size:.86rem}
+.gy-list .gy-empty{border:0;padding:0;color:var(--muted)}
+.gy form{display:grid;gap:8px}
+.gy-loai{display:flex;gap:6px;flex-wrap:wrap}
+.gy-loai label{display:inline-flex;align-items:center;gap:4px;padding:4px 11px;border-radius:999px;border:1.5px solid var(--line);font-size:.84rem;font-weight:600;cursor:pointer}
+.gy-loai input{accent-color:var(--sea);margin:0}
+.gy-loai label:has(input:checked){border-color:var(--sea);color:var(--sea);background:var(--sea-soft)}
+.gy input[type=text],.gy textarea{width:100%;padding:9px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);font:500 .92rem var(--f-body)}
+.gy textarea{min-height:78px;resize:vertical}
+.gy input[type=text]:focus,.gy textarea:focus{outline:none;border-color:var(--sea)}
+.gy .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.gy-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.gy-msg{font-size:.84rem;color:var(--muted)}
+.gy-msg.ok{color:var(--sea)}.gy-msg.warn{color:#C8591A}
+.gy-note{font-size:.76rem;color:var(--muted);margin:0}
 /* Bảng từ */
 .words{margin-top:16px;display:grid;gap:10px}
 .w{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:grid;grid-template-columns:1fr auto;gap:2px 10px}
@@ -125,8 +152,8 @@ details.so summary{cursor:pointer;font-weight:700}
 </header>
 <main class="wrap">
   <section class="intro">
-    <h1>Học tiếng Anh <span style="display:inline;white-space:nowrap">cùng Tép 🧄</span></h1>
-    <p>Mỗi ngày một tập phim ngắn: Minh, chàng trai quê Lý Sơn, và Lan ở quán cà phê. Câu chuyện chêm vài từ tiếng Anh mới, đọc hai lần có phiên âm. Sau đó Tép (tép tỏi đội nón lá) ôn lại từng từ và tóm tắt cuối bài.</p>
+    <h1>Học tiếng Anh <span style="display:inline;white-space:nowrap">cùng Đạt 🧄</span></h1>
+    <p>Mỗi ngày một tập phim ngắn: Minh, chàng trai quê Lý Sơn, và Lan ở quán cà phê. Câu chuyện chêm từ tiếng Anh mới, mỗi từ đọc hai lần có phiên âm, rồi ôn lại từng từ và tóm tắt cuối bài. Xem xong, bạn góp ý ngay dưới mỗi tập nhé!</p>
     <div class="chips" id="chips"></div>
   </section>
   <div id="app"><p class="load">Đang tải danh sách tập…</p></div>
@@ -145,11 +172,13 @@ details.so summary{cursor:pointer;font-weight:700}
     app.innerHTML='';
     var tongTu=D.reduce(function(a,t){return a+t.tu.length;},0);
     chips.innerHTML='';
-    [['🎬',D.length+' tập'],['📚',tongTu+' từ'],['⏱️','~2 phút / tập']].forEach(function(c){var s=el('span','chip');s.textContent=c[0]+' '+c[1];chips.appendChild(s);});
+    [['🎬',D.length+' tập'],['📚',tongTu+' từ'],['⏱️','~'+Math.max(1,Math.round(D.reduce(function(a,t){return a+(t.giay||0);},0)/D.length/60))+' phút / tập']].forEach(function(c){var s=el('span','chip');s.textContent=c[0]+' '+c[1];chips.appendChild(s);});
     if(!D.length){app.appendChild(el('p','load','Tập đầu tiên sắp lên sóng, bạn quay lại sau nhé!'));return;}
     /* khu xem */
     var st=el('section','stage');st.setAttribute('aria-label','Xem tập');
     var pl=el('div','player');vid=document.createElement('video');vid.controls=true;vid.playsInline=true;vid.setAttribute('playsinline','');vid.preload='metadata';pl.appendChild(vid);
+    /* xem hết video → mời góp ý: cuộn tới khung góp ý của tập, nháy viền */
+    vid.addEventListener('ended',function(){var g=document.getElementById('gopy');if(!g)return;g.scrollIntoView({block:'center',behavior:'smooth'});g.classList.remove('nhay');void g.offsetWidth;g.classList.add('nhay');});
     var info=el('div','ep');info.id='ep';var wk=el('div','ep-w');wk.id='epw';st.appendChild(pl);st.appendChild(info);st.appendChild(wk);app.appendChild(st);
     /* danh sách tập */
     var ls=el('section','list');ls.setAttribute('aria-label','Danh sách tập');
@@ -199,7 +228,7 @@ details.so summary{cursor:pointer;font-weight:700}
       c.appendChild(el('div','nghia',w.nghia));
       if(w.vd_en){var v=el('div','vd');var it=el('i',null,w.vd_en);v.appendChild(it);v.appendChild(document.createTextNode(' – '+w.vd_vn));c.appendChild(v);}
       ws.appendChild(c);});
-    var wk=document.getElementById('epw');wk.innerHTML='';wk.appendChild(ws);
+    var wk=document.getElementById('epw');wk.innerHTML='';wk.appendChild(ws);wk.appendChild(gopY(t.tap));
     if(history.replaceState)history.replaceState(null,'','#tap-'+t.tap);
     if(window._veList)window._veList();
     if(cuon)document.querySelector('.stage').scrollIntoView({block:'start',behavior:'smooth'});
@@ -223,6 +252,58 @@ details.so summary{cursor:pointer;font-weight:700}
       if(window._veList)window._veList();});
   }
   window._daThich=daThich;
+  /* Góp ý cuối mỗi tập (v1.93, anh yêu cầu 29/11): dùng lại Apps Script phản hồi của trang chủ (Sheet "Phan hoi Ly Son"), KHÔNG cần sửa Apps Script.
+     Nội dung gửi có tiền tố "[EL NNN] " để người bán biết góp ý tập nào khi bấm Duyệt phản hồi; chỉ góp ý trạng thái "Hiện" mới lên đây.
+     Lọc như trang chủ: chặn link, số điện thoại, email, từ tục, ký tự lặp; mỗi máy 1 phút / lần; ô bẫy chống máy gửi tự động. Không thu SĐT/email. */
+  var FB='https://script.google.com/macros/s/AKfycbxN0X-1PKAEUcX-4rcvX5NXQHZFIDGVuq65uXf5TnnG8fu8y6ibJYhVhT8HYYNNEc1S/exec',GY=null,gyCho=[];
+  var LBG={khen:'Khen',gopy:'Góp ý',hoi:'Hỏi'};
+  var TUC=['địt','đụ','đéo','lồn','buồi','cặc','đĩ','đm','đmm','dm','dmm','vcl','vkl','clm','cc','óc chó','mẹ mày','con chó','thằng chó','ngu như'];
+  function locGY(s){var t=' '+String(s).toLowerCase().replace(/[.,!?;:()"'\n\r\t]/g,' ')+' ';
+    if(/https?:|www\.|\b[a-z0-9-]+\.(com|vn|net|org|info|xyz|top|io|me|link|shop)\b/i.test(s))return 'có đường link';
+    if(/(\d[\s.\-]?){8,}/.test(s))return 'có số điện thoại';if(/\S+@\S+\.\S+/.test(s))return 'có email';
+    for(var i=0;i<TUC.length;i++)if(t.indexOf(' '+TUC[i]+' ')>=0)return 'có từ ngữ chưa phù hợp';
+    if(/(.)\1{6,}/.test(s))return 'có ký tự lặp quá nhiều';return '';}
+  function maTap(n){return '[EL '+pad(n)+']';}
+  function taiGY(cb){if(GY){cb(GY);return;}gyCho.push(cb);if(gyCho.length>1)return;
+    var xong=function(a){GY=a;var c=gyCho;gyCho=[];c.forEach(function(f){f(a);});};
+    if(!window.fetch){xong([]);return;}
+    fetch(FB+'?action=list&x='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){xong(((j&&j.items)||[]).filter(function(x){return /^\[EL \d{3}\]/.test(x.nd||'');}));}).catch(function(){xong(null);});}
+  function gopY(n){
+    var bx=el('section','gy');bx.id='gopy';bx.setAttribute('aria-label','Góp ý cho tập '+pad(n));
+    bx.appendChild(el('h3',null,'💬 Góp ý cho tập '+pad(n)));
+    bx.appendChild(el('p','gy-sub','Bạn thấy tập này thế nào? Khen, góp ý hay hỏi từ nào chưa rõ, Đạt đọc hết và trả lời.'));
+    var ul=el('ul','gy-list');ul.appendChild(el('li','gy-empty','Đang tải góp ý…'));bx.appendChild(ul);
+    taiGY(function(a){ul.innerHTML='';
+      if(a===null){ul.appendChild(el('li','gy-empty','Chưa tải được góp ý (mạng yếu). Bạn vẫn gửi góp ý được nhé.'));return;}
+      var m=maTap(n),c=a.filter(function(x){return x.nd.indexOf(m)===0;});
+      if(!c.length){ul.appendChild(el('li','gy-empty','Chưa có góp ý nào cho tập này. Bạn là người đầu tiên nhé!'));return;}
+      c.forEach(function(x){var li=el('li');li.appendChild(el('b',null,x.ten||'Khách'));li.appendChild(el('span','tg',LBG[x.loai]||'Góp ý'));if(x.t)li.appendChild(el('span','ng',x.t));
+        li.appendChild(el('p',null,x.nd.slice(m.length).trim()));if(x.tl)li.appendChild(el('p','tl','Đạt trả lời: '+x.tl));ul.appendChild(li);});});
+    var f=document.createElement('form');f.noValidate=true;var id='g'+n;
+    var lo=el('div','gy-loai');lo.setAttribute('role','radiogroup');lo.setAttribute('aria-label','Loại góp ý');
+    [['khen','👍 Khen'],['gopy','💡 Góp ý'],['hoi','❓ Hỏi']].forEach(function(o,k){var lb=el('label');var r=document.createElement('input');r.type='radio';r.name=id+'l';r.value=o[0];if(k===1)r.checked=true;lb.appendChild(r);lb.appendChild(document.createTextNode(o[1]));lo.appendChild(lb);});
+    f.appendChild(lo);
+    var ten=document.createElement('input');ten.type='text';ten.maxLength=40;ten.placeholder='Tên của bạn (có thể để trống)';ten.setAttribute('aria-label','Tên của bạn');ten.autocomplete='nickname';f.appendChild(ten);
+    var nd=document.createElement('textarea');nd.maxLength=480;nd.placeholder='Viết góp ý cho tập '+pad(n)+'…';nd.setAttribute('aria-label','Nội dung góp ý');f.appendChild(nd);
+    var hp=document.createElement('input');hp.type='text';hp.className='hp';hp.tabIndex=-1;hp.autocomplete='off';hp.setAttribute('aria-hidden','true');f.appendChild(hp);
+    var row=el('div','gy-row');var gui=el('button','btn solid','Gửi góp ý');gui.type='submit';var ms=el('span','gy-msg');ms.setAttribute('role','status');row.appendChild(gui);row.appendChild(ms);f.appendChild(row);
+    f.appendChild(el('p','gy-note','Góp ý hiện sau khi người bán duyệt. Không ghi số điện thoại, email hay đường link. Đặt hàng, hỏi giá: nhắn Zalo 0363 594 167.'));
+    function bao(t,k){ms.textContent=t;ms.className='gy-msg'+(k?' '+k:'');}
+    f.addEventListener('submit',function(e){e.preventDefault();
+      var tn=ten.value.trim().slice(0,40),noi=nd.value.trim().slice(0,480),l=(f.querySelector('input[type=radio]:checked')||{}).value||'gopy';
+      if(hp.value){bao('Cảm ơn bạn!','ok');return;}
+      if(noi.length<5){bao('Bạn viết thêm vài chữ giúp nhé (ít nhất 5 ký tự).','warn');return;}
+      var ly=locGY(tn+' '+noi);if(ly){bao('Góp ý '+ly+', bạn sửa lại giúp nhé.','warn');return;}
+      var last=0;try{last=+localStorage.getItem('lsd_fb_t')||0;}catch(x){}
+      if(Date.now()-last<60000){bao('Bạn vừa gửi xong, đợi 1 phút rồi gửi tiếp nhé.','warn');return;}
+      var body=JSON.stringify({ten:tn,loai:l,nd:maTap(n)+' '+noi,web:''});gui.disabled=true;bao('Đang gửi…');
+      function xong(){gui.disabled=false;try{localStorage.setItem('lsd_fb_t',String(Date.now()));}catch(x){}nd.value='';bao('Cảm ơn bạn! Góp ý sẽ hiện sau khi người bán duyệt.','ok');}
+      function hong(t){gui.disabled=false;bao(t||'Chưa gửi được (mạng yếu). Bạn bấm gửi lại giúp nhé.','warn');}
+      fetch(FB,{method:'POST',body:body}).then(function(r){return r.text();}).then(function(t){t=String(t||'').trim();
+        if(t==='ok')xong();else if(t==='loc')hong('Góp ý có nội dung bị lọc tự động (link, số điện thoại hoặc từ ngữ chưa phù hợp), bạn sửa lại giúp nhé.');else if(t==='trung')hong('Góp ý này đã gửi rồi, cảm ơn bạn!');else if(t==='ban')hong('Đang có nhiều góp ý cùng lúc, bạn thử lại sau ít phút nhé.');else hong();
+      }).catch(function(){fetch(FB,{method:'POST',mode:'no-cors',body:body}).then(xong,function(){hong();});});});
+    bx.appendChild(f);return bx;
+  }
   fetch('videos/el/danh_sach.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
     D=(j.tap||[]).filter(function(t){return t&&t.video&&t.tu;}).sort(function(a,b){return a.tap-b.tap;});render();
   }).catch(function(){app.innerHTML='';app.appendChild(el('p','load','Chưa tải được danh sách tập. Bạn kiểm tra mạng rồi tải lại trang nhé.'));});

@@ -1075,14 +1075,16 @@ footer.ft-bien>.wrap{position:relative;z-index:1}
 }
 /* v1.89: giữ sẵn chỗ dòng thời tiết ở đầu trang (trước ẩn rồi hiện khi có số → đầu trang cao thêm, nội dung nhảy xuống) */
 .wx[hidden]{display:inline-flex;visibility:hidden}
-/* v1.92: nút "🧄 Học tiếng Anh cùng Tép" (trang hoc_tieng_anh.html) – máy tính: nằm nổi trong khoảng trống bên trái cụm Sản phẩm/Đặt hàng
-   (position:absolute → không đẩy đầu trang cao thêm); điện thoại: dòng đầu cụm link cột phải (a.th-el) */
-nav{position:relative}
-nav a.nav-el{position:absolute;left:calc((100% - 330px)/2);bottom:2px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:4px;padding:5px 14px;border-radius:999px;background:var(--sea-soft);color:var(--sea);font-size:.86rem;font-weight:600;white-space:nowrap;border:1px solid transparent}
-nav a.nav-el:hover{border-color:var(--sea);color:var(--sea)}
+/* v1.93: "🧄 Học tiếng Anh cùng Đạt" (anh đổi tên từ "cùng Tép"; trang hoc_tieng_anh.html) – anh yêu cầu gọn, đúng thứ tự: nằm trong cụm link bên phải,
+   đầu hàng "📘 Hướng dẫn app · 🎬 Hành trình 3D", cùng cỡ chữ/canh dòng với các link khác, chỉ nhấn màu biển; màn hẹp thì tự xuống dòng (flex-wrap).
+   Điện thoại: dòng đầu cụm link cột phải (a.th-el) */
+nav a.nav-race.nav-el{color:var(--sea);font-weight:600}
+nav a.nav-race.nav-el:hover{text-decoration:underline;text-underline-offset:3px}
+/* anh chốt 29/11: hàng dưới cùng gom các mục giải trí 1 hàng: 🧩 Xếp hình · Xếp hạng thuyền đua · 🧄 Học tiếng Anh cùng Đạt.
+   Màn hẹp không đủ chỗ: Học tiếng Anh xuống 1 dòng riêng ngay dưới (grid → cụm link không bị đẩy xuống hàng mới) */
+.nav-pair.nav-pair-el{flex-wrap:wrap;row-gap:3px;column-gap:12px}
+@media (max-width:880px){.nav-pair.nav-pair-el{display:grid;grid-template-columns:auto auto;justify-content:end;column-gap:14px;row-gap:3px}.nav-pair-el a.nav-el{grid-column:1/-1;justify-self:end}}
 a.th-race.th-el{color:var(--sea);font-weight:600}
-@media (max-width:860px){nav a.nav-el{position:static;transform:none;align-self:flex-start;font-size:.8rem;padding:3px 11px}}   /* máy tính bảng: không còn khoảng trống → nằm trong hàng như mục khác */
-@media (max-width:640px){nav a.nav-el{display:none}}
 /* v1.90: hộp xem ảnh lớn cho lưới ảnh (ảnh gốc nguyên chất lượng trong images/hanh_trinh/lon/) */
 .ck-lb{position:fixed;inset:0;z-index:2147483000;background:#060b0c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:6px;touch-action:pan-y}
 .ck-lb[hidden]{display:none}
@@ -1130,7 +1132,7 @@ a.th-race.th-el{color:var(--sea);font-weight:600}
         <div class="th" role="group" aria-label="Chọn nền trang"><button type="button" data-th="light" aria-pressed="false"><i aria-hidden="true"></i>Sáng</button><button type="button" data-th="dark" aria-pressed="false"><i aria-hidden="true"></i>Tối</button></div>
         <span class="hd-clock" title="Giờ Lý Sơn (giờ Việt Nam)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><time id="hdClock"></time></span>
       </div>
-      <span class="th-links"><a class="th-race th-el" href="hoc_tieng_anh.html">🧄 Học tiếng Anh cùng Tép</a><a class="th-race" href="#thuyen-dua">Xếp hạng thuyền đua</a><span class="th-pair"><a class="th-race" href="#huong-dan-app">📘 Hướng dẫn app</a><a class="th-race" href="#hanh-trinh-3d">🎬 Hành trình 3D</a><a class="th-race" href="xep_hinh.html">🧩 Xếp hình thời 8x</a></span></span>
+      <span class="th-links"><a class="th-race" href="#thuyen-dua">Xếp hạng thuyền đua</a><span class="th-pair"><a class="th-race" href="#huong-dan-app">📘 Hướng dẫn app</a><a class="th-race" href="#hanh-trinh-3d">🎬 Hành trình 3D</a><a class="th-race" href="xep_hinh.html">🧩 Xếp hình thời 8x</a><a class="th-race th-el" href="hoc_tieng_anh.html">🧄 Học tiếng Anh cùng Đạt</a></span></span>
     </div>
     <nav aria-label="Mục lục">
       <a href="#toi-co-don">Tỏi cô đơn</a>
@@ -1139,8 +1141,7 @@ a.th-race.th-el{color:var(--sea);font-weight:600}
       <a href="#du-lich">Du lịch</a>
       <a href="#nhac">Nghe nhạc</a>
       <a href="#hoi-dap">Hỏi đáp</a>
-      <a class="nav-el" href="hoc_tieng_anh.html">🧄 Học tiếng Anh cùng Tép</a>
-      <span class="nav-end"><span class="nav-end-top"><a class="nav-sp" href="#san-pham">Sản phẩm</a><a class="cta-link" href="#dat-hang">Đặt hàng</a></span><span class="nav-pair"><a class="nav-race" href="#huong-dan-app">📘 Hướng dẫn app</a><a class="nav-race" href="#hanh-trinh-3d">🎬 Hành trình 3D</a></span><span class="nav-pair"><a class="nav-race" href="xep_hinh.html">🧩 Xếp hình thời 8x</a><a class="nav-race" href="#thuyen-dua">Xếp hạng thuyền đua</a></span></span>
+      <span class="nav-end"><span class="nav-end-top"><a class="nav-sp" href="#san-pham">Sản phẩm</a><a class="cta-link" href="#dat-hang">Đặt hàng</a></span><span class="nav-pair"><a class="nav-race" href="#huong-dan-app">📘 Hướng dẫn app</a><a class="nav-race" href="#hanh-trinh-3d">🎬 Hành trình 3D</a></span><span class="nav-pair nav-pair-el"><a class="nav-race" href="xep_hinh.html">🧩 Xếp hình thời 8x</a><a class="nav-race" href="#thuyen-dua">Xếp hạng thuyền đua</a><a class="nav-race nav-el" href="hoc_tieng_anh.html">🧄 Học tiếng Anh cùng Đạt</a></span></span>
     </nav>
   </div>
   <div class="wx-panel" id="wxPanel" role="region" aria-label="Thời tiết Lý Sơn, Quảng Ngãi" hidden>
@@ -2077,7 +2078,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">1.92</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">1.93</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -2180,7 +2181,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
       var b=document.createElement("b");b.textContent=x.ten||"Khách";var g=document.createElement("span");g.className="fb-tag";g.textContent=LB[x.loai]||"Góp ý";var d=document.createElement("span");d.textContent=x.t||"";
       h.appendChild(b);h.appendChild(g);h.appendChild(d);li.appendChild(h);var p=document.createElement("p");p.textContent=x.nd||"";li.appendChild(p);
       if(x.tl){var r=document.createElement("p");r.className="fb-rep";r.textContent="Đạt trả lời: "+x.tl;li.appendChild(r);}list.appendChild(li);});}
-  function tai(){if(!FB_URL||!window.fetch){ve();return;}fetch(FB_URL+"?action=list&x="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){items=(j&&j.items)||[];daTai=true;N.textContent=items.length?items.length:"";ve();}).catch(function(){daTai=true;items=[];ve();list.firstChild.textContent="Chưa tải được phản hồi (mạng yếu). Anh chị thử lại sau nhé.";});}
+  function tai(){if(!FB_URL||!window.fetch){ve();return;}fetch(FB_URL+"?action=list&x="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){items=((j&&j.items)||[]).filter(function(x){return !/^\[EL \d{3}\]/.test(x.nd||"");});/* v1.93: góp ý video học tiếng Anh ("[EL NNN] …") chỉ hiện ở trang hoc_tieng_anh.html */daTai=true;N.textContent=items.length?items.length:"";ve();}).catch(function(){daTai=true;items=[];ve();list.firstChild.textContent="Chưa tải được phản hồi (mạng yếu). Anh chị thử lại sau nhé.";});}
   function mo(){if(!box.open){if(box.showModal)box.showModal();else box.setAttribute("open","");}ve();tai();}
   $("fbBtn").addEventListener("click",mo);
   /* Mũi tên xổ xuống: Xem tất cả phản hồi / Gửi phản hồi */
