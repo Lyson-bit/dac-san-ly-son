@@ -1,5 +1,5 @@
 {
-    "cap_nhat":  "2026-11-29T14:44:13",
+    "cap_nhat":  "2026-11-29T15:43:32",
     "so_tap":  2,
     "tap":  [
                 {
@@ -8,9 +8,9 @@
                     "chu_de":  "Giao tiếp 1",
                     "tieu_de":  "Minh xin làm thêm ở quán cà phê",
                     "ngay":  "2026-11-29",
-                    "giay":  163,
-                    "video":  "tep_tap_001_fd8743f2.mp4",
-                    "bia":  "tep_tap_001_fd8743f2.webp",
+                    "giay":  247,
+                    "video":  "tep_tap_001_59027839.mp4",
+                    "bia":  "tep_tap_001_59027839.webp",
                     "tu":  [
                                {
                                    "tu":  "Additional",
@@ -59,19 +59,7 @@
                                    "nghia":  "chấp thuận, duyệt",
                                    "vd_en":  "My boss approved the plan.",
                                    "vd_vn":  "Sếp đã duyệt kế hoạch."
-                               }
-                           ]
-                },
-                {
-                    "tap":  2,
-                    "unit":  1,
-                    "chu_de":  "Giao tiếp 1",
-                    "tieu_de":  "Ngày đầu đi phát tờ quảng cáo",
-                    "ngay":  "2026-11-29",
-                    "giay":  137,
-                    "video":  "tep_tap_002_08552fec.mp4",
-                    "bia":  "tep_tap_002_08552fec.webp",
-                    "tu":  [
+                               },
                                {
                                    "tu":  "Argue",
                                    "ipa":  "/ˈɑːrɡ.juː/",
@@ -103,7 +91,19 @@
                                    "nghia":  "tờ quảng cáo, sách mỏng",
                                    "vd_en":  "Please take a brochure.",
                                    "vd_vn":  "Mời bạn lấy một tờ quảng cáo."
-                               },
+                               }
+                           ]
+                },
+                {
+                    "tap":  2,
+                    "unit":  1,
+                    "chu_de":  "Giao tiếp 1",
+                    "tieu_de":  "Một dấu phẩy, hai mươi ly cà phê",
+                    "ngay":  "2026-11-29",
+                    "giay":  216,
+                    "video":  "tep_tap_002_6c81fee2.mp4",
+                    "bia":  "tep_tap_002_6c81fee2.webp",
+                    "tu":  [
                                {
                                    "tu":  "Certain",
                                    "ipa":  "/ˈsɝː.tən/",
@@ -111,6 +111,78 @@
                                    "nghia":  "chắc chắn",
                                    "vd_en":  "I am certain he will come.",
                                    "vd_vn":  "Tôi chắc chắn anh ấy sẽ đến."
+                               },
+                               {
+                                   "tu":  "Comma",
+                                   "ipa":  "/ˈkɑː.mə/",
+                                   "loai":  "noun",
+                                   "nghia":  "dấu phẩy",
+                                   "vd_en":  "Put a comma here.",
+                                   "vd_vn":  "Đặt dấu phẩy ở đây."
+                               },
+                               {
+                                   "tu":  "Complaint",
+                                   "ipa":  "/kəmˈpleɪnt/",
+                                   "loai":  "noun",
+                                   "nghia":  "lời phàn nàn",
+                                   "vd_en":  "We got a complaint today.",
+                                   "vd_vn":  "Hôm nay chúng tôi nhận một lời phàn nàn."
+                               },
+                               {
+                                   "tu":  "Complete",
+                                   "ipa":  "/kəmˈpliːt/",
+                                   "loai":  "verb",
+                                   "nghia":  "hoàn thành, hoàn tất",
+                                   "vd_en":  "I completed my homework.",
+                                   "vd_vn":  "Tôi đã làm xong bài tập."
+                               },
+                               {
+                                   "tu":  "Conference",
+                                   "ipa":  "/ˈkɑːn.fɚ.əns/",
+                                   "loai":  "noun",
+                                   "nghia":  "hội nghị",
+                                   "vd_en":  "The conference starts at nine.",
+                                   "vd_vn":  "Hội nghị bắt đầu lúc chín giờ."
+                               },
+                               {
+                                   "tu":  "Confirm",
+                                   "ipa":  "/kənˈfɝːm/",
+                                   "loai":  "verb",
+                                   "nghia":  "xác nhận",
+                                   "vd_en":  "Please confirm your order.",
+                                   "vd_vn":  "Vui lòng xác nhận đơn hàng."
+                               },
+                               {
+                                   "tu":  "Contact",
+                                   "ipa":  "/ˈkɑːn.tækt/",
+                                   "loai":  "verb",
+                                   "nghia":  "liên lạc",
+                                   "vd_en":  "Contact me tomorrow.",
+                                   "vd_vn":  "Liên lạc với tôi ngày mai nhé."
+                               },
+                               {
+                                   "tu":  "Convince",
+                                   "ipa":  "/kənˈvɪns/",
+                                   "loai":  "verb",
+                                   "nghia":  "thuyết phục",
+                                   "vd_en":  "She convinced me to stay.",
+                                   "vd_vn":  "Cô ấy thuyết phục tôi ở lại."
+                               },
+                               {
+                                   "tu":  "Discuss",
+                                   "ipa":  "/dɪˈskʌs/",
+                                   "loai":  "verb",
+                                   "nghia":  "thảo luận",
+                                   "vd_en":  "Let\u0027s discuss the plan.",
+                                   "vd_vn":  "Hãy thảo luận kế hoạch."
+                               },
+                               {
+                                   "tu":  "Extreme",
+                                   "ipa":  "/ɪkˈstriːm/",
+                                   "loai":  "adjective",
+                                   "nghia":  "vô cùng, cực độ",
+                                   "vd_en":  "The heat is extreme today.",
+                                   "vd_vn":  "Hôm nay nóng cực độ."
                                }
                            ]
                 }
