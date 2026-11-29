@@ -51,7 +51,8 @@ a{color:var(--sea)}
 .stage>.ep{grid-column:2;grid-row:1}
 .stage>.ep-w{grid-column:2;grid-row:2}
 .stage>.ep-w .words{margin-top:0}
-.player video{display:block;width:100%;aspect-ratio:9/16;max-height:calc(100vh - 90px);background:#0b1213;border-radius:var(--r);object-fit:contain}
+.player video{display:block;width:100%;aspect-ratio:9/16;max-height:calc(100vh - 90px);background:#0b1213;border-radius:var(--r);object-fit:contain;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.player{-webkit-touch-callout:none}
 .ep-head h2{margin:0;font:700 1.35rem/1.25 var(--f-display)}
 .ep-head .meta{margin-top:4px;color:var(--muted);font-size:.88rem}
 .nav-ep{display:flex;gap:8px;margin-top:10px}
@@ -176,7 +177,12 @@ details.so summary{cursor:pointer;font-weight:700}
     if(!D.length){app.appendChild(el('p','load','Tập đầu tiên sắp lên sóng, bạn quay lại sau nhé!'));return;}
     /* khu xem */
     var st=el('section','stage');st.setAttribute('aria-label','Xem tập');
-    var pl=el('div','player');vid=document.createElement('video');vid.controls=true;vid.playsInline=true;vid.setAttribute('playsinline','');vid.preload='metadata';pl.appendChild(vid);
+    var pl=el('div','player');vid=document.createElement('video');vid.controls=true;vid.playsInline=true;vid.setAttribute('playsinline','');vid.preload='metadata';
+    /* v1.93.1 (anh yêu cầu 29/11): chặn tải video kiểu thông thường – ẩn nút Tải xuống của trình phát, tắt hình trong hình / phát lên TV,
+       chặn menu chuột phải và giữ lâu (Android hiện "Tải video"), chặn kéo thả video. Không chặn được người rành kỹ thuật (web + repo công khai). */
+    vid.setAttribute('controlsList','nodownload noremoteplayback');vid.disablePictureInPicture=true;vid.setAttribute('disablePictureInPicture','');vid.disableRemotePlayback=true;vid.draggable=false;
+    ['contextmenu','dragstart'].forEach(function(ev){pl.addEventListener(ev,function(e){e.preventDefault();});});
+    pl.appendChild(vid);
     /* xem hết video → mời góp ý: cuộn tới khung góp ý của tập, nháy viền */
     vid.addEventListener('ended',function(){var g=document.getElementById('gopy');if(!g)return;g.scrollIntoView({block:'center',behavior:'smooth'});g.classList.remove('nhay');void g.offsetWidth;g.classList.add('nhay');});
     var info=el('div','ep');info.id='ep';var wk=el('div','ep-w');wk.id='epw';st.appendChild(pl);st.appendChild(info);st.appendChild(wk);app.appendChild(st);
