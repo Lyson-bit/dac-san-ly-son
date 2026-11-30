@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-11-29T17:01:54",
-    "so_tap":  2,
+    "cap_nhat":  "2026-11-30T12:55:46",
+    "so_tap":  3,
     "tap":  [
                 {
                     "tap":  1,
@@ -183,6 +183,106 @@
                                    "nghia":  "vô cùng, cực độ",
                                    "vd_en":  "The heat is extreme today.",
                                    "vd_vn":  "Hôm nay nóng cực độ."
+                               }
+                           ]
+                },
+                {
+                    "tap":  3,
+                    "unit":  1,
+                    "chu_de":  "Giao tiếp 1",
+                    "tieu_de":  "Ly cà phê tỏi thắng giải",
+                    "ngay":  "2026-11-30",
+                    "giay":  265,
+                    "video":  "tep_tap_003_91a74faew2.mp4",
+                    "bia":  "tep_tap_003_91a74faew2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Hint",
+                                   "ipa":  "/hɪnt/",
+                                   "loai":  "noun",
+                                   "nghia":  "lời gợi ý",
+                                   "vd_en":  "Give me a hint, please.",
+                                   "vd_vn":  "Cho mình một gợi ý nhé."
+                               },
+                               {
+                                   "tu":  "Hurry",
+                                   "ipa":  "/ˈhɝː.i/",
+                                   "loai":  "verb",
+                                   "nghia":  "vội vàng, giục",
+                                   "vd_en":  "Hurry up, we are late!",
+                                   "vd_vn":  "Nhanh lên, mình trễ rồi!"
+                               },
+                               {
+                                   "tu":  "Include",
+                                   "ipa":  "/ɪnˈkluːd/",
+                                   "loai":  "verb",
+                                   "nghia":  "bao gồm",
+                                   "vd_en":  "The price includes breakfast.",
+                                   "vd_vn":  "Giá đã bao gồm bữa sáng."
+                               },
+                               {
+                                   "tu":  "Interact",
+                                   "ipa":  "/ˌɪn.t̬əˈrækt/",
+                                   "loai":  "verb",
+                                   "nghia":  "tương tác",
+                                   "vd_en":  "Children interact with the robot.",
+                                   "vd_vn":  "Trẻ em tương tác với rô-bốt."
+                               },
+                               {
+                                   "tu":  "Need",
+                                   "ipa":  "/niːd/",
+                                   "loai":  "verb",
+                                   "nghia":  "cần",
+                                   "vd_en":  "I need some water.",
+                                   "vd_vn":  "Tôi cần một chút nước."
+                               },
+                               {
+                                   "tu":  "Order",
+                                   "ipa":  "/ˈɔːr.dɚ/",
+                                   "loai":  "verb",
+                                   "nghia":  "gọi món, đặt hàng",
+                                   "vd_en":  "Can I order a coffee?",
+                                   "vd_vn":  "Cho tôi gọi một ly cà phê nhé?"
+                               },
+                               {
+                                   "tu":  "Postcard",
+                                   "ipa":  "/ˈpoʊst.kɑːrd/",
+                                   "loai":  "noun",
+                                   "nghia":  "bưu thiếp",
+                                   "vd_en":  "She sent me a postcard.",
+                                   "vd_vn":  "Cô ấy gửi tôi một tấm bưu thiếp."
+                               },
+                               {
+                                   "tu":  "Prepare",
+                                   "ipa":  "/prɪˈper/",
+                                   "loai":  "verb",
+                                   "nghia":  "chuẩn bị",
+                                   "vd_en":  "Mom prepares dinner.",
+                                   "vd_vn":  "Mẹ chuẩn bị bữa tối."
+                               },
+                               {
+                                   "tu":  "Reason",
+                                   "ipa":  "/ˈriː.zən/",
+                                   "loai":  "noun",
+                                   "nghia":  "lý do",
+                                   "vd_en":  "Tell me the reason.",
+                                   "vd_vn":  "Hãy nói cho tôi lý do."
+                               },
+                               {
+                                   "tu":  "Stamp",
+                                   "ipa":  "/stæmp/",
+                                   "loai":  "noun",
+                                   "nghia":  "con tem",
+                                   "vd_en":  "Put a stamp on the letter.",
+                                   "vd_vn":  "Dán tem lên lá thư."
+                               },
+                               {
+                                   "tu":  "Whole",
+                                   "ipa":  "/hoʊl/",
+                                   "loai":  "noun",
+                                   "nghia":  "toàn bộ",
+                                   "vd_en":  "I ate the whole cake.",
+                                   "vd_vn":  "Tôi ăn hết cả cái bánh."
                                }
                            ]
                 }
