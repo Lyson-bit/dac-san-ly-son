@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-11-30T12:55:46",
-    "so_tap":  3,
+    "cap_nhat":  "2026-12-01T10:08:13",
+    "so_tap":  4,
     "tap":  [
                 {
                     "tap":  1,
@@ -283,6 +283,154 @@
                                    "nghia":  "toàn bộ",
                                    "vd_en":  "I ate the whole cake.",
                                    "vd_vn":  "Tôi ăn hết cả cái bánh."
+                               }
+                           ]
+                },
+                {
+                    "tap":  4,
+                    "unit":  2,
+                    "chu_de":  "Giao tiếp 2",
+                    "tieu_de":  "Hướng dẫn viên nhí và cái loa bưu thiếp",
+                    "ngay":  "2026-12-01",
+                    "giay":  455,
+                    "video":  "tep_tap_004_f38dab6dw2.mp4",
+                    "bia":  "tep_tap_004_f38dab6dw2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Almost",
+                                   "ipa":  "/ˈɑːl.moʊst/",
+                                   "loai":  "adverb",
+                                   "nghia":  "hầu như, gần như",
+                                   "vd_en":  "Dinner is almost ready.",
+                                   "vd_vn":  "Bữa tối gần xong rồi."
+                               },
+                               {
+                                   "tu":  "Confidence",
+                                   "ipa":  "/ˈkɑːn.fə.dəns/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự tự tin",
+                                   "vd_en":  "Practice gives you confidence.",
+                                   "vd_vn":  "Luyện tập cho bạn sự tự tin."
+                               },
+                               {
+                                   "tu":  "Despite",
+                                   "ipa":  "/dɪˈspaɪt/",
+                                   "loai":  "preposition",
+                                   "nghia":  "mặc dù",
+                                   "vd_en":  "We played despite the rain.",
+                                   "vd_vn":  "Chúng tôi vẫn chơi dù trời mưa."
+                               },
+                               {
+                                   "tu":  "Emphasize",
+                                   "ipa":  "/ˈem.fə.saɪz/",
+                                   "loai":  "verb",
+                                   "nghia":  "nhấn mạnh",
+                                   "vd_en":  "She emphasized the key word.",
+                                   "vd_vn":  "Cô ấy nhấn mạnh từ khóa."
+                               },
+                               {
+                                   "tu":  "Express",
+                                   "ipa":  "/ɪkˈspres/",
+                                   "loai":  "verb",
+                                   "nghia":  "bày tỏ, diễn đạt",
+                                   "vd_en":  "Express your ideas clearly.",
+                                   "vd_vn":  "Hãy diễn đạt ý tưởng rõ ràng."
+                               },
+                               {
+                                   "tu":  "Guess",
+                                   "ipa":  "/ɡes/",
+                                   "loai":  "verb",
+                                   "nghia":  "đoán",
+                                   "vd_en":  "Can you guess my age?",
+                                   "vd_vn":  "Bạn đoán được tuổi tôi không?"
+                               },
+                               {
+                                   "tu":  "Imply",
+                                   "ipa":  "/ɪmˈplaɪ/",
+                                   "loai":  "verb",
+                                   "nghia":  "ám chỉ, ngụ ý",
+                                   "vd_en":  "Are you implying that I am late?",
+                                   "vd_vn":  "Bạn đang ám chỉ tôi đến muộn à?"
+                               },
+                               {
+                                   "tu":  "Inform",
+                                   "ipa":  "/ɪnˈfɔːrm/",
+                                   "loai":  "verb",
+                                   "nghia":  "thông báo",
+                                   "vd_en":  "Please inform me of any change.",
+                                   "vd_vn":  "Hãy báo tôi nếu có thay đổi."
+                               },
+                               {
+                                   "tu":  "Initial",
+                                   "ipa":  "/ɪˈnɪʃ.əl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "ban đầu, mở đầu",
+                                   "vd_en":  "My initial plan failed.",
+                                   "vd_vn":  "Kế hoạch ban đầu của tôi thất bại."
+                               },
+                               {
+                                   "tu":  "Idiom",
+                                   "ipa":  "/ˈɪd.i.əm/",
+                                   "loai":  "noun",
+                                   "nghia":  "thành ngữ",
+                                   "vd_en":  "This idiom is funny.",
+                                   "vd_vn":  "Thành ngữ này vui ghê."
+                               },
+                               {
+                                   "tu":  "Insist",
+                                   "ipa":  "/ɪnˈsɪst/",
+                                   "loai":  "verb",
+                                   "nghia":  "khăng khăng đòi",
+                                   "vd_en":  "He insists on paying.",
+                                   "vd_vn":  "Anh ấy nhất quyết đòi trả tiền."
+                               },
+                               {
+                                   "tu":  "Issue",
+                                   "ipa":  "/ˈɪʃ.uː/",
+                                   "loai":  "noun",
+                                   "nghia":  "vấn đề",
+                                   "vd_en":  "We have a small issue.",
+                                   "vd_vn":  "Chúng ta có một vấn đề nhỏ."
+                               },
+                               {
+                                   "tu":  "Mention",
+                                   "ipa":  "/ˈmen.ʃən/",
+                                   "loai":  "verb",
+                                   "nghia":  "đề cập",
+                                   "vd_en":  "She mentioned your name.",
+                                   "vd_vn":  "Cô ấy có nhắc tên bạn."
+                               },
+                               {
+                                   "tu":  "Interrupt",
+                                   "ipa":  "/ˌɪn.t̬əˈrʌpt/",
+                                   "loai":  "verb",
+                                   "nghia":  "ngắt lời, gián đoạn",
+                                   "vd_en":  "Don\u0027t interrupt me, please.",
+                                   "vd_vn":  "Làm ơn đừng ngắt lời tôi."
+                               },
+                               {
+                                   "tu":  "Material",
+                                   "ipa":  "/məˈtɪr.i.əl/",
+                                   "loai":  "noun",
+                                   "nghia":  "nguyên liệu, vật liệu",
+                                   "vd_en":  "Wood is a good material.",
+                                   "vd_vn":  "Gỗ là vật liệu tốt."
+                               },
+                               {
+                                   "tu":  "Inquiry",
+                                   "ipa":  "/ˈɪŋ.kwɚ.i/",
+                                   "loai":  "noun",
+                                   "nghia":  "câu hỏi, cuộc điều tra",
+                                   "vd_en":  "We got an inquiry about prices.",
+                                   "vd_vn":  "Chúng tôi nhận câu hỏi về giá."
+                               },
+                               {
+                                   "tu":  "Persuade",
+                                   "ipa":  "/pɚˈsweɪd/",
+                                   "loai":  "verb",
+                                   "nghia":  "thuyết phục",
+                                   "vd_en":  "She persuaded me to stay.",
+                                   "vd_vn":  "Cô ấy thuyết phục tôi ở lại."
                                }
                            ]
                 }
