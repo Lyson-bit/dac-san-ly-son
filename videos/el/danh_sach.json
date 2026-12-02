@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-01T11:00:54",
-    "so_tap":  4,
+    "cap_nhat":  "2026-12-02T15:59:19",
+    "so_tap":  5,
     "tap":  [
                 {
                     "tap":  1,
@@ -431,6 +431,146 @@
                                    "nghia":  "thuyết phục",
                                    "vd_en":  "She persuaded me to stay.",
                                    "vd_vn":  "Cô ấy thuyết phục tôi ở lại."
+                               }
+                           ]
+                },
+                {
+                    "tap":  5,
+                    "unit":  2,
+                    "chu_de":  "Giao tiếp 2",
+                    "tieu_de":  "Vòng hai: khảo sát du khách",
+                    "ngay":  "2026-12-02",
+                    "giay":  547,
+                    "video":  "tep_tap_005_6616348aw2.mp4",
+                    "bia":  "tep_tap_005_6616348aw2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Predict",
+                                   "ipa":  "/prɪˈdɪkt/",
+                                   "loai":  "verb",
+                                   "nghia":  "dự báo, dự đoán",
+                                   "vd_en":  "Nobody can predict the weather here.",
+                                   "vd_vn":  "Không ai đoán được thời tiết ở đây."
+                               },
+                               {
+                                   "tu":  "Quote",
+                                   "ipa":  "/kwoʊt/",
+                                   "loai":  "verb",
+                                   "nghia":  "trích dẫn",
+                                   "vd_en":  "Can I quote you on that?",
+                                   "vd_vn":  "Tôi trích lời bạn được không?"
+                               },
+                               {
+                                   "tu":  "Phase",
+                                   "ipa":  "/feɪz/",
+                                   "loai":  "noun",
+                                   "nghia":  "giai đoạn",
+                                   "vd_en":  "We are in the final phase.",
+                                   "vd_vn":  "Chúng ta đang ở giai đoạn cuối."
+                               },
+                               {
+                                   "tu":  "Questionnaire",
+                                   "ipa":  "/ˌkwes.tʃəˈner/",
+                                   "loai":  "noun",
+                                   "nghia":  "bảng câu hỏi",
+                                   "vd_en":  "Please fill in this questionnaire.",
+                                   "vd_vn":  "Vui lòng điền bảng câu hỏi này."
+                               },
+                               {
+                                   "tu":  "Paragraph",
+                                   "ipa":  "/ˈper.ə.ɡræf/",
+                                   "loai":  "noun",
+                                   "nghia":  "đoạn văn",
+                                   "vd_en":  "Read the first paragraph aloud.",
+                                   "vd_vn":  "Hãy đọc to đoạn văn đầu tiên."
+                               },
+                               {
+                                   "tu":  "Recent",
+                                   "ipa":  "/ˈriː.sənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "gần đây",
+                                   "vd_en":  "This is a recent photo of me.",
+                                   "vd_vn":  "Đây là ảnh gần đây của tôi."
+                               },
+                               {
+                                   "tu":  "Respond",
+                                   "ipa":  "/rɪˈspɑːnd/",
+                                   "loai":  "verb",
+                                   "nghia":  "phản hồi, đáp lại",
+                                   "vd_en":  "She didn\u0027t respond to my message.",
+                                   "vd_vn":  "Cô ấy không trả lời tin nhắn của tôi."
+                               },
+                               {
+                                   "tu":  "Scream",
+                                   "ipa":  "/skriːm/",
+                                   "loai":  "verb",
+                                   "nghia":  "thét lên",
+                                   "vd_en":  "The kids screamed with joy.",
+                                   "vd_vn":  "Bọn trẻ hét lên vì vui sướng."
+                               },
+                               {
+                                   "tu":  "Reflect",
+                                   "ipa":  "/rɪˈflekt/",
+                                   "loai":  "verb",
+                                   "nghia":  "phản chiếu, phản ánh",
+                                   "vd_en":  "The sea reflects the sky.",
+                                   "vd_vn":  "Mặt biển phản chiếu bầu trời."
+                               },
+                               {
+                                   "tu":  "Shout",
+                                   "ipa":  "/ʃaʊt/",
+                                   "loai":  "verb",
+                                   "nghia":  "hét lên",
+                                   "vd_en":  "Don\u0027t shout, I can hear you.",
+                                   "vd_vn":  "Đừng hét, tôi nghe thấy mà."
+                               },
+                               {
+                                   "tu":  "Survey",
+                                   "ipa":  "/ˈsɝː.veɪ/",
+                                   "loai":  "verb",
+                                   "nghia":  "khảo sát",
+                                   "vd_en":  "We surveyed fifty tourists.",
+                                   "vd_vn":  "Chúng tôi khảo sát năm mươi du khách."
+                               },
+                               {
+                                   "tu":  "Tension",
+                                   "ipa":  "/ˈten.ʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự căng thẳng",
+                                   "vd_en":  "There was tension in the room.",
+                                   "vd_vn":  "Căn phòng đầy căng thẳng."
+                               },
+                               {
+                                   "tu":  "Urge",
+                                   "ipa":  "/ɝːdʒ/",
+                                   "loai":  "verb",
+                                   "nghia":  "thúc giục",
+                                   "vd_en":  "My mom urged me to study.",
+                                   "vd_vn":  "Mẹ giục tôi học bài."
+                               },
+                               {
+                                   "tu":  "Warn",
+                                   "ipa":  "/wɔːrn/",
+                                   "loai":  "verb",
+                                   "nghia":  "cảnh báo",
+                                   "vd_en":  "I warned you about the dog.",
+                                   "vd_vn":  "Tôi đã cảnh báo bạn về con chó rồi."
+                               },
+                               {
+                                   "tu":  "Trick",
+                                   "ipa":  "/trɪk/",
+                                   "loai":  "noun",
+                                   "nghia":  "thủ thuật, mẹo",
+                                   "vd_en":  "Here is a trick to remember words.",
+                                   "vd_vn":  "Đây là mẹo để nhớ từ."
+                               },
+                               {
+                                   "tu":  "Vowel",
+                                   "ipa":  "/ˈvaʊ.əl/",
+                                   "loai":  "noun",
+                                   "nghia":  "nguyên âm",
+                                   "vd_en":  "A, E, I, O, U are vowels.",
+                                   "vd_vn":  "A, E, I, O, U là các nguyên âm."
                                }
                            ]
                 }
