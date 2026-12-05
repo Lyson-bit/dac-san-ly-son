@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-02T15:59:19",
-    "so_tap":  5,
+    "cap_nhat":  "2026-12-05T09:38:43",
+    "so_tap":  6,
     "tap":  [
                 {
                     "tap":  1,
@@ -571,6 +571,138 @@
                                    "nghia":  "nguyên âm",
                                    "vd_en":  "A, E, I, O, U are vowels.",
                                    "vd_vn":  "A, E, I, O, U là các nguyên âm."
+                               }
+                           ]
+                },
+                {
+                    "tap":  6,
+                    "unit":  3,
+                    "chu_de":  "Giao tiếp 3",
+                    "tieu_de":  "Vị khách bí ẩn",
+                    "ngay":  "2026-12-05",
+                    "giay":  516,
+                    "video":  "tep_tap_006_2b7c6fcfw2.mp4",
+                    "bia":  "tep_tap_006_2b7c6fcfw2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Address",
+                                   "ipa":  "/əˈdres/",
+                                   "loai":  "noun",
+                                   "nghia":  "địa chỉ",
+                                   "vd_en":  "What is your email address?",
+                                   "vd_vn":  "Địa chỉ email của bạn là gì?"
+                               },
+                               {
+                                   "tu":  "Advice",
+                                   "ipa":  "/ədˈvaɪs/",
+                                   "loai":  "noun",
+                                   "nghia":  "lời khuyên",
+                                   "vd_en":  "Can I give you some advice?",
+                                   "vd_vn":  "Mình cho bạn một lời khuyên nhé?"
+                               },
+                               {
+                                   "tu":  "Annual",
+                                   "ipa":  "/ˈæn.ju.əl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "hằng năm",
+                                   "vd_en":  "Our annual trip is next week.",
+                                   "vd_vn":  "Chuyến đi hằng năm của chúng tôi là tuần sau."
+                               },
+                               {
+                                   "tu":  "Appear",
+                                   "ipa":  "/əˈpɪr/",
+                                   "loai":  "verb",
+                                   "nghia":  "xuất hiện",
+                                   "vd_en":  "A rainbow appeared after the rain.",
+                                   "vd_vn":  "Cầu vồng xuất hiện sau cơn mưa."
+                               },
+                               {
+                                   "tu":  "Applause",
+                                   "ipa":  "/əˈplɑːz/",
+                                   "loai":  "noun",
+                                   "nghia":  "tiếng vỗ tay",
+                                   "vd_en":  "Let\u0027s give him a round of applause!",
+                                   "vd_vn":  "Cho anh ấy một tràng pháo tay nào!"
+                               },
+                               {
+                                   "tu":  "Appointment",
+                                   "ipa":  "/əˈpɔɪnt.mənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "cuộc hẹn",
+                                   "vd_en":  "I have an appointment at nine.",
+                                   "vd_vn":  "Tôi có hẹn lúc chín giờ."
+                               },
+                               {
+                                   "tu":  "Borrow",
+                                   "ipa":  "/ˈbɑːr.oʊ/",
+                                   "loai":  "verb",
+                                   "nghia":  "mượn, vay",
+                                   "vd_en":  "Can I borrow your pen?",
+                                   "vd_vn":  "Cho mình mượn cây bút nhé?"
+                               },
+                               {
+                                   "tu":  "Bother",
+                                   "ipa":  "/ˈbɑː.ðɚ/",
+                                   "loai":  "verb",
+                                   "nghia":  "làm phiền",
+                                   "vd_en":  "Sorry to bother you, but where is the port?",
+                                   "vd_vn":  "Xin lỗi làm phiền, bến cảng ở đâu ạ?"
+                               },
+                               {
+                                   "tu":  "Claim",
+                                   "ipa":  "/kleɪm/",
+                                   "loai":  "verb",
+                                   "nghia":  "tự nhận, khẳng định",
+                                   "vd_en":  "He claims to be a great cook.",
+                                   "vd_vn":  "Anh ấy tự nhận là đầu bếp giỏi."
+                               },
+                               {
+                                   "tu":  "Client",
+                                   "ipa":  "/ˈklaɪ.ənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "khách hàng",
+                                   "vd_en":  "We are meeting a new client today.",
+                                   "vd_vn":  "Hôm nay chúng tôi gặp một khách hàng mới."
+                               },
+                               {
+                                   "tu":  "Conversation",
+                                   "ipa":  "/ˌkɑːn.vɚˈseɪ.ʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "cuộc trò chuyện",
+                                   "vd_en":  "We had a long conversation.",
+                                   "vd_vn":  "Chúng tôi đã trò chuyện rất lâu."
+                               },
+                               {
+                                   "tu":  "Deny",
+                                   "ipa":  "/dɪˈnaɪ/",
+                                   "loai":  "verb",
+                                   "nghia":  "phủ nhận",
+                                   "vd_en":  "He denied eating the cake.",
+                                   "vd_vn":  "Cậu ấy chối là không ăn bánh."
+                               },
+                               {
+                                   "tu":  "Depress",
+                                   "ipa":  "/dɪˈpres/",
+                                   "loai":  "verb",
+                                   "nghia":  "làm chán nản",
+                                   "vd_en":  "Rainy days depress me.",
+                                   "vd_vn":  "Ngày mưa làm tôi chán nản."
+                               },
+                               {
+                                   "tu":  "Diary",
+                                   "ipa":  "/ˈdaɪr.i/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhật ký",
+                                   "vd_en":  "I write in my diary every night.",
+                                   "vd_vn":  "Tôi viết nhật ký mỗi tối."
+                               },
+                               {
+                                   "tu":  "Forget",
+                                   "ipa":  "/fɚˈɡet/",
+                                   "loai":  "verb",
+                                   "nghia":  "quên",
+                                   "vd_en":  "Don\u0027t forget your umbrella!",
+                                   "vd_vn":  "Đừng quên ô nhé!"
                                }
                            ]
                 }
