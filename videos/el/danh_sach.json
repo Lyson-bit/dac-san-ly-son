@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-05T10:45:31",
-    "so_tap":  7,
+    "cap_nhat":  "2026-12-07T13:00:58",
+    "so_tap":  8,
     "tap":  [
                 {
                     "tap":  1,
@@ -717,6 +717,378 @@
                     "bia":  "tep_tap_007_ccee68f6w2.webp",
                     "tu":  [
 
+                           ]
+                },
+                {
+                    "tap":  8,
+                    "unit":  "3–4",
+                    "chu_de":  "Giao tiếp 3–4",
+                    "tieu_de":  "Unit 3–4: 45 từ mới",
+                    "ngay":  "2026-12-07",
+                    "giay":  588,
+                    "video":  "tep_tap_008_adc6608fw2.mp4",
+                    "bia":  "tep_tap_008_adc6608fw2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Invite",
+                                   "ipa":  "/ɪnˈvaɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "mời",
+                                   "vd_en":  "Lan, I want to invite you to my birthday party on Saturday.",
+                                   "vd_vn":  "Lan ơi, mình muốn mời bạn dự tiệc sinh nhật mình hôm thứ Bảy."
+                               },
+                               {
+                                   "tu":  "Later",
+                                   "ipa":  "/ˈleɪ.t̬ɚ/",
+                                   "loai":  "adverb",
+                                   "nghia":  "sau đó, lát nữa",
+                                   "vd_en":  "Thank you! I will check my plans and call you later.",
+                                   "vd_vn":  "Cảm ơn nha! Mình xem lịch rồi gọi lại cho bạn sau."
+                               },
+                               {
+                                   "tu":  "Remember",
+                                   "ipa":  "/rɪˈmem.bɚ/",
+                                   "loai":  "verb",
+                                   "nghia":  "nhớ",
+                                   "vd_en":  "Please remember to bring your guitar. Several friends want to sing.",
+                                   "vd_vn":  "Nhớ mang theo đàn guitar nhé. Vài người bạn muốn hát."
+                               },
+                               {
+                                   "tu":  "Several",
+                                   "ipa":  "/ˈsev.ɚ.əl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "một vài",
+                                   "vd_en":  "Please remember to bring your guitar. Several friends want to sing.",
+                                   "vd_vn":  "Nhớ mang theo đàn guitar nhé. Vài người bạn muốn hát."
+                               },
+                               {
+                                   "tu":  "Rumor",
+                                   "ipa":  "/ˈruː.mɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "tin đồn",
+                                   "vd_en":  "I heard a rumor that you will cook for everyone. Is it true?",
+                                   "vd_vn":  "Mình nghe tin đồn là bạn sẽ tự nấu cho mọi người. Thật không?"
+                               },
+                               {
+                                   "tu":  "Matter",
+                                   "ipa":  "/ˈmæt̬.ɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "vấn đề",
+                                   "vd_en":  "Yes, you do. What\u0027s the matter?",
+                                   "vd_vn":  "Ừ, trông lo thật. Có chuyện gì vậy?"
+                               },
+                               {
+                                   "tu":  "Purpose",
+                                   "ipa":  "/ˈpɝː.pəs/",
+                                   "loai":  "noun",
+                                   "nghia":  "mục đích",
+                                   "vd_en":  "The purpose of the party is to have fun, but I\u0027m afraid I will burn the fish!",
+                                   "vd_vn":  "Mục đích của bữa tiệc là vui, nhưng mình sợ làm cháy con cá!"
+                               },
+                               {
+                                   "tu":  "Remind",
+                                   "ipa":  "/rɪˈmaɪnd/",
+                                   "loai":  "verb",
+                                   "nghia":  "nhắc nhở",
+                                   "vd_en":  "Don\u0027t worry. I will remind you to check the oven every ten minutes.",
+                                   "vd_vn":  "Đừng lo. Cứ mười phút mình sẽ nhắc bạn xem lò nướng."
+                               },
+                               {
+                                   "tu":  "Speech",
+                                   "ipa":  "/spiːtʃ/",
+                                   "loai":  "noun",
+                                   "nghia":  "bài phát biểu",
+                                   "vd_en":  "Tomorrow I have to give a short speech about Ly Son at school.",
+                                   "vd_vn":  "Mai mình phải phát biểu ngắn về Lý Sơn ở trường."
+                               },
+                               {
+                                   "tu":  "Translate",
+                                   "ipa":  "/trænsˈleɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "dịch",
+                                   "vd_en":  "Write it in Vietnamese first. I can help you translate it into English.",
+                                   "vd_vn":  "Viết bằng tiếng Việt trước đi. Mình giúp bạn dịch sang tiếng Anh."
+                               },
+                               {
+                                   "tu":  "Underline",
+                                   "ipa":  "/ˌʌn.dɚˈlaɪn/",
+                                   "loai":  "verb",
+                                   "nghia":  "gạch dưới",
+                                   "vd_en":  "Great! Please underline the words that are hard to say.",
+                                   "vd_vn":  "Tuyệt! Gạch dưới giúp mình những từ khó đọc nhé."
+                               },
+                               {
+                                   "tu":  "Symbol",
+                                   "ipa":  "/ˈsɪm.bəl/",
+                                   "loai":  "noun",
+                                   "nghia":  "biểu tượng",
+                                   "vd_en":  "Start with the old lighthouse. It is a symbol of our island.",
+                                   "vd_vn":  "Mở đầu bằng ngọn hải đăng cũ. Nó là biểu tượng của đảo mình."
+                               },
+                               {
+                                   "tu":  "Possess",
+                                   "ipa":  "/pəˈzes/",
+                                   "loai":  "verb",
+                                   "nghia":  "sở hữu",
+                                   "vd_en":  "Our island doesn\u0027t possess tall buildings, but it has clean beaches and kind people.",
+                                   "vd_vn":  "Đảo mình không sở hữu nhà cao tầng, nhưng có biển sạch và người tử tế."
+                               },
+                               {
+                                   "tu":  "Therefore",
+                                   "ipa":  "/ˈðer.fɔːr/",
+                                   "loai":  "adverb",
+                                   "nghia":  "vì vậy",
+                                   "vd_en":  "Therefore, more and more tourists come here to relax.",
+                                   "vd_vn":  "Vì vậy, ngày càng nhiều du khách đến đây để thư giãn."
+                               },
+                               {
+                                   "tu":  "Obtain",
+                                   "ipa":  "/əbˈteɪn/",
+                                   "loai":  "verb",
+                                   "nghia":  "đạt được",
+                                   "vd_en":  "If the teachers like it, I may obtain a prize for my class!",
+                                   "vd_vn":  "Nếu thầy cô thích, mình có thể giành giải cho lớp!"
+                               },
+                               {
+                                   "tu":  "Envelope",
+                                   "ipa":  "/ˈɑːn.və.loʊp/",
+                                   "loai":  "noun",
+                                   "nghia":  "phong bì",
+                                   "vd_en":  "Dat, look! The postman just gave me a big white envelope.",
+                                   "vd_vn":  "Đạt ơi, nhìn nè! Bác đưa thư vừa đưa mình một phong bì trắng to."
+                               },
+                               {
+                                   "tu":  "Moment",
+                                   "ipa":  "/ˈmoʊ.mənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "giây phút; khoảnh khắc",
+                                   "vd_en":  "Open it! This could be the moment you have waited for.",
+                                   "vd_vn":  "Mở ra đi! Có khi đây là khoảnh khắc bạn chờ bấy lâu."
+                               },
+                               {
+                                   "tu":  "Congratulate",
+                                   "ipa":  "/kənˈɡrætʃ.ə.leɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "chúc mừng",
+                                   "vd_en":  "I got the scholarship! They want to congratulate me on my essay.",
+                                   "vd_vn":  "Mình được học bổng rồi! Họ muốn chúc mừng bài luận của mình."
+                               },
+                               {
+                                   "tu":  "Impress",
+                                   "ipa":  "/ɪmˈpres/",
+                                   "loai":  "verb",
+                                   "nghia":  "gây ấn tượng",
+                                   "vd_en":  "You always impress me, especially when you write in English.",
+                                   "vd_vn":  "Bạn luôn làm mình ấn tượng, đặc biệt là khi bạn viết tiếng Anh."
+                               },
+                               {
+                                   "tu":  "Especially",
+                                   "ipa":  "/ɪˈspeʃ.əl.i/",
+                                   "loai":  "adverb",
+                                   "nghia":  "đặc biệt là",
+                                   "vd_en":  "You always impress me, especially when you write in English.",
+                                   "vd_vn":  "Bạn luôn làm mình ấn tượng, đặc biệt là khi bạn viết tiếng Anh."
+                               },
+                               {
+                                   "tu":  "Signature",
+                                   "ipa":  "/ˈsɪɡ.nə.tʃɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "chữ ký",
+                                   "vd_en":  "I need to put my signature here and send it back this week.",
+                                   "vd_vn":  "Mình phải ký tên ở đây rồi gửi lại trong tuần này."
+                               },
+                               {
+                                   "tu":  "Commit",
+                                   "ipa":  "/kəˈmɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "cam kết",
+                                   "vd_en":  "So you will commit to four years of study in Da Nang?",
+                                   "vd_vn":  "Vậy là bạn sẽ cam kết học bốn năm ở Đà Nẵng hả?"
+                               },
+                               {
+                                   "tu":  "Coincide",
+                                   "ipa":  "/ˌkoʊ.ɪnˈsaɪd/",
+                                   "loai":  "verb",
+                                   "nghia":  "trùng hợp",
+                                   "vd_en":  "Yes! And my first day will coincide with your birthday.",
+                                   "vd_vn":  "Ừ! Mà ngày nhập học lại trùng đúng sinh nhật bạn luôn."
+                               },
+                               {
+                                   "tu":  "Discrepancy",
+                                   "ipa":  "/dɪˈskrep.ən.si/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự khác nhau; chênh lệch",
+                                   "vd_en":  "Wait, Dat. There is a discrepancy in this bill.",
+                                   "vd_vn":  "Khoan, Đạt. Hóa đơn này có chỗ chênh lệch."
+                               },
+                               {
+                                   "tu":  "Confuse",
+                                   "ipa":  "/kənˈfjuːz/",
+                                   "loai":  "verb",
+                                   "nghia":  "làm bối rối",
+                                   "vd_en":  "Let me see. Six coffees? These numbers confuse me.",
+                                   "vd_vn":  "Để mình xem. Sáu ly cà phê? Mấy con số này làm mình rối quá."
+                               },
+                               {
+                                   "tu":  "Indicate",
+                                   "ipa":  "/ˈɪn.də.keɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "chỉ ra",
+                                   "vd_en":  "The bill seems to indicate that we also paid for the next table.",
+                                   "vd_vn":  "Hóa đơn có vẻ chỉ ra là mình trả luôn cho bàn bên cạnh."
+                               },
+                               {
+                                   "tu":  "Refer",
+                                   "ipa":  "/rɪˈfɝː/",
+                                   "loai":  "verb",
+                                   "nghia":  "giới thiệu; tham khảo",
+                                   "vd_en":  "Let\u0027s refer to the menu and check the prices again.",
+                                   "vd_vn":  "Mình xem lại thực đơn và kiểm tra giá lần nữa đi."
+                               },
+                               {
+                                   "tu":  "Relevant",
+                                   "ipa":  "/ˈrel.ə.vənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "liên quan",
+                                   "vd_en":  "Only two items are relevant to us: one coffee and one milk tea.",
+                                   "vd_vn":  "Chỉ hai món liên quan tới tụi mình: một cà phê, một trà sữa."
+                               },
+                               {
+                                   "tu":  "Statement",
+                                   "ipa":  "/ˈsteɪt.mənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "lời tuyên bố; bản tường trình",
+                                   "vd_en":  "I will make a calm statement to the cashier: we only had two drinks.",
+                                   "vd_vn":  "Mình sẽ nói rõ ràng với thu ngân: tụi mình chỉ uống hai ly."
+                               },
+                               {
+                                   "tu":  "Consider",
+                                   "ipa":  "/kənˈsɪd.ɚ/",
+                                   "loai":  "verb",
+                                   "nghia":  "cân nhắc; xem xét",
+                                   "vd_en":  "Good. And please consider leaving a small tip. They were very kind.",
+                                   "vd_vn":  "Được. Và cân nhắc để lại chút tiền boa nhé, họ rất tử tế."
+                               },
+                               {
+                                   "tu":  "Dialogue",
+                                   "ipa":  "/ˈdaɪ.ə.lɑːɡ/",
+                                   "loai":  "noun",
+                                   "nghia":  "hội thoại",
+                                   "vd_en":  "Our English club wants us to write a short dialogue for the festival.",
+                                   "vd_vn":  "Câu lạc bộ tiếng Anh muốn tụi mình viết một đoạn hội thoại ngắn cho lễ hội."
+                               },
+                               {
+                                   "tu":  "Recommend",
+                                   "ipa":  "/ˌrek.əˈmend/",
+                                   "loai":  "verb",
+                                   "nghia":  "giới thiệu; đề xuất",
+                                   "vd_en":  "I recommend a story about the sea, maybe an old legend from Ly Son.",
+                                   "vd_vn":  "Mình đề xuất một câu chuyện về biển, có thể là một huyền thoại xưa của Lý Sơn."
+                               },
+                               {
+                                   "tu":  "Legend",
+                                   "ipa":  "/ˈledʒ.ənd/",
+                                   "loai":  "noun",
+                                   "nghia":  "huyền thoại",
+                                   "vd_en":  "I recommend a story about the sea, maybe an old legend from Ly Son.",
+                                   "vd_vn":  "Mình đề xuất một câu chuyện về biển, có thể là một huyền thoại xưa của Lý Sơn."
+                               },
+                               {
+                                   "tu":  "Recall",
+                                   "ipa":  "/rɪˈkɑːl/",
+                                   "loai":  "verb",
+                                   "nghia":  "gợi nhớ; nhớ lại",
+                                   "vd_en":  "Can you recall the story Grandma told us about the whale?",
+                                   "vd_vn":  "Bạn còn nhớ lại chuyện bà kể về cá Ông không?"
+                               },
+                               {
+                                   "tu":  "Represent",
+                                   "ipa":  "/ˌrep.rɪˈzent/",
+                                   "loai":  "verb",
+                                   "nghia":  "đại diện",
+                                   "vd_en":  "In that story, the whale is there to represent hope for every fisherman.",
+                                   "vd_vn":  "Trong chuyện đó, cá Ông đại diện cho niềm hy vọng của mọi ngư dân."
+                               },
+                               {
+                                   "tu":  "Conform",
+                                   "ipa":  "/kənˈfɔːrm/",
+                                   "loai":  "verb",
+                                   "nghia":  "tuân thủ",
+                                   "vd_en":  "The rules say our script must conform to a five-minute limit.",
+                                   "vd_vn":  "Luật nói kịch bản phải tuân thủ giới hạn năm phút."
+                               },
+                               {
+                                   "tu":  "Hyphen",
+                                   "ipa":  "/ˈhaɪ.fən/",
+                                   "loai":  "noun",
+                                   "nghia":  "dấu nối",
+                                   "vd_en":  "Wait, does five-minute need a hyphen?",
+                                   "vd_vn":  "Khoan, chữ five-minute có cần dấu nối không?"
+                               },
+                               {
+                                   "tu":  "Congress",
+                                   "ipa":  "/ˈkɑːŋ.ɡres/",
+                                   "loai":  "noun",
+                                   "nghia":  "quốc hội",
+                                   "vd_en":  "Yes, it does. My uncle says even Congress has time limits for every speech!",
+                                   "vd_vn":  "Có chứ. Chú mình bảo ngay cả quốc hội cũng giới hạn thời gian mỗi bài phát biểu!"
+                               },
+                               {
+                                   "tu":  "Deceive",
+                                   "ipa":  "/dɪˈsiːv/",
+                                   "loai":  "verb",
+                                   "nghia":  "lừa dối",
+                                   "vd_en":  "That seller tried to deceive a tourist. He sold her a fake pearl necklace.",
+                                   "vd_vn":  "Ông bán hàng kia định lừa một du khách. Ông ấy bán cho cô ấy chuỗi ngọc trai giả."
+                               },
+                               {
+                                   "tu":  "Refuse",
+                                   "ipa":  "/rɪˈfjuːz/",
+                                   "loai":  "verb",
+                                   "nghia":  "từ chối",
+                                   "vd_en":  "And I\u0027m sure he will refuse to give her money back.",
+                                   "vd_vn":  "Mà mình chắc ông ấy sẽ từ chối trả lại tiền."
+                               },
+                               {
+                                   "tu":  "Confront",
+                                   "ipa":  "/kənˈfrʌnt/",
+                                   "loai":  "verb",
+                                   "nghia":  "đương đầu",
+                                   "vd_en":  "We should confront him politely and explain the problem.",
+                                   "vd_vn":  "Tụi mình nên đối mặt với ông ấy một cách lịch sự và nói rõ vấn đề."
+                               },
+                               {
+                                   "tu":  "Consequence",
+                                   "ipa":  "/ˈkɑːn.sə.kwens/",
+                                   "loai":  "noun",
+                                   "nghia":  "hậu quả",
+                                   "vd_en":  "Tell him the consequence: tourists will stop coming to our market.",
+                                   "vd_vn":  "Nói cho ông ấy biết hậu quả: du khách sẽ không đến chợ mình nữa."
+                               },
+                               {
+                                   "tu":  "Strain",
+                                   "ipa":  "/streɪn/",
+                                   "loai":  "noun",
+                                   "nghia":  "căng thẳng",
+                                   "vd_en":  "Look at her face. You can see the strain after a long day.",
+                                   "vd_vn":  "Nhìn mặt cô ấy kìa. Thấy rõ sự căng thẳng sau một ngày dài."
+                               },
+                               {
+                                   "tu":  "Sympathy",
+                                   "ipa":  "/ˈsɪm.pə.θi/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự thông cảm",
+                                   "vd_en":  "I have so much sympathy for her. Let\u0027s walk with her to the market office.",
+                                   "vd_vn":  "Mình rất thông cảm với cô ấy. Mình cùng cô ấy đến ban quản lý chợ đi."
+                               },
+                               {
+                                   "tu":  "Repel",
+                                   "ipa":  "/rɪˈpel/",
+                                   "loai":  "verb",
+                                   "nghia":  "đẩy lùi",
+                                   "vd_en":  "Good idea. Together, honest people can repel bad sellers.",
+                                   "vd_vn":  "Ý hay. Người tử tế cùng nhau có thể đẩy lùi kẻ bán gian."
+                               }
                            ]
                 }
             ]
