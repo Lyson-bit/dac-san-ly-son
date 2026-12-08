@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-07T13:00:58",
-    "so_tap":  8,
+    "cap_nhat":  "2026-12-08T12:33:48",
+    "so_tap":  9,
     "tap":  [
                 {
                     "tap":  1,
@@ -1088,6 +1088,250 @@
                                    "nghia":  "đẩy lùi",
                                    "vd_en":  "Good idea. Together, honest people can repel bad sellers.",
                                    "vd_vn":  "Ý hay. Người tử tế cùng nhau có thể đẩy lùi kẻ bán gian."
+                               }
+                           ]
+                },
+                {
+                    "tap":  9,
+                    "unit":  "5",
+                    "chu_de":  "Thiết bị và thí nghiệm",
+                    "tieu_de":  "Unit 5: 29 từ mới",
+                    "ngay":  "2026-12-08",
+                    "giay":  407,
+                    "video":  "tep_tap_009_642b12c0w2.mp4",
+                    "bia":  "tep_tap_009_642b12c0w2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Experiment",
+                                   "ipa":  "/ɪkˈsper.ə.mənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "cuộc thí nghiệm",
+                                   "vd_en":  "Our science class will do an experiment on the beach tomorrow.",
+                                   "vd_vn":  "Lớp khoa học của mình sẽ làm một thí nghiệm ngoài bãi biển vào ngày mai."
+                               },
+                               {
+                                   "tu":  "Equipment",
+                                   "ipa":  "/ɪˈkwɪp.mənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "dụng cụ, thiết bị",
+                                   "vd_en":  "Great! I will carry all the equipment in my backpack.",
+                                   "vd_vn":  "Tuyệt! Mình sẽ mang hết dụng cụ trong ba lô."
+                               },
+                               {
+                                   "tu":  "Pure",
+                                   "ipa":  "/pjʊr/",
+                                   "loai":  "adjective",
+                                   "nghia":  "nguyên chất, thuần khiết",
+                                   "vd_en":  "We need pure sea water, not water from the harbor.",
+                                   "vd_vn":  "Tụi mình cần nước biển nguyên chất, không lấy nước ở cảng."
+                               },
+                               {
+                                   "tu":  "Element",
+                                   "ipa":  "/ˈel.ə.mənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhân tố, yếu tố",
+                                   "vd_en":  "Sunlight is the most important element in this test.",
+                                   "vd_vn":  "Ánh nắng là nhân tố quan trọng nhất trong bài thử này."
+                               },
+                               {
+                                   "tu":  "Generate",
+                                   "ipa":  "/ˈdʒen.ə.reɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "tạo ra, sinh ra",
+                                   "vd_en":  "The sun will generate enough heat to turn the water into salt.",
+                                   "vd_vn":  "Mặt trời sẽ tạo ra đủ nhiệt để biến nước thành muối."
+                               },
+                               {
+                                   "tu":  "Leak",
+                                   "ipa":  "/liːk/",
+                                   "loai":  "noun",
+                                   "nghia":  "chỗ rò rỉ",
+                                   "vd_en":  "Uncle Ba\u0027s boat has a small leak near the bottom.",
+                                   "vd_vn":  "Ghe của chú Ba có một chỗ rò nhỏ gần đáy."
+                               },
+                               {
+                                   "tu":  "Hammer",
+                                   "ipa":  "/ˈhæm.ɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "cây búa",
+                                   "vd_en":  "Pass me the hammer and those nails, please.",
+                                   "vd_vn":  "Đưa mình cây búa với mấy cây đinh kia nhé."
+                               },
+                               {
+                                   "tu":  "Durable",
+                                   "ipa":  "/ˈdʊr.ə.bəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "bền, lâu bền",
+                                   "vd_en":  "This wood is old, but it is still very durable.",
+                                   "vd_vn":  "Gỗ này cũ rồi nhưng vẫn rất bền."
+                               },
+                               {
+                                   "tu":  "Stuff",
+                                   "ipa":  "/stʌf/",
+                                   "loai":  "noun",
+                                   "nghia":  "đồ đạc, thứ",
+                                   "vd_en":  "Move all your stuff to the front so it stays dry.",
+                                   "vd_vn":  "Dời hết đồ đạc của bạn lên phía trước cho khỏi ướt."
+                               },
+                               {
+                                   "tu":  "Sleeve",
+                                   "ipa":  "/sliːv/",
+                                   "loai":  "noun",
+                                   "nghia":  "tay áo",
+                                   "vd_en":  "Careful! Your sleeve is touching the wet paint!",
+                                   "vd_vn":  "Cẩn thận! Tay áo bạn đang chạm vào sơn ướt kìa!"
+                               },
+                               {
+                                   "tu":  "Skeleton",
+                                   "ipa":  "/ˈskel.ə.t̬ən/",
+                                   "loai":  "noun",
+                                   "nghia":  "bộ xương",
+                                   "vd_en":  "Look, a whale skeleton! It is longer than our boat.",
+                                   "vd_vn":  "Nhìn kìa, một bộ xương cá voi! Nó dài hơn cả ghe của tụi mình."
+                               },
+                               {
+                                   "tu":  "Former",
+                                   "ipa":  "/ˈfɔːr.mɚ/",
+                                   "loai":  "adjective",
+                                   "nghia":  "trước đây, cũ",
+                                   "vd_en":  "This building was the former post office of the island.",
+                                   "vd_vn":  "Tòa nhà này trước đây là bưu điện của đảo."
+                               },
+                               {
+                                   "tu":  "Edition",
+                                   "ipa":  "/ɪˈdɪʃ.ən/",
+                                   "loai":  "noun",
+                                   "nghia":  "phiên bản, lần xuất bản",
+                                   "vd_en":  "The guide book is a new edition with many old photos.",
+                                   "vd_vn":  "Cuốn sách hướng dẫn là phiên bản mới, có nhiều ảnh xưa."
+                               },
+                               {
+                                   "tu":  "Section",
+                                   "ipa":  "/ˈsek.ʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "phần, khu vực",
+                                   "vd_en":  "Let\u0027s visit the section about old fishing boats next.",
+                                   "vd_vn":  "Tiếp theo mình xem khu vực về ghe đánh cá xưa nhé."
+                               },
+                               {
+                                   "tu":  "Elevator",
+                                   "ipa":  "/ˈel.ə.veɪ.t̬ɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "thang máy",
+                                   "vd_en":  "Is there an elevator? My legs are so tired.",
+                                   "vd_vn":  "Có thang máy không? Chân mình mỏi quá rồi."
+                               },
+                               {
+                                   "tu":  "Fund",
+                                   "ipa":  "/fʌnd/",
+                                   "loai":  "noun",
+                                   "nghia":  "quỹ",
+                                   "vd_en":  "Our English club needs a fund to buy new books.",
+                                   "vd_vn":  "Câu lạc bộ tiếng Anh của tụi mình cần một quỹ để mua sách mới."
+                               },
+                               {
+                                   "tu":  "Sponsor",
+                                   "ipa":  "/ˈspɑːn.sɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhà tài trợ; tài trợ",
+                                   "vd_en":  "Maybe a hotel near the port can sponsor us.",
+                                   "vd_vn":  "Có khi một khách sạn gần cảng sẽ tài trợ cho tụi mình."
+                               },
+                               {
+                                   "tu":  "Significant",
+                                   "ipa":  "/sɪɡˈnɪf.ɪ.kənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "quan trọng, đáng kể",
+                                   "vd_en":  "That would be a significant help for the club.",
+                                   "vd_vn":  "Đó sẽ là sự giúp đỡ đáng kể cho câu lạc bộ."
+                               },
+                               {
+                                   "tu":  "Sector",
+                                   "ipa":  "/ˈsek.tɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "mảng, khu vực, lĩnh vực",
+                                   "vd_en":  "Tourism is the biggest sector on our island now.",
+                                   "vd_vn":  "Du lịch bây giờ là lĩnh vực lớn nhất trên đảo mình."
+                               },
+                               {
+                                   "tu":  "Fulfill",
+                                   "ipa":  "/fʊlˈfɪl/",
+                                   "loai":  "verb",
+                                   "nghia":  "hoàn thành, thực hiện",
+                                   "vd_en":  "If they help us, we will fulfill our promise to teach English to the younger kids.",
+                                   "vd_vn":  "Nếu họ giúp, tụi mình sẽ thực hiện lời hứa dạy tiếng Anh cho các em nhỏ."
+                               },
+                               {
+                                   "tu":  "Proofreader",
+                                   "ipa":  "/ˈpruːfˌriː.dɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "người sửa bản in",
+                                   "vd_en":  "My article for the school newspaper needs a proofreader. Can you help?",
+                                   "vd_vn":  "Bài báo trường của mình cần người sửa bản in. Bạn giúp nhé?"
+                               },
+                               {
+                                   "tu":  "Proof",
+                                   "ipa":  "/pruːf/",
+                                   "loai":  "noun",
+                                   "nghia":  "bằng chứng",
+                                   "vd_en":  "Sure. But do you have proof for this number about tourists?",
+                                   "vd_vn":  "Được chứ. Mà bạn có bằng chứng cho con số du khách này không?"
+                               },
+                               {
+                                   "tu":  "Perspective",
+                                   "ipa":  "/pɚˈspek.tɪv/",
+                                   "loai":  "noun",
+                                   "nghia":  "góc nhìn, quan điểm",
+                                   "vd_en":  "Yes. I also added a fisherman\u0027s perspective on the sea.",
+                                   "vd_vn":  "Có. Mình còn thêm góc nhìn của một ngư dân về biển."
+                               },
+                               {
+                                   "tu":  "Presume",
+                                   "ipa":  "/prɪˈzuːm/",
+                                   "loai":  "verb",
+                                   "nghia":  "cho là, giả định",
+                                   "vd_en":  "I presume readers will love his stories.",
+                                   "vd_vn":  "Mình đoán là người đọc sẽ mê mấy câu chuyện của chú ấy."
+                               },
+                               {
+                                   "tu":  "General",
+                                   "ipa":  "/ˈdʒen.ɚ.əl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "chung, tổng quát",
+                                   "vd_en":  "I hope so. The general idea is simple: protect our beautiful island.",
+                                   "vd_vn":  "Mong vậy. Ý chung rất đơn giản: hãy bảo vệ hòn đảo xinh đẹp của mình."
+                               },
+                               {
+                                   "tu":  "Ray",
+                                   "ipa":  "/reɪ/",
+                                   "loai":  "noun",
+                                   "nghia":  "tia",
+                                   "vd_en":  "Look at the last ray of sunlight on the water.",
+                                   "vd_vn":  "Nhìn tia nắng cuối cùng trên mặt nước kìa."
+                               },
+                               {
+                                   "tu":  "Range",
+                                   "ipa":  "/reɪndʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "dãy, phạm vi",
+                                   "vd_en":  "From this hill, we can see a long range of mountains on the mainland.",
+                                   "vd_vn":  "Từ ngọn đồi này, tụi mình thấy cả một dãy núi dài trên đất liền."
+                               },
+                               {
+                                   "tu":  "Gain",
+                                   "ipa":  "/ɡeɪn/",
+                                   "loai":  "verb",
+                                   "nghia":  "thu được, đạt được",
+                                   "vd_en":  "Every day here, I gain a little more love for this place.",
+                                   "vd_vn":  "Mỗi ngày ở đây, mình lại thương nơi này thêm một chút."
+                               },
+                               {
+                                   "tu":  "Subject to",
+                                   "ipa":  "/ˈsʌb.dʒɪkt tuː/",
+                                   "loai":  "cụm tính từ",
+                                   "nghia":  "tùy thuộc vào",
+                                   "vd_en":  "Our boat trip tomorrow is subject to the weather, of course.",
+                                   "vd_vn":  "Chuyến đi ghe ngày mai tất nhiên còn tùy vào thời tiết."
                                }
                            ]
                 }
