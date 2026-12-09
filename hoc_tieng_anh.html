@@ -62,6 +62,7 @@ a{color:var(--sea)}
 .btn:hover{background:var(--sea-soft)}
 .btn[disabled]{opacity:.4;cursor:default;background:transparent}
 .btn.solid{background:var(--sea);color:var(--on-sea)}
+.btn.hoc-tt{background:var(--shallot);border-color:var(--shallot);color:#fff}.btn.hoc-tt[hidden]{display:none}
 /* Nút thích từng tập (đếm ẩn danh Abacus, mỗi máy 1 lượt / tập, như nút tim trang chủ) */
 .like{display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;border:1.5px solid #E0475B;background:transparent;color:#E0475B;font:600 .88rem var(--f-body);cursor:pointer;transition:transform .15s}
 .like:hover{background:rgba(224,71,91,.08)}
@@ -158,6 +159,12 @@ details.so summary{cursor:pointer;font-weight:700}
   .player video{max-height:72vh}
   .brand small{display:none}
 }
+/* v2.4 (09/12/2026, anh yêu cầu: video xem trên điện thoại phải full màn hình): khung video tràn sát 2 mép màn hình,
+   cao tới đúng chiều cao màn hình (video dọc 9:16), không bo góc; bấm "▶ Xem tập này" thì vào toàn màn hình luôn. */
+@media (max-width:640px){
+  .player{max-width:none;width:100vw;margin:0 calc(50% - 50vw);background:#000}
+  .player video{width:100vw;height:100vh;height:100svh;max-height:none;aspect-ratio:auto;border-radius:0;margin:0 auto}
+}
 /* ===== v2.0 (09/12/2026) – lớp kiểu "Than chì – Trading" (/kieuchu): tiêu đề BVP 800 sát chữ, nhãn + số JetBrains Mono ===== */
 h1,h2,h3{letter-spacing:-.02em}
 .intro h1{font-weight:800;letter-spacing:-.035em}
@@ -219,6 +226,10 @@ h1,h2,h3{letter-spacing:-.02em}
       .then(function(ab){return new Promise(function(ok,ko){AC.decodeAudioData(ab,ok,ko);});})
       .then(function(b){BUF[s]=b;phat(b);}).catch(function(){noiTTS(w);});
   }
+  function laDT(){return !!(window.matchMedia&&(matchMedia('(max-width:640px)').matches||matchMedia('(pointer:coarse) and (max-width:900px)').matches));}
+  function vaoToan(v){if(document.fullscreenElement||document.webkitFullscreenElement)return;var n=Date.now();if(v._fs&&n-v._fs<1500)return;v._fs=n;
+    try{if(v.requestFullscreen){var f=v.requestFullscreen({navigationUI:'hide'});if(f&&f.then)f.then(function(){try{if(screen.orientation&&screen.orientation.lock)screen.orientation.lock('portrait').catch(function(){});}catch(e){}}).catch(function(){});}
+      else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();}catch(e){}}
   function render(){
     app.innerHTML='';
     var tongTu=D.reduce(function(a,t){return a+t.tu.length;},0);
@@ -234,6 +245,10 @@ h1,h2,h3{letter-spacing:-.02em}
     ['contextmenu','dragstart'].forEach(function(ev){pl.addEventListener(ev,function(e){e.preventDefault();});});
     pl.appendChild(vid);
     /* xem hết video → mời góp ý: cuộn tới khung góp ý của tập, nháy viền */
+    /* v2.4 (anh dặn: "xem trên điện thoại là phải full màn hình"): điện thoại bấm phát (nút ▶ của video hay nút Xem tập này) → vào toàn màn hình,
+       khóa dọc nếu được; iPhone: bỏ playsinline để Safari tự phát toàn màn hình. */
+    if(laDT()){vid.playsInline=false;vid.removeAttribute('playsinline');}
+    vid.addEventListener('play',function(){if(laDT())vaoToan(vid);});
     vid.addEventListener('ended',function(){var g=document.getElementById('gopy');if(!g)return;g.scrollIntoView({block:'center',behavior:'smooth'});g.classList.remove('nhay');void g.offsetWidth;g.classList.add('nhay');});
     var info=el('div','ep');info.id='ep';var wk=el('div','ep-w');wk.id='epw';st.appendChild(pl);st.appendChild(info);st.appendChild(wk);app.appendChild(st);
     /* danh sách tập */
@@ -289,8 +304,14 @@ h1,h2,h3{letter-spacing:-.02em}
     var nv=el('div','nav-ep');
     var pv=el('button','btn','‹ Tập trước');pv.type='button';pv.disabled=i===0;pv.addEventListener('click',function(){mo(i-1,true);});
     var nx=el('button','btn','Tập sau ›');nx.type='button';nx.disabled=i===D.length-1;nx.addEventListener('click',function(){mo(i+1,true);});
-    var pl=el('button','btn solid','▶ Xem tập này');pl.type='button';pl.addEventListener('click',function(){var p=vid.play();if(p&&p.catch)p.catch(function(){});vid.scrollIntoView({block:'center',behavior:'smooth'});});
+    var pl=el('button','btn solid','▶ Xem tập này');pl.type='button';pl.addEventListener('click',function(){
+      /* v2.4: điện thoại → toàn màn hình ngay (gọi trong lúc bấm nút, trình duyệt mới cho phép); iPhone dùng webkitEnterFullscreen */
+      var dt=laDT();if(dt)vaoToan(vid);
+      var p=vid.play();if(p&&p.catch)p.catch(function(){});if(!dt)vid.scrollIntoView({block:'center',behavior:'smooth'});});
     nv.appendChild(pv);nv.appendChild(pl);nv.appendChild(nx);h.appendChild(nv);
+    /* v2.4: tập có bài học tương tác (videos/el/bai/index.json, xuất từ pa3.json) → nút Học trực tiếp */
+    var ht=el('a','btn solid hoc-tt','🎓 Học trực tiếp');ht.href='hoc_truc_tiep.html?tap='+t.tap;ht.hidden=true;var hw=el('div','nav-ep');hw.appendChild(ht);h.appendChild(hw);
+    (window._baiIx||(window._baiIx=fetch('videos/el/bai/index.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():{tap:[]};}).catch(function(){return {tap:[]};}))).then(function(j){if((j.tap||[]).indexOf(t.tap)>=0)ht.hidden=false;});
     var lk=el('button','like');lk.type='button';lk.innerHTML='<span class="tim" aria-hidden="true"></span><span class="chu"></span><span class="so"></span>';
     var lw=el('div','nav-ep');lw.appendChild(lk);h.appendChild(lw);info.appendChild(h);
     thich(t.tap,lk);

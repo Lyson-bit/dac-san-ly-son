@@ -2194,7 +2194,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.3</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.4</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -2495,9 +2495,12 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
   if(window.ResizeObserver)new ResizeObserver(doBar).observe(bar);else window.addEventListener("resize",doBar);
   /* Link Sheet chỉ nhận từ máy chủ sau khi đăng nhập (không nằm trong mã web) */
   function datSheet(u,k){var a=$("admSheet");if(a&&typeof u==="string"&&/^https:\/\/docs\.google\.com\/spreadsheets\/d\/[\w-]+\/edit(#gid=\d+)?$/.test(u)){a.href=u;a.hidden=false;}
-    var b=$("admKho");if(b&&typeof k==="string"&&/^https:\/\/drive\.google\.com\/drive\/(u\/\d+\/)?folders\/[\w-]+$/.test(k)){b.href=k;b.setAttribute("data-ok","1");}}
+    /* v2.4 (09/12/2026, anh chỉ định): SAVE = thư mục Drive "3. TRIỂN KHAI CLAUDE.MD/03_CHUNG_KHOAN/02_BAO_CAO_BDCK" (báo cáo /bdck).
+       Thư mục để quyền riêng (chỉ tài khoản Google của anh mở được) – biết link cũng không xem được. Apps Script có KHO_URL thì dùng link đó. */
+    var KHO_MD="https://drive.google.com/drive/folders/1kR0pzgalNw18K3pr-UVjg22RK-6DInvQ";
+    var b=$("admKho");if(b){b.href=(typeof k==="string"&&/^https:\/\/drive\.google\.com\/drive\/(u\/\d+\/)?folders\/[\w-]+$/.test(k))?k:KHO_MD;b.setAttribute("data-ok","1");}}
   /* Nút SAVE luôn hiện trong thanh quản trị; chưa nối thư mục Drive (Apps Script chưa có KHO_URL) thì bấm = hướng dẫn, không mở gì */
-  (function(){var k=$("admKho");if(k)k.addEventListener("click",function(e){if(k.getAttribute("data-ok")!=="1"){e.preventDefault();note("SAVE chưa nối thư mục: tạo thư mục Drive tên SAVE (Bị hạn chế) → Apps Script thêm thuộc tính KHO_URL = link thư mục → dán Code.gs mới → Triển khai lại (phiên bản mới). Xong đăng nhập lại là mở được.");}});})();
+  (function(){var k=$("admKho");if(k)k.addEventListener("click",function(e){if(k.getAttribute("data-ok")!=="1"){e.preventDefault();note("Đăng nhập quản trị xong mới mở được thư mục SAVE.");}});})();
   function vao(t,a){try{sessionStorage.setItem(KEY,t);}catch(e){}R.classList.add("adm");bar.hidden=false;doBar();ganMat();if(a)apDung(a);taiFb(true);}
   function ra(het){var t=tk();try{sessionStorage.removeItem(KEY);}catch(e){}R.classList.remove("adm");$("admBar").hidden=true;var sl=$("admSheet");sl.hidden=true;sl.removeAttribute("href");var kl=$("admKho");if(kl){kl.setAttribute("href","#");kl.removeAttribute("data-ok");}
     ["admFb","admMuc"].forEach(function(i){var d=$(i);if(d&&d.open)d.close();});
