@@ -956,6 +956,14 @@ a.th-race{display:none}
 /* v1.72: bảng thống kê có nhãn dài (nguồn, thiết bị, nút bấm) */
 .tim-days.w li{grid-template-columns:minmax(0,150px) 1fr 66px}.tim-days.w span{font-size:.84rem;line-height:1.25}.tim-days b small{font-weight:400;color:var(--muted);font-size:.78em}
 #admTim .tim-st{max-height:62vh;overflow:auto}
+/* v2.5 SAVE: 2 PDF mới nhất */
+#admSave .sv-r{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+#admSave .sv-r:first-child{border-top:0}
+#admSave .sv-t{min-width:0;display:flex;flex-direction:column;gap:2px}
+#admSave .sv-t b{overflow-wrap:anywhere;font-size:.92rem}
+#admSave .sv-t small{color:var(--muted);font-variant-numeric:tabular-nums}
+#admSave .sv-b{display:flex;gap:6px;flex:none}
+@media (max-width:480px){#admSave .sv-r{flex-direction:column;align-items:stretch}#admSave .sv-b .btn{flex:1}}
 #admAll.xn{background:#C8591A!important;border-color:#C8591A!important;color:#fff!important}
 /* v1.73: bảng Thống kê gọn */
 .tk-top{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 8px}
@@ -1152,14 +1160,15 @@ h2{font-weight:800}
 /* Đàn cá bơi (anh dặn 09/12: tông chuyên nghiệp, làm nổi đàn cá) – chỉ nền than chì:
    đầu trang: cá rõ gấp đôi, logo mờ phía sau dịu + bớt màu để không tranh; chân trang: nền "biển sâu" than chì → xanh ngọc đậm, cá sáng hơn */
 /* "WELCOME TO LY SON" là dòng to nhất đầu trang (anh yêu cầu 09/12): lớn hơn dòng ngày dương */
-/* v2.2 (09/12, anh: "to lên" rồi "cân đối 3 dòng"): thang 3 cỡ, mỗi bậc ~1,2 lần
+/* v2.5 (09/12, anh: "khe hở chữ rộng quá"): giãn chữ welcome .2em → .06em, khoảng trắng giữa từ hẹp lại.
+   v2.2 (09/12, anh: "to lên" rồi "cân đối 3 dòng"): thang 3 cỡ, mỗi bậc ~1,2 lần
    máy tính 18,4 / 14,4 / 12,5 px · điện thoại 15,2 / 12,8 / 11,2 px · ≤380 px 14 / 12,2 / 10,9 px */
-.welcome{font-size:1.15rem;letter-spacing:.2em;line-height:1.15}
-.welcome b{letter-spacing:.2em}
+.welcome{font-size:1.15rem;letter-spacing:.06em;word-spacing:-.25em;line-height:1.15}
+.welcome b{letter-spacing:.06em}
 .hd-date{font-size:.9rem;margin-top:3px}
 .hd-am{font-size:.78rem;margin-top:1px}
-@media (max-width:640px){.welcome{font-size:.95rem;letter-spacing:.14em}.welcome b{letter-spacing:.14em}.hd-date{font-size:.8rem}.hd-am{font-size:.7rem}}
-@media (max-width:380px){.welcome{font-size:.875rem;letter-spacing:.1em}.welcome b{letter-spacing:.1em}.hd-date{font-size:.76rem}.hd-am{font-size:.68rem}}
+@media (max-width:640px){.welcome{font-size:.95rem;letter-spacing:.05em}.welcome b{letter-spacing:.05em}.hd-date{font-size:.8rem}.hd-am{font-size:.7rem}}
+@media (max-width:380px){.welcome{font-size:.875rem;letter-spacing:.04em}.welcome b{letter-spacing:.04em}.hd-date{font-size:.76rem}.hd-am{font-size:.68rem}}
 /* v2.2 (09/12, anh yêu cầu): điện thoại – nút "Thu gọn / Thêm" ẩn các dòng phụ đầu trang
    (Hướng dẫn app, Hành trình 3D, Xếp hình, Học tiếng Anh, Cài app – Sáng/Tối + giờ LUÔN hiện, anh dặn); nhớ lựa chọn (localStorage lsd_hd_gon). Máy tính không có nút. */
 .hd-gon-btn{display:none}
@@ -2194,7 +2203,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.4</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.5</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -2342,9 +2351,9 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
   <button type="button" id="admTimBtn">📊 Thống kê</button>
   <button type="button" class="eye-btn" id="admAll" aria-pressed="true"><svg class="e-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3.2"/></svg><svg class="e-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7c2 0 3.8.7 5.3 1.7M22 12s-3.6 7-10 7c-2 0-3.8-.7-5.3-1.7"/><circle cx="12" cy="12" r="3.2"/><path d="M4 20 20 4"/></svg><span>Toàn trang: đang hiện</span></button>
   <a class="adm-link" id="admSheet" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 9v12"/></svg>Dữ liệu (Sheet)</a>
-  <!-- v2.0 (09/12/2026, anh yêu cầu): kho file riêng "SAVE" (PDF, giấy tờ…) = thư mục Google Drive "SAVE" của anh, Google kiểm quyền đăng nhập.
-       Link do Apps Script gửi sau khi đăng nhập quản trị (thuộc tính KHO_URL), KHÔNG nằm trong mã web; repo GitHub công khai nên không lưu file riêng ở đây. -->
-  <a class="adm-link" id="admKho" target="_blank" rel="noopener noreferrer" href="#" title="Thư mục Google Drive riêng SAVE"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><rect x="10" y="11" width="5" height="4" rx="1"/><path d="M11 11v-1a1.5 1.5 0 0 1 3 0v1"/></svg>SAVE</a>
+  <!-- v2.5 (09/12/2026, anh yêu cầu): SAVE = 2 PDF mới nhất (PDF của ngày mới nhất, tối đa 2) mở thẳng trên web, KHÔNG dẫn link Drive.
+       File riêng nằm trên Drive của anh; Apps Script (act save / save_file, chỉ khi đã đăng nhập quản trị) gửi PDF về; repo GitHub công khai không chứa PDF. -->
+  <button type="button" class="adm-link" id="admKho" title="2 PDF mới nhất"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><rect x="10" y="11" width="5" height="4" rx="1"/><path d="M11 11v-1a1.5 1.5 0 0 1 3 0v1"/></svg>SAVE</button>
   <button type="button" id="admOut">Thoát</button>
   <span class="adm-note" id="admNote" role="status"></span>
 </div>
@@ -2369,6 +2378,12 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
     <p class="fb-msg" id="admFbMsg" role="status"></p>
     <div class="story-actions"><button class="btn ghost" type="button" id="admReload">Tải lại</button><button class="btn ghost" type="button" id="admFbClose">Đóng</button></div>
   </div>
+</dialog>
+<dialog class="story adm-box" id="admSave" aria-labelledby="admSaveT">
+  <div class="story-head"><p class="eyebrow">Quản trị</p><h3 id="admSaveT">SAVE · PDF mới nhất</h3></div>
+  <div id="admSaveBody" aria-live="polite">Đang tải…</div>
+  <p class="adm-hint">Chỉ PDF của ngày mới nhất (tối đa 2 file). File riêng của anh, chỉ hiện khi đã đăng nhập quản trị.</p>
+  <div class="story-actions"><button class="btn ghost" type="button" id="admSaveReload">Tải lại</button><button class="btn ghost" type="button" id="admSaveClose">Đóng</button></div>
 </dialog>
 <dialog class="story adm-box" id="admTim" aria-labelledby="admTimT">
   <div class="story-head"><p class="eyebrow">Quản trị</p><h3 id="admTimT">Thống kê trang</h3></div>
@@ -2495,12 +2510,28 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
   if(window.ResizeObserver)new ResizeObserver(doBar).observe(bar);else window.addEventListener("resize",doBar);
   /* Link Sheet chỉ nhận từ máy chủ sau khi đăng nhập (không nằm trong mã web) */
   function datSheet(u,k){var a=$("admSheet");if(a&&typeof u==="string"&&/^https:\/\/docs\.google\.com\/spreadsheets\/d\/[\w-]+\/edit(#gid=\d+)?$/.test(u)){a.href=u;a.hidden=false;}
-    /* v2.4 (09/12/2026, anh chỉ định): SAVE = thư mục Drive "3. TRIỂN KHAI CLAUDE.MD/03_CHUNG_KHOAN/02_BAO_CAO_BDCK" (báo cáo /bdck).
-       Thư mục để quyền riêng (chỉ tài khoản Google của anh mở được) – biết link cũng không xem được. Apps Script có KHO_URL thì dùng link đó. */
-    var KHO_MD="https://drive.google.com/drive/folders/1kR0pzgalNw18K3pr-UVjg22RK-6DInvQ";
-    var b=$("admKho");if(b){b.href=(typeof k==="string"&&/^https:\/\/drive\.google\.com\/drive\/(u\/\d+\/)?folders\/[\w-]+$/.test(k))?k:KHO_MD;b.setAttribute("data-ok","1");}}
-  /* Nút SAVE luôn hiện trong thanh quản trị; chưa nối thư mục Drive (Apps Script chưa có KHO_URL) thì bấm = hướng dẫn, không mở gì */
-  (function(){var k=$("admKho");if(k)k.addEventListener("click",function(e){if(k.getAttribute("data-ok")!=="1"){e.preventDefault();note("Đăng nhập quản trị xong mới mở được thư mục SAVE.");}});})();
+  }
+  /* v2.5 (09/12/2026): SAVE – hộp 2 PDF mới nhất, mở / tải thẳng trên web (PDF gửi từ Apps Script dạng base64, không có link Drive) */
+  (function(){var k=$("admKho"),dl=$("admSave"),bd=$("admSaveBody");if(!k||!dl)return;
+    function kb(n){return n>=1024?(n/1024).toFixed(1)+" MB":n+" KB";}
+    function moFile(f,tai,nut){var w=null;if(!tai){try{w=window.open("","_blank");}catch(e){}}var cu=nut.textContent;nut.disabled=true;nut.textContent="Đang tải…";
+      goi({act:"save_file",id:f.id}).then(function(j){nut.disabled=false;nut.textContent=cu;
+        if(!j.ok||!j.b64){if(w)w.close();note(j.loi==="khong_co"?"File đã đổi, bấm Tải lại.":"Chưa mở được file.");return;}
+        var s=atob(j.b64),u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);
+        var url=URL.createObjectURL(new Blob([u],{type:"application/pdf"}));
+        if(w&&!tai){w.location.href=url;}else{var a=document.createElement("a");a.href=url;a.download=j.ten||f.ten;document.body.appendChild(a);a.click();a.remove();}
+        setTimeout(function(){URL.revokeObjectURL(url);},120000);})
+      .catch(function(){nut.disabled=false;nut.textContent=cu;if(w)w.close();note("Chưa mở được file (mạng yếu).");});}
+    function tai(){bd.textContent="Đang tải…";goi({act:"save"}).then(function(j){bd.innerHTML="";
+      if(!j.ok){bd.textContent=j.loi==="bad"?"Máy chủ chưa cập nhật phần SAVE (Apps Script cần Triển khai bản mới).":"Chưa tải được danh sách.";return;}
+      var fs=j.files||[];if(!fs.length){bd.textContent="Chưa có file PDF nào.";return;}
+      fs.forEach(function(f){var r=document.createElement("div");r.className="sv-r";var t=document.createElement("div");t.className="sv-t";
+        var b=document.createElement("b");b.textContent="📄 "+f.ten;var m=document.createElement("small");m.textContent=f.t+" · "+kb(f.kb);t.appendChild(b);t.appendChild(m);r.appendChild(t);
+        var g=document.createElement("div");g.className="sv-b";var o=document.createElement("button");o.type="button";o.className="btn";o.textContent="Mở";o.addEventListener("click",function(){moFile(f,false,o);});
+        var d2=document.createElement("button");d2.type="button";d2.className="btn ghost";d2.textContent="Tải về";d2.addEventListener("click",function(){moFile(f,true,d2);});g.appendChild(o);g.appendChild(d2);r.appendChild(g);bd.appendChild(r);});})
+      .catch(function(){bd.textContent="Chưa tải được (mạng yếu).";});}
+    k.addEventListener("click",function(){if(!tk()){note("Đăng nhập quản trị xong mới mở được SAVE.");return;}tai();if(dl.showModal)dl.showModal();else dl.setAttribute("open","");});
+    $("admSaveReload").addEventListener("click",tai);$("admSaveClose").addEventListener("click",function(){dl.close();});})();
   function vao(t,a){try{sessionStorage.setItem(KEY,t);}catch(e){}R.classList.add("adm");bar.hidden=false;doBar();ganMat();if(a)apDung(a);taiFb(true);}
   function ra(het){var t=tk();try{sessionStorage.removeItem(KEY);}catch(e){}R.classList.remove("adm");$("admBar").hidden=true;var sl=$("admSheet");sl.hidden=true;sl.removeAttribute("href");var kl=$("admKho");if(kl){kl.setAttribute("href","#");kl.removeAttribute("data-ok");}
     ["admFb","admMuc"].forEach(function(i){var d=$(i);if(d&&d.open)d.close();});
