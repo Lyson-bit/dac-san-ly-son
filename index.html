@@ -39,7 +39,7 @@ img{max-width:100%}
 .install-tip{position:fixed;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;background:var(--fg);color:var(--bg);padding:14px 16px;border-radius:10px;font-size:.92rem;line-height:1.5;box-shadow:0 6px 24px rgba(0,0,0,.25)}
 </style>
 <title>Đặc Sản Lý Sơn Quê Tôi</title>
-<script>/* v2.0 (09/12/2026): nền than chì (/kieuchu) là MẶC ĐỊNH; khách bấm "Sáng" thì nhớ lựa chọn */document.documentElement.setAttribute("data-theme","dark");try{var lsdNen=localStorage.getItem("lsd_nen");if(lsdNen==="light")document.documentElement.setAttribute("data-theme","light");var lsdCo=localStorage.getItem("lsd_co");if(["87.5","112.5","125","137.5"].indexOf(lsdCo)>=0)document.documentElement.style.fontSize=lsdCo+"%"}catch(e){}</script>
+<script>/* v2.0 (09/12/2026): nền than chì (/kieuchu) là MẶC ĐỊNH; khách bấm "Sáng" thì nhớ lựa chọn */document.documentElement.setAttribute("data-theme","dark");try{var lsdNen=localStorage.getItem("lsd_nen");if(lsdNen==="light")document.documentElement.setAttribute("data-theme","light");if(localStorage.getItem("lsd_hd_gon")==="1")document.documentElement.classList.add("hd-gon");var lsdCo=localStorage.getItem("lsd_co");if(["87.5","112.5","125","137.5"].indexOf(lsdCo)>=0)document.documentElement.style.fontSize=lsdCo+"%"}catch(e){}</script>
 <script>/* Mục bị người bán ẩn (lưu máy chủ, nhớ tạm trên máy khách để ẩn ngay khi mở trang) */
 window.lsdCssAn=function(a){return (a||[]).filter(function(x){return /^[a-z0-9-]{1,40}$/.test(x)}).map(function(x){if(x==="toan-trang")return "html:not(.adm) body>*:not(header):not(dialog):not(script):not(style):not(.adm-bar){display:none!important}html.adm main,html.adm footer{outline:3px dashed #C8591A;outline-offset:-3px}html.adm #admAll{background:#C8591A;border-color:#C8591A;color:#fff}";return "html:not(.adm) #"+x+",html:not(.adm) a[href='#"+x+"']{display:none!important}html.adm #"+x+"{outline:2px dashed #C8591A;outline-offset:-4px}html.adm #"+x+">*:not(.adm-sec-eye){opacity:.4}"}).join("")};
 try{var lsdAn=JSON.parse(localStorage.getItem("lsd_an")||"[]");if(lsdAn&&lsdAn.length){var lsdSt=document.createElement("style");lsdSt.id="anMucCss";lsdSt.textContent=lsdCssAn(lsdAn);document.head.appendChild(lsdSt)}if(sessionStorage.getItem("lsd_adm"))document.documentElement.classList.add("adm")}catch(e){}</script>
@@ -1152,10 +1152,27 @@ h2{font-weight:800}
 /* Đàn cá bơi (anh dặn 09/12: tông chuyên nghiệp, làm nổi đàn cá) – chỉ nền than chì:
    đầu trang: cá rõ gấp đôi, logo mờ phía sau dịu + bớt màu để không tranh; chân trang: nền "biển sâu" than chì → xanh ngọc đậm, cá sáng hơn */
 /* "WELCOME TO LY SON" là dòng to nhất đầu trang (anh yêu cầu 09/12): lớn hơn dòng ngày dương */
-.welcome{font-size:1.02rem;letter-spacing:.22em;line-height:1.15}
-.welcome b{letter-spacing:.22em}
-@media (max-width:640px){.welcome{font-size:.86rem;letter-spacing:.16em}.welcome b{letter-spacing:.16em}}
-@media (max-width:380px){.welcome{font-size:.76rem;letter-spacing:.12em}.welcome b{letter-spacing:.12em}}
+/* v2.2 (09/12, anh: "to lên" rồi "cân đối 3 dòng"): thang 3 cỡ, mỗi bậc ~1,2 lần
+   máy tính 18,4 / 14,4 / 12,5 px · điện thoại 15,2 / 12,8 / 11,2 px · ≤380 px 14 / 12,2 / 10,9 px */
+.welcome{font-size:1.15rem;letter-spacing:.2em;line-height:1.15}
+.welcome b{letter-spacing:.2em}
+.hd-date{font-size:.9rem;margin-top:3px}
+.hd-am{font-size:.78rem;margin-top:1px}
+@media (max-width:640px){.welcome{font-size:.95rem;letter-spacing:.14em}.welcome b{letter-spacing:.14em}.hd-date{font-size:.8rem}.hd-am{font-size:.7rem}}
+@media (max-width:380px){.welcome{font-size:.875rem;letter-spacing:.1em}.welcome b{letter-spacing:.1em}.hd-date{font-size:.76rem}.hd-am{font-size:.68rem}}
+/* v2.2 (09/12, anh yêu cầu): điện thoại – nút "Thu gọn / Thêm" ẩn các dòng phụ đầu trang
+   (Hướng dẫn app, Hành trình 3D, Xếp hình, Học tiếng Anh, Cài app – Sáng/Tối + giờ LUÔN hiện, anh dặn); nhớ lựa chọn (localStorage lsd_hd_gon). Máy tính không có nút. */
+.hd-gon-btn{display:none}
+@media (max-width:640px){
+  header.top .brand-box>.hd-gon-btn{display:inline-flex;align-items:center;gap:4px;grid-column:2;grid-row:5;justify-self:end;align-self:center;margin-top:4px;height:28px;padding:0 11px;border-radius:14px;border:1px solid var(--line);background:var(--surface,transparent);color:var(--muted);font:700 .66rem/1 var(--f-mono,monospace);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .hd-gon-btn:hover,.hd-gon-btn:focus-visible{color:var(--sea);border-color:var(--sea)}
+  .hd-gon-btn svg{width:11px;height:11px;transition:transform .2s}
+  :root.hd-gon header.top .th-links .th-pair,
+  :root.hd-gon header.top .wrap>.install-btn{display:none!important}
+  :root.hd-gon header.top .wrap::after{display:none}
+  :root.hd-gon header.top .brand-box>.hd-gon-btn{grid-row:4;margin-top:3px}
+  :root.hd-gon .hd-gon-btn svg{transform:rotate(180deg)}
+}
 :root[data-theme="dark"] .hero-text>.ca-hero{opacity:.85}
 :root[data-theme="dark"] .hero-text::before{opacity:.055;filter:saturate(.35)}
 :root[data-theme="dark"] footer.ft-bien{background:linear-gradient(180deg,#19191B 0,#1A2223 45%,#163032 100%)}
@@ -1196,6 +1213,7 @@ h2{font-weight:800}
         <span class="hd-clock" title="Giờ Lý Sơn (giờ Việt Nam)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><time id="hdClock"></time></span>
       </div>
       <span class="th-links"><a class="th-race" href="#thuyen-dua">Xếp hạng thuyền đua</a><span class="th-pair"><a class="th-race" href="#huong-dan-app">📘 Hướng dẫn app</a><a class="th-race" href="#hanh-trinh-3d">🎬 Hành trình 3D</a><a class="th-race" href="xep_hinh.html">🧩 Xếp hình thời 8x</a><a class="th-race th-el" href="hoc_tieng_anh.html">🧄 Học tiếng Anh cùng Đạt</a></span></span>
+      <button class="hd-gon-btn" id="hdGonBtn" type="button" aria-expanded="true" title="Ẩn / hiện các dòng phụ đầu trang"><span class="hd-gon-t">Thu gọn</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 7.5 6 4.5 9 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>
     <nav aria-label="Mục lục">
       <a href="#toi-co-don">Đảo tôi yêu</a><!-- v2.0 (09/12/2026, anh yêu cầu): gộp 2 mục menu "Tỏi cô đơn" + "Đảo tỏi" (2 mục liền nhau trên trang) -->
@@ -1227,6 +1245,8 @@ h2{font-weight:800}
 function cur(){return r.getAttribute("data-theme")||(q.matches?"dark":"light");}
 function show(){var c=cur();b.forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-th")===c?"true":"false");});}
 b.forEach(function(x){x.addEventListener("click",function(){var t=x.getAttribute("data-th");r.setAttribute("data-theme",t);try{localStorage.setItem("lsd_nen",t);}catch(e){}show();});});
+  /* v2.2: nút Thu gọn / Thêm đầu trang điện thoại */
+  (function(){var g=document.getElementById("hdGonBtn");if(!g)return;function ve(){var on=r.classList.contains("hd-gon");g.setAttribute("aria-expanded",on?"false":"true");g.querySelector(".hd-gon-t").textContent=on?"Thêm":"Thu gọn";}ve();g.addEventListener("click",function(){r.classList.toggle("hd-gon");try{localStorage.setItem("lsd_hd_gon",r.classList.contains("hd-gon")?"1":"0");}catch(e){}ve();});})();
 if(q.addEventListener)q.addEventListener("change",show);show();})();
 /* Âm lịch Việt Nam (thuật toán Hồ Ngọc Đức, múi giờ +7) + ngày lễ – dùng cho dòng #hdAm ở đầu trang web Lý Sơn (v2.0, 09/12/2026) */
 var AL=(function(){var F=Math.floor,PI=Math.PI,dr=PI/180;
@@ -2174,7 +2194,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.1</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.2</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
