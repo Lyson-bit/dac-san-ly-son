@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-09T14:02:44",
-    "so_tap":  11,
+    "cap_nhat":  "2026-12-09T16:45:51",
+    "so_tap":  12,
     "tap":  [
                 {
                     "tap":  1,
@@ -1708,6 +1708,250 @@
                                    "nghia":  "thuộc về nấu nướng",
                                    "vd_en":  "Grandpa says your culinary skills are getting better.",
                                    "vd_vn":  "Ông khen tay nghề nấu nướng của Đạt tiến bộ rồi."
+                               }
+                           ]
+                },
+                {
+                    "tap":  12,
+                    "unit":  "8",
+                    "chu_de":  "Giáo dục 1",
+                    "tieu_de":  "Unit 8: 29 từ mới",
+                    "ngay":  "2026-12-09",
+                    "giay":  1000,
+                    "video":  "tep_tap_012_ac89add2w2.mp4",
+                    "bia":  "tep_tap_012_ac89add2w2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Nursery",
+                                   "ipa":  "/ˈnɝː.sɚ.i/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhà trẻ",
+                                   "vd_en":  "I just dropped my little brother at the nursery.",
+                                   "vd_vn":  "Mình vừa gửi em trai ở nhà trẻ xong."
+                               },
+                               {
+                                   "tu":  "Register",
+                                   "ipa":  "/ˈredʒ.ɪ.stɚ/",
+                                   "loai":  "verb",
+                                   "nghia":  "đăng ký",
+                                   "vd_en":  "Now it\u0027s our turn. I want to register for the evening English class.",
+                                   "vd_vn":  "Giờ tới lượt tụi mình. Mình muốn đăng ký lớp tiếng Anh buổi tối."
+                               },
+                               {
+                                   "tu":  "Uniform",
+                                   "ipa":  "/ˈjuː.nə.fɔːrm/",
+                                   "loai":  "noun",
+                                   "nghia":  "đồng phục",
+                                   "vd_en":  "Wait, do adults need to wear a uniform?",
+                                   "vd_vn":  "Khoan, người lớn có phải mặc đồng phục không?"
+                               },
+                               {
+                                   "tu":  "Principal",
+                                   "ipa":  "/ˈprɪn.sə.pəl/",
+                                   "loai":  "noun",
+                                   "nghia":  "hiệu trưởng",
+                                   "vd_en":  "The principal says no, but please wear shoes.",
+                                   "vd_vn":  "Thầy hiệu trưởng bảo không, nhưng làm ơn mang giày."
+                               },
+                               {
+                                   "tu":  "Classmate",
+                                   "ipa":  "/ˈklæs.meɪt/",
+                                   "loai":  "noun",
+                                   "nghia":  "bạn cùng lớp",
+                                   "vd_en":  "Great! We are classmates again, like in grade one!",
+                                   "vd_vn":  "Tuyệt! Tụi mình lại là bạn cùng lớp, như hồi lớp một!"
+                               },
+                               {
+                                   "tu":  "Overview",
+                                   "ipa":  "/ˈoʊ.vɚ.vjuː/",
+                                   "loai":  "noun",
+                                   "nghia":  "tổng quan",
+                                   "vd_en":  "The teacher starts with an overview of the course.",
+                                   "vd_vn":  "Cô giáo mở đầu bằng phần tổng quan khóa học."
+                               },
+                               {
+                                   "tu":  "Blackboard",
+                                   "ipa":  "/ˈblæk.bɔːrd/",
+                                   "loai":  "noun",
+                                   "nghia":  "bảng đen",
+                                   "vd_en":  "She draws the whole plan on the blackboard.",
+                                   "vd_vn":  "Cô vẽ cả kế hoạch lên bảng đen."
+                               },
+                               {
+                                   "tu":  "Textbook",
+                                   "ipa":  "/ˈtekst.bʊk/",
+                                   "loai":  "noun",
+                                   "nghia":  "sách giáo khoa",
+                                   "vd_en":  "This new textbook is full of pictures!",
+                                   "vd_vn":  "Cuốn sách giáo khoa mới này nhiều hình ghê!"
+                               },
+                               {
+                                   "tu":  "Layout",
+                                   "ipa":  "/ˈleɪ.aʊt/",
+                                   "loai":  "noun",
+                                   "nghia":  "bố cục",
+                                   "vd_en":  "And the layout is so clear. I can find everything.",
+                                   "vd_vn":  "Bố cục rõ ràng quá. Tìm gì cũng thấy."
+                               },
+                               {
+                                   "tu":  "Lecture",
+                                   "ipa":  "/ˈlek.tʃɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "bài giảng",
+                                   "vd_en":  "Today\u0027s lecture is only forty minutes.",
+                                   "vd_vn":  "Bài giảng hôm nay chỉ bốn mươi phút."
+                               },
+                               {
+                                   "tu":  "Project",
+                                   "ipa":  "/ˈprɑː.dʒekt/",
+                                   "loai":  "noun",
+                                   "nghia":  "dự án",
+                                   "vd_en":  "Our first project starts today!",
+                                   "vd_vn":  "Dự án đầu tiên bắt đầu hôm nay!"
+                               },
+                               {
+                                   "tu":  "Essay",
+                                   "ipa":  "/ˈes.eɪ/",
+                                   "loai":  "noun",
+                                   "nghia":  "bài tiểu luận",
+                                   "vd_en":  "We each write an essay about our island.",
+                                   "vd_vn":  "Mỗi người viết một bài tiểu luận về hòn đảo của mình."
+                               },
+                               {
+                                   "tu":  "Object",
+                                   "ipa":  "/ˈɑːb.dʒɪkt/",
+                                   "loai":  "noun",
+                                   "nghia":  "mục tiêu, mục đích",
+                                   "vd_en":  "The object is to make readers want to visit.",
+                                   "vd_vn":  "Mục tiêu là khiến người đọc muốn ghé thăm."
+                               },
+                               {
+                                   "tu":  "Mistake",
+                                   "ipa":  "/mɪˈsteɪk/",
+                                   "loai":  "noun",
+                                   "nghia":  "lỗi sai",
+                                   "vd_en":  "I found one mistake: you wrote beautiful twenty times!",
+                                   "vd_vn":  "Mình thấy một lỗi: Đạt viết chữ đẹp hai mươi lần!"
+                               },
+                               {
+                                   "tu":  "Revise",
+                                   "ipa":  "/rɪˈvaɪz/",
+                                   "loai":  "verb",
+                                   "nghia":  "ôn lại, sửa lại",
+                                   "vd_en":  "Because it is beautiful! Okay, okay, I\u0027ll revise it.",
+                                   "vd_vn":  "Vì nó đẹp thật mà! Thôi được, mình sửa lại."
+                               },
+                               {
+                                   "tu":  "Practice",
+                                   "ipa":  "/ˈpræk.tɪs/",
+                                   "loai":  "verb",
+                                   "nghia":  "luyện tập",
+                                   "vd_en":  "The test is next week. We need to practice every day.",
+                                   "vd_vn":  "Tuần sau thi rồi. Phải luyện tập mỗi ngày."
+                               },
+                               {
+                                   "tu":  "Fail",
+                                   "ipa":  "/feɪl/",
+                                   "loai":  "verb",
+                                   "nghia":  "trượt, thất bại",
+                                   "vd_en":  "What if I fail? I\u0027m so nervous!",
+                                   "vd_vn":  "Lỡ mình trượt thì sao? Run quá!"
+                               },
+                               {
+                                   "tu":  "Improve",
+                                   "ipa":  "/ɪmˈpruːv/",
+                                   "loai":  "verb",
+                                   "nghia":  "cải thiện",
+                                   "vd_en":  "Then you try again. That\u0027s how people improve.",
+                                   "vd_vn":  "Thì thử lại. Ai cũng tiến bộ như vậy mà."
+                               },
+                               {
+                                   "tu":  "Examine",
+                                   "ipa":  "/ɪɡˈzæm.ɪn/",
+                                   "loai":  "verb",
+                                   "nghia":  "kiểm tra, xem xét kỹ",
+                                   "vd_en":  "The teacher will examine our speaking, one by one.",
+                                   "vd_vn":  "Cô sẽ kiểm tra kỹ phần nói của từng người."
+                               },
+                               {
+                                   "tu":  "Quantify",
+                                   "ipa":  "/ˈkwɑːn.t̬ə.faɪ/",
+                                   "loai":  "verb",
+                                   "nghia":  "định lượng",
+                                   "vd_en":  "Can you quantify how much you studied this week?",
+                                   "vd_vn":  "Đạt đo được tuần này mình học bao nhiêu không?"
+                               },
+                               {
+                                   "tu":  "Elementary",
+                                   "ipa":  "/ˌel.əˈmen.t̬ɚ.i/",
+                                   "loai":  "adjective",
+                                   "nghia":  "cơ bản, sơ cấp",
+                                   "vd_en":  "My English is still elementary. I need help.",
+                                   "vd_vn":  "Tiếng Anh của mình vẫn ở mức cơ bản. Cần người giúp."
+                               },
+                               {
+                                   "tu":  "Mentor",
+                                   "ipa":  "/ˈmen.tɔːr/",
+                                   "loai":  "noun",
+                                   "nghia":  "người hướng dẫn",
+                                   "vd_en":  "Then find a mentor, someone who has walked this road.",
+                                   "vd_vn":  "Vậy tìm một người hướng dẫn, người đã đi qua con đường này."
+                               },
+                               {
+                                   "tu":  "Primary",
+                                   "ipa":  "/ˈpraɪ.mer.i/",
+                                   "loai":  "adjective",
+                                   "nghia":  "thuộc tiểu học",
+                                   "vd_en":  "Mr. Nam taught at a primary school for ten years.",
+                                   "vd_vn":  "Thầy Nam từng dạy trường tiểu học mười năm."
+                               },
+                               {
+                                   "tu":  "Access",
+                                   "ipa":  "/ˈæk.ses/",
+                                   "loai":  "noun",
+                                   "nghia":  "quyền truy cập, sự tiếp cận",
+                                   "vd_en":  "He gave us access to his book collection.",
+                                   "vd_vn":  "Thầy cho tụi mình vào tủ sách của thầy."
+                               },
+                               {
+                                   "tu":  "Practical",
+                                   "ipa":  "/ˈpræk.tɪ.kəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "thực tế, thiết thực",
+                                   "vd_en":  "His advice is practical: speak first, grammar later.",
+                                   "vd_vn":  "Lời khuyên của thầy rất thực tế: nói trước, ngữ pháp sau."
+                               },
+                               {
+                                   "tu":  "Outstanding",
+                                   "ipa":  "/ˌaʊtˈstæn.dɪŋ/",
+                                   "loai":  "adjective",
+                                   "nghia":  "xuất sắc, nổi bật",
+                                   "vd_en":  "The results are here! Your speaking score is outstanding!",
+                                   "vd_vn":  "Có kết quả rồi! Điểm nói của Đạt xuất sắc!"
+                               },
+                               {
+                                   "tu":  "Degree",
+                                   "ipa":  "/dɪˈɡriː/",
+                                   "loai":  "noun",
+                                   "nghia":  "bằng cấp",
+                                   "vd_en":  "It\u0027s not a degree, but I\u0027m so proud!",
+                                   "vd_vn":  "Chưa phải bằng cấp, nhưng mình tự hào lắm!"
+                               },
+                               {
+                                   "tu":  "Regardless",
+                                   "ipa":  "/rɪˈɡɑːrd.ləs/",
+                                   "loai":  "adverb",
+                                   "nghia":  "bất chấp, dù sao đi nữa",
+                                   "vd_en":  "Regardless of the score, you never gave up.",
+                                   "vd_vn":  "Dù điểm thế nào, Đạt chưa bao giờ bỏ cuộc."
+                               },
+                               {
+                                   "tu":  "Holiday",
+                                   "ipa":  "/ˈhɑː.lə.deɪ/",
+                                   "loai":  "noun",
+                                   "nghia":  "kỳ nghỉ",
+                                   "vd_en":  "Now a short holiday, then the next course!",
+                                   "vd_vn":  "Giờ nghỉ một chút, rồi học khóa tiếp theo!"
                                }
                            ]
                 }
