@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-08T12:33:48",
-    "so_tap":  9,
+    "cap_nhat":  "2026-12-09T13:20:32",
+    "so_tap":  10,
     "tap":  [
                 {
                     "tap":  1,
@@ -1332,6 +1332,202 @@
                                    "nghia":  "tùy thuộc vào",
                                    "vd_en":  "Our boat trip tomorrow is subject to the weather, of course.",
                                    "vd_vn":  "Chuyến đi ghe ngày mai tất nhiên còn tùy vào thời tiết."
+                               }
+                           ]
+                },
+                {
+                    "tap":  10,
+                    "unit":  "6",
+                    "chu_de":  "Đồ ăn và thức uống 1",
+                    "tieu_de":  "Unit 6: 23 từ mới",
+                    "ngay":  "2026-12-09",
+                    "giay":  683,
+                    "video":  "tep_tap_010_cc598e1aw2.mp4",
+                    "bia":  "tep_tap_010_cc598e1aw2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Recipe",
+                                   "ipa":  "/ˈres.ə.pi/",
+                                   "loai":  "noun",
+                                   "nghia":  "công thức nấu ăn",
+                                   "vd_en":  "Grandma gave me her old recipe for fish cakes.",
+                                   "vd_vn":  "Bà đưa mình công thức làm chả cá ngày xưa của bà."
+                               },
+                               {
+                                   "tu":  "Flour",
+                                   "ipa":  "/ˈflaʊ.ɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "bột mì",
+                                   "vd_en":  "Do we need flour for the batter?",
+                                   "vd_vn":  "Mình có cần bột mì để làm bột áo không?"
+                               },
+                               {
+                                   "tu":  "Powder",
+                                   "ipa":  "/ˈpaʊ.dɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "bột",
+                                   "vd_en":  "Yes, and a spoon of chili powder.",
+                                   "vd_vn":  "Có, thêm một muỗng bột ớt nữa."
+                               },
+                               {
+                                   "tu":  "Pepper",
+                                   "ipa":  "/ˈpep.ɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "hạt tiêu",
+                                   "vd_en":  "How much pepper should I add?",
+                                   "vd_vn":  "Mình nên cho bao nhiêu tiêu?"
+                               },
+                               {
+                                   "tu":  "Vinegar",
+                                   "ipa":  "/ˈvɪn.ə.ɡɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "giấm",
+                                   "vd_en":  "Just a little, and a splash of vinegar at the end.",
+                                   "vd_vn":  "Một chút thôi, cuối cùng thêm chút giấm."
+                               },
+                               {
+                                   "tu":  "Tuna",
+                                   "ipa":  "/ˈtuː.nə/",
+                                   "loai":  "noun",
+                                   "nghia":  "cá ngừ",
+                                   "vd_en":  "The tuna here is so fresh!",
+                                   "vd_vn":  "Cá ngừ ở đây tươi quá!"
+                               },
+                               {
+                                   "tu":  "Shrimp",
+                                   "ipa":  "/ʃrɪmp/",
+                                   "loai":  "noun",
+                                   "nghia":  "tôm",
+                                   "vd_en":  "Let\u0027s buy some shrimp for Grandma\u0027s soup.",
+                                   "vd_vn":  "Mua ít tôm nấu canh cho bà nhé."
+                               },
+                               {
+                                   "tu":  "Steak",
+                                   "ipa":  "/steɪk/",
+                                   "loai":  "noun",
+                                   "nghia":  "thịt bò nướng",
+                                   "vd_en":  "Tourists at the hotel want steak, not fish.",
+                                   "vd_vn":  "Khách ở khách sạn muốn bò bít tết, không muốn cá."
+                               },
+                               {
+                                   "tu":  "Sausage",
+                                   "ipa":  "/ˈsɑː.sɪdʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "xúc xích",
+                                   "vd_en":  "The shop next door sells sausage and bacon too.",
+                                   "vd_vn":  "Tiệm bên cạnh cũng bán xúc xích và thịt xông khói."
+                               },
+                               {
+                                   "tu":  "Bacon",
+                                   "ipa":  "/ˈbeɪ.kən/",
+                                   "loai":  "noun",
+                                   "nghia":  "thịt xông khói",
+                                   "vd_en":  "The shop next door sells sausage and bacon too.",
+                                   "vd_vn":  "Tiệm bên cạnh cũng bán xúc xích và thịt xông khói."
+                               },
+                               {
+                                   "tu":  "Cabbage",
+                                   "ipa":  "/ˈkæb.ɪdʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "bắp cải",
+                                   "vd_en":  "Grandpa grows cabbage and spinach behind the house.",
+                                   "vd_vn":  "Ông trồng bắp cải và rau bó xôi sau nhà."
+                               },
+                               {
+                                   "tu":  "Spinach",
+                                   "ipa":  "/ˈspɪn.ɪtʃ/",
+                                   "loai":  "noun",
+                                   "nghia":  "rau bó xôi",
+                                   "vd_en":  "Grandpa grows cabbage and spinach behind the house.",
+                                   "vd_vn":  "Ông trồng bắp cải và rau bó xôi sau nhà."
+                               },
+                               {
+                                   "tu":  "Broccoli",
+                                   "ipa":  "/ˈbrɑː.kəl.i/",
+                                   "loai":  "noun",
+                                   "nghia":  "bông cải xanh",
+                                   "vd_en":  "Is that broccoli? It looks like a tiny tree!",
+                                   "vd_vn":  "Kia là bông cải xanh hả? Trông như cái cây tí hon!"
+                               },
+                               {
+                                   "tu":  "Cucumber",
+                                   "ipa":  "/ˈkjuː.kʌm.bɚ/",
+                                   "loai":  "noun",
+                                   "nghia":  "dưa leo",
+                                   "vd_en":  "Pick two cucumbers for the salad, please.",
+                                   "vd_vn":  "Hái giúp mình hai trái dưa leo làm gỏi nhé."
+                               },
+                               {
+                                   "tu":  "Squash",
+                                   "ipa":  "/skwɑːʃ/",
+                                   "loai":  "noun",
+                                   "nghia":  "quả bí",
+                                   "vd_en":  "This squash is huge! We can make soup for ten people.",
+                                   "vd_vn":  "Trái bí này to quá! Nấu canh đủ cho mười người."
+                               },
+                               {
+                                   "tu":  "Mushroom",
+                                   "ipa":  "/ˈmʌʃ.ruːm/",
+                                   "loai":  "noun",
+                                   "nghia":  "nấm",
+                                   "vd_en":  "And look, wild mushrooms after the rain.",
+                                   "vd_vn":  "Nhìn kìa, nấm rừng mọc sau mưa."
+                               },
+                               {
+                                   "tu":  "Juice",
+                                   "ipa":  "/dʒuːs/",
+                                   "loai":  "noun",
+                                   "nghia":  "nước ép",
+                                   "vd_en":  "It\u0027s so hot. I\u0027d like a cold orange juice.",
+                                   "vd_vn":  "Nóng quá. Mình muốn một ly nước cam lạnh."
+                               },
+                               {
+                                   "tu":  "Lemonade",
+                                   "ipa":  "/ˌlem.əˈneɪd/",
+                                   "loai":  "noun",
+                                   "nghia":  "nước chanh",
+                                   "vd_en":  "I\u0027ll have lemonade with fresh mint.",
+                                   "vd_vn":  "Mình uống nước chanh với bạc hà tươi."
+                               },
+                               {
+                                   "tu":  "Mint",
+                                   "ipa":  "/mɪnt/",
+                                   "loai":  "noun",
+                                   "nghia":  "bạc hà",
+                                   "vd_en":  "I\u0027ll have lemonade with fresh mint.",
+                                   "vd_vn":  "Mình uống nước chanh với bạc hà tươi."
+                               },
+                               {
+                                   "tu":  "Sour",
+                                   "ipa":  "/saʊr/",
+                                   "loai":  "adjective",
+                                   "nghia":  "chua",
+                                   "vd_en":  "Wow, this lemon is really sour!",
+                                   "vd_vn":  "Trời, chanh này chua thật!"
+                               },
+                               {
+                                   "tu":  "Dessert",
+                                   "ipa":  "/dɪˈzɝːt/",
+                                   "loai":  "noun",
+                                   "nghia":  "món tráng miệng",
+                                   "vd_en":  "For the birthday party, I made a mango dessert.",
+                                   "vd_vn":  "Cho tiệc sinh nhật, mình làm món tráng miệng xoài."
+                               },
+                               {
+                                   "tu":  "Vegetarian",
+                                   "ipa":  "/ˌvedʒ.əˈter.i.ən/",
+                                   "loai":  "noun",
+                                   "nghia":  "người ăn chay",
+                                   "vd_en":  "My uncle is a vegetarian, so let\u0027s cook some tofu too.",
+                                   "vd_vn":  "Chú mình ăn chay, nên nấu thêm ít đậu phụ nhé."
+                               },
+                               {
+                                   "tu":  "Champagne",
+                                   "ipa":  "/ʃæmˈpeɪn/",
+                                   "loai":  "noun",
+                                   "nghia":  "rượu sâm banh",
+                                   "vd_en":  "The adults can have champagne, and we can drink juice.",
+                                   "vd_vn":  "Người lớn uống sâm banh, còn tụi mình uống nước ép."
                                }
                            ]
                 }
