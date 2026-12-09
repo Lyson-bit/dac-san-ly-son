@@ -1149,6 +1149,17 @@ h2{font-weight:800}
 :root[data-theme="dark"] .order .eyebrow{color:#5B5C63}
 :root[data-theme="dark"] header.top{background:color-mix(in srgb,#1E1E20 88%,transparent)}
 :root[data-theme="dark"] footer{background:#19191B}
+/* Đàn cá bơi (anh dặn 09/12: tông chuyên nghiệp, làm nổi đàn cá) – chỉ nền than chì:
+   đầu trang: cá rõ gấp đôi, logo mờ phía sau dịu + bớt màu để không tranh; chân trang: nền "biển sâu" than chì → xanh ngọc đậm, cá sáng hơn */
+/* "WELCOME TO LY SON" là dòng to nhất đầu trang (anh yêu cầu 09/12): lớn hơn dòng ngày dương */
+.welcome{font-size:1.02rem;letter-spacing:.22em;line-height:1.15}
+.welcome b{letter-spacing:.22em}
+@media (max-width:640px){.welcome{font-size:.86rem;letter-spacing:.16em}.welcome b{letter-spacing:.16em}}
+@media (max-width:380px){.welcome{font-size:.76rem;letter-spacing:.12em}.welcome b{letter-spacing:.12em}}
+:root[data-theme="dark"] .hero-text>.ca-hero{opacity:.85}
+:root[data-theme="dark"] .hero-text::before{opacity:.055;filter:saturate(.35)}
+:root[data-theme="dark"] footer.ft-bien{background:linear-gradient(180deg,#19191B 0,#1A2223 45%,#163032 100%)}
+:root[data-theme="dark"] footer.ft-bien .ca-nen{opacity:.9}
 </style>
 
 </head>
@@ -2163,7 +2174,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.0</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.1</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -2178,7 +2189,8 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
   function col(){var c=getComputedStyle(document.documentElement).getPropertyValue('--sea').trim()||'#0D6B72';return c;}
   var C=col();
   function leader(d,tt){var u=(tt*d.sp+d.ph)%1.6/1.6;var px=d.dir>0?(-0.15+u*1.3)*W:(1.15-u*1.3)*W;return [px,(d.y+Math.sin(tt*.5+d.ph)*.08)*H];}
-  function fish(px,py,a,s,fl){x.save();x.translate(px,py);x.rotate(a);x.scale(s,s);x.beginPath();x.ellipse(0,0,9,3.4,0,0,6.283);x.fill();x.beginPath();x.moveTo(-7,0);x.lineTo(-14,-4.2+fl);x.lineTo(-12.5,0);x.lineTo(-14,4.2+fl);x.closePath();x.fill();x.restore();}
+  /* v2.0 (09/12/2026): thêm vệt ánh bạc trên lưng cá (vảy bắt sáng) – cá nổi và "thật" hơn trên nền than chì */
+  function fish(px,py,a,s,fl){x.save();x.translate(px,py);x.rotate(a);x.scale(s,s);x.beginPath();x.ellipse(0,0,9,3.4,0,0,6.283);x.fill();var fs=x.fillStyle;x.fillStyle='rgba(255,255,255,.42)';x.beginPath();x.ellipse(1.5,-1.2,5.4,1.05,0,0,6.283);x.fill();x.fillStyle=fs;x.beginPath();x.moveTo(-7,0);x.lineTo(-14,-4.2+fl);x.lineTo(-12.5,0);x.lineTo(-14,4.2+fl);x.closePath();x.fill();x.restore();}
   function draw(){x.clearRect(0,0,W,H);
     for(var r=0;O.ray!==false&&r<7;r++){var bx=(r*.145+.05+Math.sin(t*.07+r*1.7)*.02)*W,w0=1.5+(r%3),w1=w0*2.2,g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(255,255,255,.10)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.globalAlpha=1;x.beginPath();x.moveTo(bx,0);x.lineTo(bx+w0,0);x.lineTo(bx-H*.18+w1,H);x.lineTo(bx-H*.18,H);x.closePath();x.fill();}   // tia nắng mảnh, mờ dần xuống đáy (anh yêu cầu sọc nhỏ xíu)
     x.globalAlpha=.55;x.fillStyle=C;
