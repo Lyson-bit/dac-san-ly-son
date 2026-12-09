@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-09T13:20:32",
-    "so_tap":  10,
+    "cap_nhat":  "2026-12-09T14:02:44",
+    "so_tap":  11,
     "tap":  [
                 {
                     "tap":  1,
@@ -1528,6 +1528,186 @@
                                    "nghia":  "rượu sâm banh",
                                    "vd_en":  "The adults can have champagne, and we can drink juice.",
                                    "vd_vn":  "Người lớn uống sâm banh, còn tụi mình uống nước ép."
+                               }
+                           ]
+                },
+                {
+                    "tap":  11,
+                    "unit":  "7",
+                    "chu_de":  "Đồ ăn và thức uống 2",
+                    "tieu_de":  "Unit 7: 21 từ mới",
+                    "ngay":  "2026-12-09",
+                    "giay":  766,
+                    "video":  "tep_tap_011_00892362w2.mp4",
+                    "bia":  "tep_tap_011_00892362w2.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Barbecue",
+                                   "ipa":  "/ˈbɑːr.bə.kjuː/",
+                                   "loai":  "noun",
+                                   "nghia":  "tiệc nướng ngoài trời",
+                                   "vd_en":  "Let\u0027s have a barbecue on the beach this Saturday!",
+                                   "vd_vn":  "Thứ bảy này mình làm tiệc nướng trên bãi biển nhé!"
+                               },
+                               {
+                                   "tu":  "Ingredient",
+                                   "ipa":  "/ɪnˈɡriː.di.ənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "nguyên liệu",
+                                   "vd_en":  "Great! I\u0027ll write down every ingredient we need.",
+                                   "vd_vn":  "Hay đó! Mình sẽ ghi lại mọi nguyên liệu cần mua."
+                               },
+                               {
+                                   "tu":  "Spice",
+                                   "ipa":  "/spaɪs/",
+                                   "loai":  "noun",
+                                   "nghia":  "gia vị",
+                                   "vd_en":  "Don\u0027t forget the spice from Grandma\u0027s garden.",
+                                   "vd_vn":  "Đừng quên gia vị trong vườn của bà."
+                               },
+                               {
+                                   "tu":  "Sample",
+                                   "ipa":  "/ˈsæm.pəl/",
+                                   "loai":  "noun",
+                                   "nghia":  "mẫu thử",
+                                   "vd_en":  "The shop gives a free sample of garlic sauce.",
+                                   "vd_vn":  "Tiệm cho thử miễn phí một mẫu nước sốt tỏi."
+                               },
+                               {
+                                   "tu":  "Taste",
+                                   "ipa":  "/teɪst/",
+                                   "loai":  "noun",
+                                   "nghia":  "vị",
+                                   "vd_en":  "Mmm, I love the taste! Let\u0027s buy ten bottles.",
+                                   "vd_vn":  "Ừm, vị ngon quá! Mua mười chai luôn."
+                               },
+                               {
+                                   "tu":  "Kettle",
+                                   "ipa":  "/ˈket.əl/",
+                                   "loai":  "noun",
+                                   "nghia":  "ấm đun nước",
+                                   "vd_en":  "Can you boil some water in the kettle?",
+                                   "vd_vn":  "Đạt đun giúp ít nước bằng ấm nhé?"
+                               },
+                               {
+                                   "tu":  "Stove",
+                                   "ipa":  "/stoʊv/",
+                                   "loai":  "noun",
+                                   "nghia":  "bếp lò",
+                                   "vd_en":  "Sure. I\u0027ll put the pot on the stove too.",
+                                   "vd_vn":  "Được. Mình bắc luôn nồi lên bếp."
+                               },
+                               {
+                                   "tu":  "Steam",
+                                   "ipa":  "/stiːm/",
+                                   "loai":  "noun",
+                                   "nghia":  "hơi nước",
+                                   "vd_en":  "Be careful, the steam is very hot!",
+                                   "vd_vn":  "Cẩn thận, hơi nước nóng lắm!"
+                               },
+                               {
+                                   "tu":  "Refrigerator",
+                                   "ipa":  "/rɪˈfrɪdʒ.ə.reɪ.tər/",
+                                   "loai":  "noun",
+                                   "nghia":  "tủ lạnh",
+                                   "vd_en":  "Where is the fish? Is it in the refrigerator?",
+                                   "vd_vn":  "Cá đâu rồi? Trong tủ lạnh hả?"
+                               },
+                               {
+                                   "tu":  "Freeze",
+                                   "ipa":  "/friːz/",
+                                   "loai":  "verb",
+                                   "nghia":  "làm đông lạnh",
+                                   "vd_en":  "Yes. I\u0027ll freeze it, so it stays good until Saturday.",
+                                   "vd_vn":  "Ừ. Mình để đông lạnh cho tươi tới thứ bảy."
+                               },
+                               {
+                                   "tu":  "Grill",
+                                   "ipa":  "/ɡrɪl/",
+                                   "loai":  "verb",
+                                   "nghia":  "nướng trên vỉ",
+                                   "vd_en":  "Let me grill the squid first. It cooks fast.",
+                                   "vd_vn":  "Để mình nướng mực trước. Mực chín nhanh."
+                               },
+                               {
+                                   "tu":  "Roast",
+                                   "ipa":  "/roʊst/",
+                                   "loai":  "verb",
+                                   "nghia":  "quay, nướng lò",
+                                   "vd_en":  "Then we can roast the chicken slowly.",
+                                   "vd_vn":  "Rồi mình quay gà từ từ."
+                               },
+                               {
+                                   "tu":  "Rib",
+                                   "ipa":  "/rɪb/",
+                                   "loai":  "noun",
+                                   "nghia":  "xương sườn",
+                                   "vd_en":  "These pork ribs smell amazing!",
+                                   "vd_vn":  "Mấy miếng sườn heo này thơm quá!"
+                               },
+                               {
+                                   "tu":  "Toast",
+                                   "ipa":  "/toʊst/",
+                                   "loai":  "noun",
+                                   "nghia":  "bánh mì nướng",
+                                   "vd_en":  "Oh no, the toast is black! Who was watching it?",
+                                   "vd_vn":  "Ôi, bánh mì nướng cháy đen rồi! Ai trông vậy?"
+                               },
+                               {
+                                   "tu":  "Mix-up",
+                                   "ipa":  "/ˈmɪks ʌp/",
+                                   "loai":  "verb",
+                                   "nghia":  "trộn lẫn, làm lẫn lộn",
+                                   "vd_en":  "Please don\u0027t mix-up the sugar and the salt this time!",
+                                   "vd_vn":  "Lần này đừng trộn lẫn đường với muối nhé!"
+                               },
+                               {
+                                   "tu":  "Mixture",
+                                   "ipa":  "/ˈmɪks.tʃər/",
+                                   "loai":  "noun",
+                                   "nghia":  "hỗn hợp",
+                                   "vd_en":  "Relax, I made a sweet mixture for the sauce.",
+                                   "vd_vn":  "Yên tâm, mình pha một hỗn hợp ngọt cho nước sốt."
+                               },
+                               {
+                                   "tu":  "Salty",
+                                   "ipa":  "/ˈsɔːl.ti/",
+                                   "loai":  "adjective",
+                                   "nghia":  "mặn",
+                                   "vd_en":  "Let me try it… Ugh! It\u0027s so salty!",
+                                   "vd_vn":  "Để mình thử… Trời! Mặn chát!"
+                               },
+                               {
+                                   "tu":  "Flavor",
+                                   "ipa":  "/ˈfleɪ.vər/",
+                                   "loai":  "noun",
+                                   "nghia":  "hương vị",
+                                   "vd_en":  "Oops. I guess the flavor is… a surprise?",
+                                   "vd_vn":  "Ấy chết. Chắc hương vị này là… bất ngờ?"
+                               },
+                               {
+                                   "tu":  "Appetite",
+                                   "ipa":  "/ˈæp.ə.taɪt/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự thèm ăn",
+                                   "vd_en":  "Everyone is here, and they all have a big appetite!",
+                                   "vd_vn":  "Mọi người tới đủ rồi, ai cũng đói meo!"
+                               },
+                               {
+                                   "tu":  "Beverage",
+                                   "ipa":  "/ˈbev.ər.ɪdʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "đồ uống",
+                                   "vd_en":  "I\u0027ll bring the beverage: coconut water for everyone.",
+                                   "vd_vn":  "Mình mang đồ uống ra: nước dừa cho mọi người."
+                               },
+                               {
+                                   "tu":  "Culinary",
+                                   "ipa":  "/ˈkʌl.ɪ.ner.i/",
+                                   "loai":  "adjective",
+                                   "nghia":  "thuộc về nấu nướng",
+                                   "vd_en":  "Grandpa says your culinary skills are getting better.",
+                                   "vd_vn":  "Ông khen tay nghề nấu nướng của Đạt tiến bộ rồi."
                                }
                            ]
                 }
