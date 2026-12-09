@@ -94,8 +94,15 @@ mark.r{background:var(--red2)}
 /* thẻ công thức */
 .rc{margin-top:16px}
 .rc-g{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px}
-.rc-g span{aspect-ratio:1;border-radius:10px;background:#232427;border:1px solid var(--bd);display:grid;place-items:center;font:normal 1.25rem/1 "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;filter:grayscale(1);opacity:.35;transition:.3s}
-.rc-g span.co{filter:none;opacity:1;background:var(--tea2);border-color:var(--tea3)}
+.rc p{margin:8px 0 0}
+.rc-g button{aspect-ratio:1;min-width:0;border-radius:10px;background:#232427;border:1px solid var(--bd);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:2px;color:var(--mu);cursor:pointer;transition:.3s}
+.rc-g button i{font:normal 1.2rem/1 "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;filter:grayscale(1);opacity:.45}
+.rc-g button small{font:700 .58rem/1.1 JBM,Consolas,monospace;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.7}
+.rc-g button:hover{border-color:var(--cy)}
+.rc-g button.co{background:var(--tea2);border-color:var(--tea3);color:var(--tx)}
+.rc-g button.co i{filter:none;opacity:1}
+.rc-g button.co small{opacity:1}
+@media (max-width:640px){.rc-g{grid-template-columns:repeat(5,1fr)}}
 /* hội thoại */
 .chat{display:flex;flex-direction:column;gap:10px}
 .bub{max-width:86%;padding:10px 14px;border-radius:16px;background:var(--pan2);border:1px solid var(--bd);text-align:left;cursor:pointer}
@@ -344,9 +351,13 @@ function veVideo(){var sec=el('section','pan vd');sec.hidden=true;sec.setAttribu
 function veTabs(){tabsEl.innerHTML='';FR.forEach(function(f,i){if(!f.tab)return;var b=el('button','pill',f.tab);b.type='button';var j=i;while(j+1<FR.length&&!FR[j+1].tab)j++;if(cur>=i&&cur<=j)b.classList.add('on');b.addEventListener('click',function(){moKhung(i,true);});tabsEl.appendChild(b);});
   var on=tabsEl.querySelector('.on');if(on)try{tabsEl.scrollTo({left:on.offsetLeft-tabsEl.clientWidth/2+on.offsetWidth/2,behavior:'smooth'});}catch(e){}
   if(progEl)progEl.firstChild.style.width=(100*(cur+1)/FR.length)+'%';}
-function veRC(){rcEl.innerHTML='';var h=el('div','pan-h');h.appendChild(el('span','lb','Thẻ công thức'));var so=el('span','lb');so.appendChild(el('b',null,st.hoc.length+' / '+T.length));h.appendChild(so);rcEl.appendChild(h);
+/* bộ sưu tập từ của bài: ô sáng = đã học thẻ đó; bấm ô = mở đúng thẻ từ (anh hỏi 09/12 "bị lỗi gì à" khi thấy toàn ô xám) */
+function veRC(){rcEl.innerHTML='';var h=el('div','pan-h');h.appendChild(el('span','lb','Bộ sưu tập từ'));var so=el('span','lb');so.appendChild(el('b',null,st.hoc.length+' / '+T.length));h.appendChild(so);rcEl.appendChild(h);
   var b=el('div','bar');var i=el('i');i.style.background='var(--gr)';i.style.width=(T.length?100*st.hoc.length/T.length:0)+'%';b.appendChild(i);rcEl.appendChild(b);
-  var g=el('div','rc-g');T.forEach(function(w){var s=el('span',st.hoc.indexOf(w.tu)>=0?'co':null,w.emo||'•');s.title=w.tu;g.appendChild(s);});rcEl.appendChild(g);}
+  rcEl.appendChild(el('p','sm mut',st.hoc.length>=T.length&&T.length?'✓ Đã sưu tập đủ '+T.length+' từ của bài.':'Học thẻ từ nào, ô đó sáng lên. Bấm một ô để mở ngay thẻ từ đó.'));
+  var g=el('div','rc-g');T.forEach(function(w){var co=st.hoc.indexOf(w.tu)>=0;var s=el('button',co?'co':null);s.type='button';s.title=w.tu+(co?' · đã học':' · chưa học');s.setAttribute('aria-label',s.title);
+    s.appendChild(el('i',null,w.emo||w.tu.charAt(0).toUpperCase()));s.appendChild(el('small',null,w.tu));
+    s.addEventListener('click',function(){for(var k=0;k<FR.length;k++){var f=FR[k];if(f.k==='the'&&D.chuong[f.c].the[f.w]===w){moKhung(k,true);return;}}});g.appendChild(s);});rcEl.appendChild(g);}
 function hoc(w){if(st.hoc.indexOf(w)<0){st.hoc.push(w);luu();veRC();veKpi();}}
 function moKhung(i,cuon){cur=Math.max(0,Math.min(i,FR.length-1));st.b=cur;luu();dungAm();dungNghe();
   panEl.innerHTML='';panEl.classList.remove('vao');void panEl.offsetWidth;panEl.classList.add('vao');
