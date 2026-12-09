@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Tỏi cô đơn, tỏi nhiều tép, hành tím và hải sản khô đảo Lý Sơn. Đặt hàng qua Zalo 0363 594 167.">
-<meta name="theme-color" content="#0D6B72">
+<meta name="theme-color" content="#1E1E20">
 <!-- v1.75: ảnh và chữ hiện ra khi chia sẻ link qua Zalo/Facebook (ảnh tạo bằng icons_goc/ve_og.js; đổi ảnh thì đặt tên file mới) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Đặc Sản Lý Sơn Quê Tôi">
@@ -39,7 +39,7 @@ img{max-width:100%}
 .install-tip{position:fixed;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;background:var(--fg);color:var(--bg);padding:14px 16px;border-radius:10px;font-size:.92rem;line-height:1.5;box-shadow:0 6px 24px rgba(0,0,0,.25)}
 </style>
 <title>Đặc Sản Lý Sơn Quê Tôi</title>
-<script>try{var lsdNen=localStorage.getItem("lsd_nen");if(lsdNen==="light"||lsdNen==="dark")document.documentElement.setAttribute("data-theme",lsdNen);var lsdCo=localStorage.getItem("lsd_co");if(["87.5","112.5","125","137.5"].indexOf(lsdCo)>=0)document.documentElement.style.fontSize=lsdCo+"%"}catch(e){}</script>
+<script>/* v2.0 (09/12/2026): nền than chì (/kieuchu) là MẶC ĐỊNH; khách bấm "Sáng" thì nhớ lựa chọn */document.documentElement.setAttribute("data-theme","dark");try{var lsdNen=localStorage.getItem("lsd_nen");if(lsdNen==="light")document.documentElement.setAttribute("data-theme","light");var lsdCo=localStorage.getItem("lsd_co");if(["87.5","112.5","125","137.5"].indexOf(lsdCo)>=0)document.documentElement.style.fontSize=lsdCo+"%"}catch(e){}</script>
 <script>/* Mục bị người bán ẩn (lưu máy chủ, nhớ tạm trên máy khách để ẩn ngay khi mở trang) */
 window.lsdCssAn=function(a){return (a||[]).filter(function(x){return /^[a-z0-9-]{1,40}$/.test(x)}).map(function(x){if(x==="toan-trang")return "html:not(.adm) body>*:not(header):not(dialog):not(script):not(style):not(.adm-bar){display:none!important}html.adm main,html.adm footer{outline:3px dashed #C8591A;outline-offset:-3px}html.adm #admAll{background:#C8591A;border-color:#C8591A;color:#fff}";return "html:not(.adm) #"+x+",html:not(.adm) a[href='#"+x+"']{display:none!important}html.adm #"+x+"{outline:2px dashed #C8591A;outline-offset:-4px}html.adm #"+x+">*:not(.adm-sec-eye){opacity:.4}"}).join("")};
 try{var lsdAn=JSON.parse(localStorage.getItem("lsd_an")||"[]");if(lsdAn&&lsdAn.length){var lsdSt=document.createElement("style");lsdSt.id="anMucCss";lsdSt.textContent=lsdCssAn(lsdAn);document.head.appendChild(lsdSt)}if(sessionStorage.getItem("lsd_adm"))document.documentElement.classList.add("adm")}catch(e){}</script>
@@ -47,8 +47,9 @@ try{var lsdAn=JSON.parse(localStorage.getItem("lsd_an")||"[]");if(lsdAn&&lsdAn.l
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v1.77: Fraunces cố định cỡ quang học (opsz 48 chữ đứng, 24 chữ nghiêng), bỏ Fraunces 500 đứng không dùng: phông nhẹ ~45%. v1.68: font tải không chặn hiển thị (media=print → all khi tải xong); bỏ Dancing Script 700 vì chữ "Đặc Sản Lý Sơn" trên ảnh bìa đã gỡ -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,48,700;0,48,900;1,24,500&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@400&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,48,700;0,48,900;1,24,500&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@400&display=swap"></noscript>
+<!-- v2.0 (09/12/2026, /kieuchu): bỏ Fraunces; tiêu đề Be Vietnam Pro 800, nhãn + số JetBrains Mono -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&family=Dancing+Script:wght@400&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&family=Dancing+Script:wght@400&display=swap"></noscript>
 <style>
 /* v1.81: mục nằm dưới màn hình chưa cần vẽ thì trình duyệt bỏ qua tính bố cục (trang dài ~25 000 px, máy yếu khựng ~300 ms lúc mở). Không áp cho #nhac (trình phát YouTube chạy nền). */
 main>section:not(#nhac){content-visibility:auto;contain-intrinsic-size:auto 900px}
@@ -66,20 +67,23 @@ main>section:not(#nhac){content-visibility:auto;contain-intrinsic-size:auto 900p
   --basalt:#3A2A24;    /* đất bazan đỏ sẫm */
   --sand:#E9E2CF;
   --on-sea:#FFFFFF;
-  --f-display:"Fraunces", "Georgia", "Times New Roman", serif;
+  --f-display:"Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
   --f-body:"Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --r:10px;
+  --f-mono:"JetBrains Mono", Consolas, "Courier New", monospace;
+  --r:14px;
 }
+/* v2.0 (09/12/2026) – bảng màu "Than chì – Trading" (/kieuchu): than chì #1E1E20, thẻ #28292C, viền #38393E,
+   nhấn xanh lơ #3EC7D4, tím tiêu đề #9C7CD0, đỏ trầm #7E343B. Nền này là mặc định (script đầu trang đặt data-theme="dark"). */
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#111614; --surface:#1A201E; --fg:#E5E9E4; --muted:#A1ACA7; --line:#2E3733;
-    --sea:#5BBFC3; --sea-soft:#163234; --shallot:#D59AC4; --basalt:#6B4A3E; --sand:#3B3627; --on-sea:#0B1A1B;
+    --bg:#1E1E20; --surface:#28292C; --fg:#EDEDEF; --muted:#9A9BA3; --line:#38393E;
+    --sea:#3EC7D4; --sea-soft:#2F3034; --shallot:#9C7CD0; --basalt:#7E343B; --sand:#2F3034; --on-sea:#111113;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#111614; --surface:#1A201E; --fg:#E5E9E4; --muted:#A1ACA7; --line:#2E3733;
-  --sea:#5BBFC3; --sea-soft:#163234; --shallot:#D59AC4; --basalt:#6B4A3E; --sand:#3B3627; --on-sea:#0B1A1B;
+  --bg:#1E1E20; --surface:#28292C; --fg:#EDEDEF; --muted:#9A9BA3; --line:#38393E;
+  --sea:#3EC7D4; --sea-soft:#2F3034; --shallot:#9C7CD0; --basalt:#7E343B; --sand:#2F3034; --on-sea:#111113;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -104,6 +108,20 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .welcome::after{background:linear-gradient(90deg,currentColor,transparent)}
 .welcome b{font-weight:700;color:var(--fg);letter-spacing:.34em}
 .hd-date{margin:1px 0 0;text-align:center;font:italic 500 .72rem/1.2 var(--f-display);color:var(--muted)}
+/* v2.0 (09/12/2026, anh yêu cầu): dòng âm lịch nhỏ dưới ngày dương + nhắc ngày lễ (hôm nay / sắp tới) – tính trên máy khách, thuật toán Hồ Ngọc Đức, giờ +7 */
+.hd-am{margin:0;text-align:center;font:500 .64rem/1.3 var(--f-body);color:var(--muted);opacity:.9}
+.hd-am .hd-le{margin-left:6px;font-weight:700;color:var(--sea)}
+/* con giáp của năm âm lịch: emoji trên "đĩa" tròn (kiểu /kieuchu), lắc nhẹ khi rê chuột / chạm – không chạy liên tục */
+/* chữ âm lịch canh giữa đúng trục ngày dương (anh dặn 09/12): con giáp treo ngoài lề trái của khung chữ, không đẩy chữ lệch */
+.hd-am-t{position:relative;display:inline-block}
+.hd-am-t .hd-giap{position:absolute;right:100%;top:50%;margin:-.85em 6px 0 0}
+.hd-giap{display:inline-grid;place-items:center;width:1.7em;height:1.7em;margin-right:5px;vertical-align:-.5em;border-radius:50%;background:#F4EBDD;border:1px solid color-mix(in srgb,var(--sea) 45%,var(--line));font:normal 1.2em/1 "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;cursor:default;transition:transform .2s}
+.hd-giap:hover,.hd-giap:active{animation:giapLac .6s ease}
+@keyframes giapLac{25%{transform:rotate(-12deg) scale(1.15)}60%{transform:rotate(10deg) scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.hd-giap:hover,.hd-giap:active{animation:none}}
+.hd-am .hd-le.hom{color:#C8591A}
+:root[data-theme="dark"] .hd-am .hd-le.hom{color:#F08C4B}
+@media (max-width:640px){.hd-am{margin-bottom:11px}}   /* điện thoại: chừa chỗ cho huy hiệu số tim của hàng nút bên dưới */
 header.top .topbar+.wrap{padding-top:2px}
 .brand-tag{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:.8rem;line-height:1.2;color:var(--shallot);letter-spacing:.01em;margin-top:-1px}
 @media (max-width:420px){.welcome{font-size:.62rem;letter-spacing:.26em}.welcome b{letter-spacing:.26em}}
@@ -1098,6 +1116,39 @@ a.th-race.th-el{color:var(--sea);font-weight:600}
 .ck-lb button[data-d="1"]{right:8px;top:50%;transform:translateY(-50%)}
 .ck-lb button[data-d="0"]{top:8px;right:8px}
 .ck-grid a{cursor:zoom-in}
+
+/* ===== v2.0 (09/12/2026) – LỚP KIỂU "THAN CHÌ – TRADING" (/kieuchu), anh yêu cầu: khoa học, gọn, mới mẻ, hướng AI =====
+   Thứ bậc: tiêu đề Be Vietnam Pro 800 sát chữ → nhãn JetBrains Mono VIẾT HOA giãn chữ màu phụ → số JetBrains Mono đều cột.
+   Màu nền / thẻ / viền lấy từ biến ở :root[data-theme="dark"] phía trên; bản "Sáng" giữ màu cũ, chỉ đổi kiểu chữ. */
+h1,h2,h3{letter-spacing:-.02em}
+h2{font-weight:800}
+.hero h1{font-weight:800;letter-spacing:-.035em}
+.brand{font-weight:800;letter-spacing:.01em}
+.brand-tag{font-family:var(--f-body)}
+/* rà 09/12 "không lạm dụng": phông đơn cách CHỈ cho nhãn mục, huy hiệu, dòng chào, phiên bản và con số;
+   nhãn sản phẩm (túi 500 g…) và nút lọc nhạc giữ chữ thường Be Vietnam Pro cho khách dễ đọc */
+.eyebrow,.badge,.welcome,.ver{font-family:var(--f-mono);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow{font-size:.74rem;color:var(--muted)}
+.step .n,.ver span{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.step .n{font-weight:700;letter-spacing:-.04em}
+.card,.chip,.btn{transition:border-color .15s,background .15s,transform .15s}
+.card:hover{border-color:color-mix(in srgb,var(--sea) 55%,var(--line))}
+/* Nền than chì: CHỈ tiêu đề chính đầu trang chuyển màu (bạc dọc + tím ngang, như thẻ Volume Footprint) – 1 điểm nhấn duy nhất;
+   tiêu đề các mục giữ chữ đặc #EDEDEF (rà 09/12: 13 tiêu đề cùng chuyển màu là lạm dụng). Thẻ phẳng, viền 1 px. */
+:root[data-theme="dark"] .hero h1{background:linear-gradient(180deg,#FFFFFF,#BDBDC2);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme="dark"] .hero h1 span{background:linear-gradient(90deg,#3EC7D4,#88AAA6);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* chữ chuyển màu (background-clip:text) chỉ tô trong hộp chữ → dấu tiếng Việt nhô trên (Ả, Ẩ, Ỷ) bị cắt: nới hộp lên trên */
+:root[data-theme="dark"] .hero h1,:root[data-theme="dark"] .hero h1 span{padding-top:.16em;margin-top:-.16em;line-height:1.18}
+:root[data-theme="dark"] .card{box-shadow:none}
+:root[data-theme="dark"] .btn.primary{color:#111113;font-weight:700}
+:root[data-theme="dark"] .btn.ghost{border-color:var(--line);color:var(--fg)}
+:root[data-theme="dark"] .btn.ghost:hover{border-color:var(--sea);color:var(--sea)}
+/* khối đảo màu (Đặt hàng nền sáng = "hàng nổi bật nền trắng" của /kieuchu; dải ngăn mục nền xanh lơ): giữ chữ đặc, nút viền chữ tối */
+:root[data-theme="dark"] .order .btn.ghost{color:var(--bg);border-color:color-mix(in srgb,var(--bg) 40%,var(--fg))}
+:root[data-theme="dark"] .order .btn.ghost:hover{color:#111113;border-color:#111113}
+:root[data-theme="dark"] .order .eyebrow{color:#5B5C63}
+:root[data-theme="dark"] header.top{background:color-mix(in srgb,#1E1E20 88%,transparent)}
+:root[data-theme="dark"] footer{background:#19191B}
 </style>
 
 </head>
@@ -1105,6 +1156,7 @@ a.th-race.th-el{color:var(--sea);font-weight:600}
 <header class="top">
   <p class="welcome" lang="en">Welcome to <b>Ly Son</b></p>
   <p class="hd-date" id="hdDate"></p>
+  <p class="hd-am" id="hdAm"></p>
   <div class="topbar">
     <a class="home-btn" id="homeBtn" href="#top" aria-label="Về đầu trang" title="Về đầu trang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.6 12 3.8l8.5 6.8V20a.9.9 0 0 1-.9.9h-4.9v-6.1H9.3v6.1H4.4a.9.9 0 0 1-.9-.9z"/></svg></a>
     <div class="tools">
@@ -1135,8 +1187,8 @@ a.th-race.th-el{color:var(--sea);font-weight:600}
       <span class="th-links"><a class="th-race" href="#thuyen-dua">Xếp hạng thuyền đua</a><span class="th-pair"><a class="th-race" href="#huong-dan-app">📘 Hướng dẫn app</a><a class="th-race" href="#hanh-trinh-3d">🎬 Hành trình 3D</a><a class="th-race" href="xep_hinh.html">🧩 Xếp hình thời 8x</a><a class="th-race th-el" href="hoc_tieng_anh.html">🧄 Học tiếng Anh cùng Đạt</a></span></span>
     </div>
     <nav aria-label="Mục lục">
-      <a href="#toi-co-don">Tỏi cô đơn</a>
-      <a href="#dao">Đảo tỏi</a>
+      <a href="#toi-co-don">Đảo tôi yêu</a><!-- v2.0 (09/12/2026, anh yêu cầu): gộp 2 mục menu "Tỏi cô đơn" + "Đảo tỏi" (2 mục liền nhau trên trang) -->
+
       <a href="#phan-biet">Phân biệt</a>
       <a href="#du-lich">Du lịch</a>
       <a href="#nhac">Nghe nhạc</a>
@@ -1165,8 +1217,41 @@ function cur(){return r.getAttribute("data-theme")||(q.matches?"dark":"light");}
 function show(){var c=cur();b.forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-th")===c?"true":"false");});}
 b.forEach(function(x){x.addEventListener("click",function(){var t=x.getAttribute("data-th");r.setAttribute("data-theme",t);try{localStorage.setItem("lsd_nen",t);}catch(e){}show();});});
 if(q.addEventListener)q.addEventListener("change",show);show();})();
+/* Âm lịch Việt Nam (thuật toán Hồ Ngọc Đức, múi giờ +7) + ngày lễ – dùng cho dòng #hdAm ở đầu trang web Lý Sơn (v2.0, 09/12/2026) */
+var AL=(function(){var F=Math.floor,PI=Math.PI,dr=PI/180;
+function jd(d,m,y){var a=F((14-m)/12),Y=y+4800-a,M=m+12*a-3,j=d+F((153*M+2)/5)+365*Y+F(Y/4)-F(Y/100)+F(Y/400)-32045;return j<2299161?d+F((153*M+2)/5)+365*Y+F(Y/4)-32083:j;}
+function nm(k){var T=k/1236.85,T2=T*T,T3=T2*T,J=2415020.75933+29.53058868*k+.0001178*T2-.000000155*T3;J+=.00033*Math.sin((166.56+132.87*T-.009173*T2)*dr);
+var M=359.2242+29.10535608*k-.0000333*T2-.00000347*T3,Mp=306.0253+385.81691806*k+.0107306*T2+.00001236*T3,Fa=21.2964+390.67050646*k-.0016528*T2-.00000239*T3;
+var C=(.1734-.000393*T)*Math.sin(M*dr)+.0021*Math.sin(2*dr*M)-.4068*Math.sin(Mp*dr)+.0161*Math.sin(dr*2*Mp)-.0004*Math.sin(dr*3*Mp)+.0104*Math.sin(dr*2*Fa)-.0051*Math.sin(dr*(M+Mp))-.0074*Math.sin(dr*(M-Mp))+.0004*Math.sin(dr*(2*Fa+M))-.0004*Math.sin(dr*(2*Fa-M))-.0006*Math.sin(dr*(2*Fa+Mp))+.0010*Math.sin(dr*(2*Fa-Mp))+.0005*Math.sin(dr*(2*Mp+M));
+var dt=T<-11?.001+.000839*T+.0002261*T2-.00000845*T3-.000000081*T*T3:-.000278+.000265*T+.000262*T2;return J+C-dt;}
+function nmd(k){return F(nm(k)+.5+7/24);}
+function sl(j){var T=(j-2451545)/36525,T2=T*T,M=357.5291+35999.0503*T-.0001559*T2-.00000048*T*T2,L0=280.46645+36000.76983*T+.0003032*T2;
+var DL=(1.9146-.004817*T-.000014*T2)*Math.sin(dr*M)+(.019993-.000101*T)*Math.sin(dr*2*M)+.00029*Math.sin(dr*3*M),L=(L0+DL)*dr;return L-PI*2*F(L/(PI*2));}
+function sln(n){return F(sl(n-.5-7/24)/PI*6);}
+function m11(y){var k=F((jd(31,12,y)-2415021)/29.530588853),n=nmd(k);return sln(n)>=9?nmd(k-1):n;}
+function leapOff(a){var k=F((a-2415021.076998695)/29.530588853+.5),last,i=1,arc=sln(nmd(k+i));do{last=arc;i++;arc=sln(nmd(k+i));}while(arc!=last&&i<14);return i-1;}
+function am(d,m,y){var n=jd(d,m,y),k=F((n-2415021.076998695)/29.530588853),ms=nmd(k+1);if(ms>n)ms=nmd(k);
+var a=m11(y),b=a,ly;if(a>=ms){ly=y;a=m11(y-1);}else{ly=y+1;b=m11(y+1);}
+var ld=n-ms+1,df=F((ms-a)/29),leap=0,lm=df+11;if(b-a>365){var lo=leapOff(a);if(df>=lo){lm=df+10;if(df==lo)leap=1;}}
+if(lm>12)lm-=12;if(lm>=11&&df<4)ly-=1;return {d:ld,m:lm,y:ly,leap:leap};}
+var CAN=["Giáp","Ất","Bính","Đinh","Mậu","Kỷ","Canh","Tân","Nhâm","Quý"],CHI=["Tý","Sửu","Dần","Mão","Thìn","Tỵ","Ngọ","Mùi","Thân","Dậu","Tuất","Hợi"];
+function nam(y){return CAN[(y+6)%10]+" "+CHI[(y+8)%12];}
+/* ngày lễ: âm lịch (bỏ qua tháng nhuận) + dương lịch; t = có đếm ngược (số ngày báo trước) */
+var LA={"1/1":["Tết Nguyên Đán",30],"2/1":["Mùng 2 Tết",0],"3/1":["Mùng 3 Tết",0],"15/1":["Rằm tháng Giêng",7],"10/3":["Giỗ Tổ Hùng Vương",7],"15/4":["Lễ Phật đản",7],"5/5":["Tết Đoan Ngọ",7],"15/7":["Rằm tháng Bảy – Vu Lan",7],"15/8":["Tết Trung thu",10],"23/12":["Ông Công ông Táo",7]};
+var LD={"1/1":["Tết Dương lịch",7],"8/3":["Quốc tế Phụ nữ",3],"30/4":["Ngày Giải phóng miền Nam",7],"1/5":["Quốc tế Lao động",3],"2/9":["Quốc khánh",7],"20/10":["Phụ nữ Việt Nam",3],"20/11":["Nhà giáo Việt Nam",3]};
+function le(d,m,y){var a=am(d,m,y),o=[];if(!a.leap&&LA[a.d+"/"+a.m])o.push(LA[a.d+"/"+a.m]);
+var t=new Date(Date.UTC(y,m-1,d+1)),b=am(t.getUTCDate(),t.getUTCMonth()+1,t.getUTCFullYear());if(b.d===1&&b.m===1&&!b.leap)o.push(["Giao thừa",0]);
+if(LD[d+"/"+m])o.push(LD[d+"/"+m]);return o;}
+/* dòng hiển thị cho ngày d/m/y (giờ Lý Sơn): {am:"…", le:"…"|"" , hom:true nếu lễ hôm nay} */
+function dong(d,m,y){var a=am(d,m,y),s="Âm lịch "+a.d+"/"+a.m+(a.leap?" nhuận":"")+" · năm "+nam(a.y);
+if(a.d===1)s+=" · Mùng 1";else if(a.d===15)s+=" · Rằm";
+var h=le(d,m,y);if(h.length)return {y:a.y,am:s,le:"Hôm nay: "+h.map(function(x){return x[0];}).join(" · "),hom:true};
+for(var i=1;i<=30;i++){var t=new Date(Date.UTC(y,m-1,d+i)),e=le(t.getUTCDate(),t.getUTCMonth()+1,t.getUTCFullYear()).filter(function(x){return x[1]>=i;});
+if(e.length)return {y:a.y,am:s,le:(i===1?"Ngày mai: ":"Còn "+i+" ngày: ")+e[0][0],hom:false};}
+return {y:a.y,am:s,le:"",hom:false};}
+var CON=[["Chuột","🐭"],["Trâu","🐃"],["Hổ","🐯"],["Mèo","🐱"],["Rồng","🐲"],["Rắn","🐍"],["Ngựa","🐴"],["Dê","🐐"],["Khỉ","🐵"],["Gà","🐔"],["Chó","🐶"],["Lợn","🐷"]];function giap(y){var c=CON[(y+8)%12];return {ten:c[0],hinh:c[1]};}return {am:am,nam:nam,dong:dong,giap:giap};})();
 (function(){var e=document.getElementById("hdDate"),c=document.getElementById("hdClock");function p(x){return (x<10?"0":"")+x;}
-function f(){var d=new Date(Date.now()+7*36e5);e.textContent="Ngày "+d.getUTCDate()+" tháng "+(d.getUTCMonth()+1)+" năm "+d.getUTCFullYear();
+function f(){var d=new Date(Date.now()+7*36e5);e.textContent="Ngày "+d.getUTCDate()+" tháng "+(d.getUTCMonth()+1)+" năm "+d.getUTCFullYear();var am=document.getElementById("hdAm");if(am&&am._k!==d.getUTCDate()){am._k=d.getUTCDate();try{var x=AL.dong(d.getUTCDate(),d.getUTCMonth()+1,d.getUTCFullYear());am.textContent="";var gi=AL.giap(x.y),gs=document.createElement("span");gs.className="hd-giap";gs.textContent=gi.hinh;gs.title="Năm "+AL.nam(x.y)+" – năm con "+gi.ten;gs.setAttribute("role","img");gs.setAttribute("aria-label","Năm con "+gi.ten);var tw=document.createElement("span");tw.className="hd-am-t";tw.appendChild(gs);tw.appendChild(document.createTextNode(x.am));if(x.le){var l=document.createElement("span");l.className="hd-le"+(x.hom?" hom":"");l.textContent=x.le;tw.appendChild(l);}am.appendChild(tw);}catch(z){}}
 if(c){var H=d.getUTCHours(),ap=H<12?"AM":"PM",h12=(H%12)||12,m=p(d.getUTCMinutes());c.textContent=h12+":"+m;var s=document.createElement("small");s.textContent=" "+ap;c.appendChild(s);c.setAttribute("datetime",p(H)+":"+m);c.parentNode.setAttribute("aria-label","Giờ Lý Sơn "+h12+":"+m+" "+ap);}}
 f();setInterval(f,15000);document.addEventListener("visibilitychange",function(){if(!document.hidden)f();});})();
 /* Nút ngôi nhà: cuộn về đầu trang, không để lại #top trên địa chỉ */
@@ -2078,7 +2163,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">1.93</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.0</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -2223,6 +2308,9 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
   <button type="button" id="admTimBtn">📊 Thống kê</button>
   <button type="button" class="eye-btn" id="admAll" aria-pressed="true"><svg class="e-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3.2"/></svg><svg class="e-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7c2 0 3.8.7 5.3 1.7M22 12s-3.6 7-10 7c-2 0-3.8-.7-5.3-1.7"/><circle cx="12" cy="12" r="3.2"/><path d="M4 20 20 4"/></svg><span>Toàn trang: đang hiện</span></button>
   <a class="adm-link" id="admSheet" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 9v12"/></svg>Dữ liệu (Sheet)</a>
+  <!-- v2.0 (09/12/2026, anh yêu cầu): kho file riêng "SAVE" (PDF, giấy tờ…) = thư mục Google Drive "SAVE" của anh, Google kiểm quyền đăng nhập.
+       Link do Apps Script gửi sau khi đăng nhập quản trị (thuộc tính KHO_URL), KHÔNG nằm trong mã web; repo GitHub công khai nên không lưu file riêng ở đây. -->
+  <a class="adm-link" id="admKho" target="_blank" rel="noopener noreferrer" href="#" title="Thư mục Google Drive riêng SAVE"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><rect x="10" y="11" width="5" height="4" rx="1"/><path d="M11 11v-1a1.5 1.5 0 0 1 3 0v1"/></svg>SAVE</a>
   <button type="button" id="admOut">Thoát</button>
   <span class="adm-note" id="admNote" role="status"></span>
 </div>
@@ -2372,9 +2460,12 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
   var bar=$("admBar");function doBar(){if(!bar.hidden)R.style.setProperty("--admh",Math.ceil(bar.getBoundingClientRect().height)+"px");}
   if(window.ResizeObserver)new ResizeObserver(doBar).observe(bar);else window.addEventListener("resize",doBar);
   /* Link Sheet chỉ nhận từ máy chủ sau khi đăng nhập (không nằm trong mã web) */
-  function datSheet(u){var a=$("admSheet");if(a&&typeof u==="string"&&/^https:\/\/docs\.google\.com\/spreadsheets\/d\/[\w-]+\/edit(#gid=\d+)?$/.test(u)){a.href=u;a.hidden=false;}}
+  function datSheet(u,k){var a=$("admSheet");if(a&&typeof u==="string"&&/^https:\/\/docs\.google\.com\/spreadsheets\/d\/[\w-]+\/edit(#gid=\d+)?$/.test(u)){a.href=u;a.hidden=false;}
+    var b=$("admKho");if(b&&typeof k==="string"&&/^https:\/\/drive\.google\.com\/drive\/(u\/\d+\/)?folders\/[\w-]+$/.test(k)){b.href=k;b.setAttribute("data-ok","1");}}
+  /* Nút SAVE luôn hiện trong thanh quản trị; chưa nối thư mục Drive (Apps Script chưa có KHO_URL) thì bấm = hướng dẫn, không mở gì */
+  (function(){var k=$("admKho");if(k)k.addEventListener("click",function(e){if(k.getAttribute("data-ok")!=="1"){e.preventDefault();note("SAVE chưa nối thư mục: tạo thư mục Drive tên SAVE (Bị hạn chế) → Apps Script thêm thuộc tính KHO_URL = link thư mục → dán Code.gs mới → Triển khai lại (phiên bản mới). Xong đăng nhập lại là mở được.");}});})();
   function vao(t,a){try{sessionStorage.setItem(KEY,t);}catch(e){}R.classList.add("adm");bar.hidden=false;doBar();ganMat();if(a)apDung(a);taiFb(true);}
-  function ra(het){var t=tk();try{sessionStorage.removeItem(KEY);}catch(e){}R.classList.remove("adm");$("admBar").hidden=true;var sl=$("admSheet");sl.hidden=true;sl.removeAttribute("href");
+  function ra(het){var t=tk();try{sessionStorage.removeItem(KEY);}catch(e){}R.classList.remove("adm");$("admBar").hidden=true;var sl=$("admSheet");sl.hidden=true;sl.removeAttribute("href");var kl=$("admKho");if(kl){kl.setAttribute("href","#");kl.removeAttribute("data-ok");}
     ["admFb","admMuc"].forEach(function(i){var d=$(i);if(d&&d.open)d.close();});
     if(t&&!het)fetch(API,{method:"POST",body:JSON.stringify({act:"logout",token:t})}).catch(function(){});
     baoTop(het?"Phiên quản trị đã hết hạn, anh đăng nhập lại nhé.":"Đã thoát chế độ quản trị.");}
@@ -2388,7 +2479,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
     if(!p){msg.className="fb-msg warn";msg.textContent="Anh nhập mật khẩu nhé.";return;}
     go.disabled=true;msg.className="fb-msg";msg.textContent="Đang kiểm tra…";
     fetch(API,{method:"POST",body:JSON.stringify({act:"login",pass:p})}).then(function(r){return r.json();}).then(function(j){go.disabled=false;
-      if(j&&j.ok&&j.token){pw.value="";dl.close();datSheet(j.sheet);vao(j.token,j.an);note("Đã vào chế độ quản trị.");return;}
+      if(j&&j.ok&&j.token){pw.value="";dl.close();datSheet(j.sheet,j.kho);vao(j.token,j.an);note("Đã vào chế độ quản trị.");return;}
       var l=j&&j.loi;msg.className="fb-msg warn";
       msg.textContent=l==="chua_dat"?"Chưa đặt mật khẩu quản trị trong Apps Script (thuộc tính ADMIN_PASS).":l==="khoa"?"Sai quá nhiều lần, đăng nhập tạm khóa 15 phút.":l==="sai"?"Sai mật khẩu."+(j.con!=null?" Còn "+j.con+" lần thử.":""):"Chưa đăng nhập được, anh thử lại nhé.";
       pw.select();}).catch(function(){go.disabled=false;msg.className="fb-msg warn";msg.textContent="Không kết nối được máy chủ (mạng yếu). Anh thử lại nhé.";});});
@@ -2401,7 +2492,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
   function dem(){var c={"Chờ duyệt":0,"Hiện":0,"Ẩn":0};ds.forEach(function(x){c[x.tt]=(c[x.tt]||0)+1;});$("admCho").textContent=c["Chờ duyệt"]||"";
     [].forEach.call(document.querySelectorAll("#admChips button"),function(b){var t=b.getAttribute("data-tt");b.querySelector("b").textContent=" "+(t?c[t]:ds.length);});}
   function taiFb(im){if(!im)fm.textContent="Đang tải…";return goi({act:"list"}).then(function(j){if(!j.ok){if(j.loi!=="het_phien")fm.textContent="Chưa tải được danh sách.";return;}
-      ds=j.items||[];if(Array.isArray(j.an))apDung(j.an);datSheet(j.sheet);fm.textContent="";dem();veFb();}).catch(function(){fm.textContent="Chưa tải được (mạng yếu).";});}
+      ds=j.items||[];if(Array.isArray(j.an))apDung(j.an);datSheet(j.sheet,j.kho);fm.textContent="";dem();veFb();}).catch(function(){fm.textContent="Chưa tải được (mạng yếu).";});}
   function nut(t,on,tat){var b=document.createElement("button");b.type="button";b.className="eye-btn"+(tat?" off":"");b.innerHTML=(tat?OFF:ON)+"<span></span>";b.lastChild.textContent=t;b.setAttribute("aria-pressed",on?"true":"false");return b;}
   function veFb(){list.textContent="";var a=ds.filter(function(x){return !locTT||x.tt===locTT;});
     if(!a.length){var e=document.createElement("li");e.className="fb-empty";e.textContent=locTT==="Chờ duyệt"?"Không có phản hồi nào chờ duyệt.":"Chưa có phản hồi ở mục này.";list.appendChild(e);return;}

@@ -8,25 +8,27 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev https://script.google.com https://script.googleusercontent.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Học tiếng Anh cùng Đạt – Đặc Sản Lý Sơn</title>
 <meta name="description" content="Mỗi ngày một tập phim ngắn: Minh và Lan ở quán cà phê, chêm từ tiếng Anh mới, Tép ôn lại có phiên âm. Trên trang Đặc Sản Lý Sơn Quê Tôi.">
-<meta name="theme-color" content="#0D6B72">
+<meta name="theme-color" content="#1E1E20">
 <link rel="icon" href="icons/logo-v2-32.png">
 <link rel="manifest" href="manifest.webmanifest">
-<script>try{var n=localStorage.getItem("lsd_nen");if(n==="light"||n==="dark")document.documentElement.setAttribute("data-theme",n);var c=localStorage.getItem("lsd_co");if(["87.5","112.5","125","137.5"].indexOf(c)>=0)document.documentElement.style.fontSize=c+"%"}catch(e){}</script>
+<script>/* v2.0 (09/12/2026): nền than chì (/kieuchu) mặc định, khách chọn "Sáng" ở trang chủ thì theo */document.documentElement.setAttribute("data-theme","dark");try{var n=localStorage.getItem("lsd_nen");if(n==="light")document.documentElement.setAttribute("data-theme","light");var c=localStorage.getItem("lsd_co");if(["87.5","112.5","125","137.5"].indexOf(c)>=0)document.documentElement.style.fontSize=c+"%"}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,48,700;0,48,900;1,24,500&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,48,700;0,48,900;1,24,500&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&display=swap"></noscript>
 <style>
 :root{
   --bg:#F3F5F1; --surface:#FFFFFF; --fg:#1E2422; --muted:#5B6662; --line:#D7DDD7;
   --sea:#0D6B72; --sea-soft:#DCEDEC; --shallot:#7C3A68; --sand:#E9E2CF; --on-sea:#FFFFFF;
   --gold:#B7791F; --gold-soft:#FBF1DC;
-  --f-display:"Fraunces","Georgia","Times New Roman",serif;
+  --f-display:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;
   --f-body:"Be Vietnam Pro","Segoe UI",system-ui,-apple-system,sans-serif;
-  --r:12px;
+  --f-mono:"JetBrains Mono",Consolas,"Courier New",monospace;
+  --r:14px;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111614;--surface:#1A201E;--fg:#E5E9E4;--muted:#A1ACA7;--line:#2E3733;--sea:#5BBFC3;--sea-soft:#163234;--shallot:#D59AC4;--sand:#3B3627;--on-sea:#0B1A1B;--gold:#E3B45C;--gold-soft:#2E2718;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#111614;--surface:#1A201E;--fg:#E5E9E4;--muted:#A1ACA7;--line:#2E3733;--sea:#5BBFC3;--sea-soft:#163234;--shallot:#D59AC4;--sand:#3B3627;--on-sea:#0B1A1B;--gold:#E3B45C;--gold-soft:#2E2718;color-scheme:dark}
+/* v2.0 (09/12/2026) – bảng màu "Than chì – Trading" (/kieuchu), mặc định */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1E1E20;--surface:#28292C;--fg:#EDEDEF;--muted:#9A9BA3;--line:#38393E;--sea:#3EC7D4;--sea-soft:#2F3034;--shallot:#9C7CD0;--sand:#2F3034;--on-sea:#111113;--gold:#F08C4B;--gold-soft:color-mix(in srgb,#F08C4B 16%,#28292C);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1E1E20;--surface:#28292C;--fg:#EDEDEF;--muted:#9A9BA3;--line:#38393E;--sea:#3EC7D4;--sea-soft:#2F3034;--shallot:#9C7CD0;--sand:#2F3034;--on-sea:#111113;--gold:#F08C4B;--gold-soft:color-mix(in srgb,#F08C4B 16%,#28292C);color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.55 var(--f-body)}
@@ -156,6 +158,23 @@ details.so summary{cursor:pointer;font-weight:700}
   .player video{max-height:72vh}
   .brand small{display:none}
 }
+/* ===== v2.0 (09/12/2026) – lớp kiểu "Than chì – Trading" (/kieuchu): tiêu đề BVP 800 sát chữ, nhãn + số JetBrains Mono ===== */
+h1,h2,h3{letter-spacing:-.02em}
+.intro h1{font-weight:800;letter-spacing:-.035em}
+.brand{font-weight:800}
+.chip,.ep-head .meta,.card .c-n,.grp-h .grp-s,.w .loai,.c-tag,.c-xem,.so-l li,.note{font-family:var(--f-mono)}
+.chip{font-size:.8rem;letter-spacing:.04em}
+.grp-h .grp-s{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+.card .c-so{font-family:var(--f-mono);font-weight:700;letter-spacing:-.04em}
+.card .c-n{font-size:.74rem;letter-spacing:.04em}
+.ep-head .meta{font-size:.8rem;letter-spacing:.04em}
+.w .loai{letter-spacing:.06em;text-transform:uppercase;font-size:.66rem}
+.so-l li{font-size:.84rem}
+:root[data-theme="dark"] .intro h1{background:linear-gradient(180deg,#FFFFFF,#BDBDC2);-webkit-background-clip:text;background-clip:text;color:transparent;padding-top:.16em;margin-top:-.16em}
+:root[data-theme="dark"] .intro h1 span{background:linear-gradient(90deg,#7E5CB0,#9C7CD0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro h1 .emo{font-weight:inherit;color:#fff;-webkit-text-fill-color:#fff}
+:root[data-theme="dark"] .top{background:color-mix(in srgb,#1E1E20 88%,transparent)}
+:root[data-theme="dark"] .card.on .c-so{color:#111113}
 </style>
 </head>
 <body>
@@ -167,7 +186,7 @@ details.so summary{cursor:pointer;font-weight:700}
 </header>
 <main class="wrap">
   <section class="intro">
-    <h1>Học tiếng Anh <span style="display:inline;white-space:nowrap">cùng Đạt 🧄</span></h1>
+    <h1>Học tiếng Anh <span style="display:inline;white-space:nowrap">cùng Đạt <b class="emo">🧄</b></span></h1>
     <p>Mỗi ngày một tập phim ngắn: Minh, chàng trai quê Lý Sơn, và Lan ở quán cà phê. Câu chuyện chêm từ tiếng Anh mới, mỗi từ đọc hai lần có phiên âm, rồi ôn lại từng từ và tóm tắt cuối bài. Xem xong, bạn góp ý ngay dưới mỗi tập nhé!</p>
     <div class="chips" id="chips"></div>
   </section>
