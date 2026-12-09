@@ -236,7 +236,7 @@ var Q=/[?&]tap=(\d+)/.exec(location.search),DS=[],D=null,T=[],FR=[],cur=0,LS,st;
 function luu(){try{localStorage.setItem(LS,JSON.stringify(st));}catch(e){}}
 fetch('videos/el/bai/index.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(ix){
   DS=(ix.tap||[]).slice().sort(function(a,b){return a-b;});if(!DS.length)throw 0;
-  if(!Q){thuVien();throw 'tv';}
+  if(!Q){if(/[?&]on=1/.test(location.search))onNhanh();else thuVien();throw 'tv';}
   var n=Q?+Q[1]:DS[DS.length-1];if(DS.indexOf(n)<0)n=DS[DS.length-1];
   return fetch('videos/el/bai/tap_'+pad(n)+'.json',{cache:'no-cache'});
 }).then(function(r){return r.json();}).then(function(d){D=d;
@@ -255,6 +255,10 @@ function thuVien(){document.title='Thư viện bài học – Học tiếng Anh 
     /* bảng số tổng */
     var tong=0,hoc=0;L.forEach(function(t){var d=tienDo(t);tong+=d.n;hoc+=Math.min(d.h,d.n);});var dn=diemTB(7),dh=denHan().length;
     var k=el('div','kpi');[['Đã học',hoc+'/'+tong,'từ · '+L.length+' bài',hoc&&hoc>=tong?'ok':''],['Ôn hôm nay',String(dh),'từ đến hạn',dh?'hot':''],['Điểm nói',dn==null?'–':String(dn),dn==null?'chưa luyện':'TB 7 ngày',dn==null?'':dn>=85?'ok':dn<60?'hot':''],['Chuỗi ngày',String(soChuoi()),'ngày liên tiếp','']].forEach(function(x){var s=el('div','st'+(x[3]?' '+x[3]:''));s.appendChild(el('span','lb',x[0]));s.appendChild(el('b',null,x[1]));s.appendChild(el('small',null,x[2]));k.appendChild(s);});app.appendChild(k);
+    /* ôn nhanh hôm nay: mọi từ đến hạn của mọi tập, trộn tập (interleaving) – ưu tiên trước khi học bài mới */
+    if(dh){var o=el('div','pan');o.style.borderColor='var(--cy)';var oh=el('div','pan-h');oh.appendChild(el('span','lb','Ôn nhanh hôm nay'));oh.appendChild(el('span','pill w',dh+' từ'));o.appendChild(oh);
+      o.appendChild(el('p',null,'Từ đã học đến hạn ôn theo lịch riêng của bạn. Ôn 3–5 phút đúng hạn trước khi học từ mới giúp từ cũ không bị quên.'));
+      var ob=el('a','btn pri','🔁 Ôn ngay '+Math.min(dh,20)+' từ');ob.href='hoc_truc_tiep.html?on=1';ob.style.cssText='display:inline-flex;align-items:center;text-decoration:none';o.appendChild(ob);app.appendChild(o);}
     /* học tiếp: bài đầu tiên chưa xong theo lộ trình */
     var tiep=L.filter(function(t){return !tienDo(t).xong;})[0]||L[L.length-1];
     if(tiep){var c=el('div','pan');var ch=el('div','pan-h');ch.appendChild(el('span','lb',dh?'Ôn trước · rồi học tiếp':'Học tiếp theo lộ trình'));ch.appendChild(el('span','pill','Tập '+pad(tiep.tap)));c.appendChild(ch);
@@ -270,6 +274,26 @@ function thuVien(){document.title='Thư viện bài học – Học tiếng Anh 
         b.appendChild(el('span','sm '+(d.xong?'ok':'mut'),d.xong?'✓ Đã học xong':d.h?'Đang học · '+d.p+'%':'Chưa học'));a.appendChild(b);a.appendChild(el('span','bai-go','›'));sec.appendChild(a);});
       app.appendChild(sec);});
   }).catch(function(){app.innerHTML='';app.appendChild(el('p','load','Chưa tải được danh sách bài học.'));});}
+/* ---------- ÔN NHANH (?on=1): nhớ chủ động → xem đáp án → tự chấm Nhớ/Quên → lịch ôn giãn dần 1·3·7·21·60 ngày ---------- */
+function onNhanh(){document.title='Ôn nhanh hôm nay – Học tiếng Anh cùng Đạt';document.getElementById('back').href='hoc_truc_tiep.html';document.getElementById('ftR').textContent='Ôn cách quãng';
+  var L=denHan().sort(function(a,b){return SRS[a].due<SRS[b].due?-1:1;}).slice(0,20);
+  for(var i=L.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=L[i];L[i]=L[j];L[j]=x;}
+  var k=0,nho=0,quen=[];app.innerHTML='';var hd=el('div','hd');hd.appendChild(el('span','lb','AI LAB · ÔN CÁCH QUÃNG'));hd.appendChild(el('span','el-dot','EL'));app.appendChild(hd);
+  var h1=el('h1');h1.appendChild(el('span','gp','Ôn nhanh'));h1.appendChild(document.createTextNode(' '));h1.appendChild(el('span','gs','hôm nay'));app.appendChild(h1);
+  app.appendChild(el('p','sub','Thấy nghĩa → tự nhớ từ tiếng Anh và nói to → xem đáp án → chấm thật lòng. Từ quên sẽ quay lại sớm, từ nhớ được giãn lịch xa hơn.'));
+  var pg=el('div','prog');var pi=el('i');pg.appendChild(pi);app.appendChild(pg);var p=el('section','pan');app.appendChild(p);
+  if(typeof chuoi==='function')chuoi();
+  function mot(){p.innerHTML='';pi.style.width=(L.length?100*k/L.length:100)+'%';
+    if(k>=L.length){var h=el('div','pan-h');h.appendChild(el('span','lb','Kết quả ôn'));h.appendChild(el('span','pill w',nho+' / '+L.length));p.appendChild(h);
+      p.appendChild(el('p','big',L.length?Math.round(100*nho/L.length)+'%':'✓'));p.appendChild(el('p','c mut',L.length?'từ còn nhớ. '+(quen.length?'Từ quên ôn lại vào ngày mai: '+quen.join(', ')+'.':'Tuyệt vời, không quên từ nào!'):'Hôm nay không có từ đến hạn. Học tiếp bài mới nhé!'));
+      var r=el('div','ctl');var a=el('a','btn pri','📚 Về thư viện');a.href='hoc_truc_tiep.html';a.style.cssText='display:inline-flex;align-items:center;text-decoration:none';r.appendChild(a);p.appendChild(r);return;}
+    var tu=L[k],e=SRS[tu];var h=el('div','pan-h');h.appendChild(el('span','lb','Từ '+(k+1)+' / '+L.length+' · tập '+pad(e.t)));h.appendChild(el('span','pill','Cấp '+((e.lv||0)+1)+'/'+KH.length));p.appendChild(h);
+    p.appendChild(el('p','big q',(e.n||'?')+'?'));p.appendChild(el('p','c mut sm','Nói to từ tiếng Anh trước khi xem đáp án.'));
+    var hp=el('p','c');var xb=el('button','btn pri','Xem đáp án');xb.type='button';hp.appendChild(xb);p.appendChild(hp);
+    xb.addEventListener('click',function(){hp.innerHTML='';var wd=el('div','word',tu);wd.style.color='var(--tx)';hp.appendChild(wd);var r=el('div');r.style.cssText='display:flex;gap:10px;justify-content:center;align-items:center;margin:6px 0 10px';r.appendChild(el('span','ipa',e.i||''));r.appendChild(nutLoa(tu));hp.appendChild(r);noi(tu);
+      var c=el('div');c.style.cssText='display:flex;gap:10px;justify-content:center';var q=el('button','btn','✗ Quên');q.type='button';var n=el('button','btn pri','✓ Nhớ');n.type='button';
+      q.addEventListener('click',function(){srsCham(tu,false);quen.push(tu);k++;mot();});n.addEventListener('click',function(){srsCham(tu,true);nho++;k++;mot();});c.appendChild(q);c.appendChild(n);hp.appendChild(c);});}
+  mot();}
 function khoi(){
   LS='el_hoc_'+pad(D.tap);try{st=JSON.parse(localStorage.getItem(LS)||'{}')||{};}catch(e){st={};}
   st.hoc=st.hoc||[];st.cham=st.cham||{};
