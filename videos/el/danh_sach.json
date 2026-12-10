@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-10T09:17:48",
-    "so_tap":  13,
+    "cap_nhat":  "2026-12-10T10:36:03",
+    "so_tap":  14,
     "tap":  [
                 {
                     "tap":  1,
@@ -2164,6 +2164,250 @@
                                    "nghia":  "sau đó",
                                    "vd_en":  "We submit today, and afterwards, we celebrate!",
                                    "vd_vn":  "Nộp hôm nay, rồi sau đó ăn mừng!"
+                               }
+                           ]
+                },
+                {
+                    "tap":  14,
+                    "unit":  "10",
+                    "chu_de":  "Giáo dục 3",
+                    "tieu_de":  "Unit 10: 29 từ mới",
+                    "ngay":  "2026-12-10",
+                    "giay":  976,
+                    "video":  "tep_tap_014_220a0277w3.mp4",
+                    "bia":  "tep_tap_014_220a0277w3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "College",
+                                   "ipa":  "/ˈkɑːlɪdʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "trường đại học, cao đẳng",
+                                   "vd_en":  "Look! A letter from my dream college!",
+                                   "vd_vn":  "Nhìn nè! Thư từ trường đại học mơ ước của mình!"
+                               },
+                               {
+                                   "tu":  "Committee",
+                                   "ipa":  "/kəˈmɪti/",
+                                   "loai":  "noun",
+                                   "nghia":  "ủy ban, hội đồng",
+                                   "vd_en":  "What did the committee decide?",
+                                   "vd_vn":  "Hội đồng quyết định sao?"
+                               },
+                               {
+                                   "tu":  "Ballet",
+                                   "ipa":  "/bæˈleɪ/",
+                                   "loai":  "noun",
+                                   "nghia":  "múa ba-lê",
+                                   "vd_en":  "They accepted me into the ballet program!",
+                                   "vd_vn":  "Họ nhận mình vào chương trình múa ba-lê!"
+                               },
+                               {
+                                   "tu":  "Seminar",
+                                   "ipa":  "/ˈsemɪnɑːr/",
+                                   "loai":  "noun",
+                                   "nghia":  "hội thảo, buổi chuyên đề",
+                                   "vd_en":  "Yes. I must join a summer seminar.",
+                                   "vd_vn":  "Có. Mình phải dự một buổi chuyên đề mùa hè."
+                               },
+                               {
+                                   "tu":  "Prerequisite",
+                                   "ipa":  "/priːˈrekwəzɪt/",
+                                   "loai":  "noun",
+                                   "nghia":  "điều kiện tiên quyết",
+                                   "vd_en":  "So the seminar is a prerequisite. Easy!",
+                                   "vd_vn":  "Vậy buổi chuyên đề là điều kiện tiên quyết. Dễ mà!"
+                               },
+                               {
+                                   "tu":  "Academic",
+                                   "ipa":  "/ˌækəˈdemɪk/",
+                                   "loai":  "adjective",
+                                   "nghia":  "thuộc học thuật",
+                                   "vd_en":  "But my dad wants a more academic path.",
+                                   "vd_vn":  "Nhưng bố mình muốn một con đường học thuật hơn."
+                               },
+                               {
+                                   "tu":  "Diploma",
+                                   "ipa":  "/dɪˈploʊmə/",
+                                   "loai":  "noun",
+                                   "nghia":  "bằng cấp, văn bằng",
+                                   "vd_en":  "Like a diploma in business?",
+                                   "vd_vn":  "Kiểu bằng kinh doanh hả?"
+                               },
+                               {
+                                   "tu":  "Biology",
+                                   "ipa":  "/baɪˈɑːlədʒi/",
+                                   "loai":  "noun",
+                                   "nghia":  "sinh học",
+                                   "vd_en":  "Or biology, so I can become a doctor.",
+                                   "vd_vn":  "Hoặc sinh học, để mình làm bác sĩ."
+                               },
+                               {
+                                   "tu":  "Chemistry",
+                                   "ipa":  "/ˈkemɪstri/",
+                                   "loai":  "noun",
+                                   "nghia":  "hóa học",
+                                   "vd_en":  "I failed chemistry twice. Don\u0027t do it!",
+                                   "vd_vn":  "Mình rớt môn hóa hai lần rồi. Đừng nha!"
+                               },
+                               {
+                                   "tu":  "Department",
+                                   "ipa":  "/dɪˈpɑːrtmənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "phòng, ban, khoa",
+                                   "vd_en":  "He even called the college finance department.",
+                                   "vd_vn":  "Bố còn gọi cả phòng tài chính của trường."
+                               },
+                               {
+                                   "tu":  "Calculate",
+                                   "ipa":  "/ˈkælkjəleɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "tính toán",
+                                   "vd_en":  "Let\u0027s calculate the cost together.",
+                                   "vd_vn":  "Mình cùng tính chi phí nhé."
+                               },
+                               {
+                                   "tu":  "Qualify",
+                                   "ipa":  "/ˈkwɑːlɪfaɪ/",
+                                   "loai":  "verb",
+                                   "nghia":  "đủ điều kiện",
+                                   "vd_en":  "If I qualify for a scholarship, it\u0027s half price.",
+                                   "vd_vn":  "Nếu đủ điều kiện nhận học bổng thì chỉ trả nửa giá."
+                               },
+                               {
+                                   "tu":  "Merit",
+                                   "ipa":  "/ˈmerɪt/",
+                                   "loai":  "noun",
+                                   "nghia":  "năng lực, giá trị",
+                                   "vd_en":  "They give it on merit, and you dance so well.",
+                                   "vd_vn":  "Học bổng xét theo năng lực, mà Lan múa giỏi vậy."
+                               },
+                               {
+                                   "tu":  "Honor",
+                                   "ipa":  "/ˈɑːnər/",
+                                   "loai":  "noun",
+                                   "nghia":  "vinh dự, danh dự",
+                                   "vd_en":  "Last year I won an honor at the city contest.",
+                                   "vd_vn":  "Năm ngoái mình nhận một vinh dự ở cuộc thi thành phố."
+                               },
+                               {
+                                   "tu":  "Commensurate",
+                                   "ipa":  "/kəˈmenʃərət/",
+                                   "loai":  "adjective",
+                                   "nghia":  "tương xứng",
+                                   "vd_en":  "So the scholarship is commensurate with your talent.",
+                                   "vd_vn":  "Vậy học bổng tương xứng với tài năng của Lan."
+                               },
+                               {
+                                   "tu":  "Research",
+                                   "ipa":  "/ˈriːsɜːrtʃ/",
+                                   "loai":  "noun",
+                                   "nghia":  "nghiên cứu",
+                                   "vd_en":  "My dad loves facts, so let\u0027s do some research.",
+                                   "vd_vn":  "Bố mình thích số liệu, vậy mình làm nghiên cứu đi."
+                               },
+                               {
+                                   "tu":  "Thesis",
+                                   "ipa":  "/ˈθiːsɪs/",
+                                   "loai":  "noun",
+                                   "nghia":  "luận văn, luận điểm",
+                                   "vd_en":  "Our thesis: dancers can have good careers.",
+                                   "vd_vn":  "Luận điểm của tụi mình: dân múa vẫn có sự nghiệp tốt."
+                               },
+                               {
+                                   "tu":  "Outline",
+                                   "ipa":  "/ˈaʊtlaɪn/",
+                                   "loai":  "noun",
+                                   "nghia":  "dàn ý",
+                                   "vd_en":  "First, write an outline with three points.",
+                                   "vd_vn":  "Trước tiên, viết dàn ý ba ý."
+                               },
+                               {
+                                   "tu":  "Summary",
+                                   "ipa":  "/ˈsʌməri/",
+                                   "loai":  "noun",
+                                   "nghia":  "bản tóm tắt",
+                                   "vd_en":  "Then a one-page summary. Dads love short things.",
+                                   "vd_vn":  "Rồi một bản tóm tắt một trang. Các bố thích ngắn gọn."
+                               },
+                               {
+                                   "tu":  "Handout",
+                                   "ipa":  "/ˈhændaʊt/",
+                                   "loai":  "noun",
+                                   "nghia":  "tài liệu phát tay",
+                                   "vd_en":  "I\u0027ll print a handout for the family meeting.",
+                                   "vd_vn":  "Mình sẽ in tài liệu phát tay cho buổi họp gia đình."
+                               },
+                               {
+                                   "tu":  "Tutor",
+                                   "ipa":  "/ˈtuːtər/",
+                                   "loai":  "noun",
+                                   "nghia":  "gia sư",
+                                   "vd_en":  "My English tutor knows a ballet teacher.",
+                                   "vd_vn":  "Gia sư tiếng Anh của mình quen một cô dạy ba-lê."
+                               },
+                               {
+                                   "tu":  "Colleague",
+                                   "ipa":  "/ˈkɑːliːɡ/",
+                                   "loai":  "noun",
+                                   "nghia":  "đồng nghiệp",
+                                   "vd_en":  "Really? Is she his colleague?",
+                                   "vd_vn":  "Thật hả? Cô ấy là đồng nghiệp của thầy à?"
+                               },
+                               {
+                                   "tu":  "Institute",
+                                   "ipa":  "/ˈɪnstɪtuːt/",
+                                   "loai":  "noun",
+                                   "nghia":  "học viện, viện",
+                                   "vd_en":  "Yes, they both teach at the arts institute.",
+                                   "vd_vn":  "Ừ, hai người cùng dạy ở học viện nghệ thuật."
+                               },
+                               {
+                                   "tu":  "Graduate",
+                                   "ipa":  "/ˈɡrædʒueɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "tốt nghiệp",
+                                   "vd_en":  "Did she graduate from a famous school?",
+                                   "vd_vn":  "Cô ấy tốt nghiệp trường nổi tiếng hả?"
+                               },
+                               {
+                                   "tu":  "Assignment",
+                                   "ipa":  "/əˈsaɪnmənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "bài tập được giao",
+                                   "vd_en":  "She did. And she gave you a small assignment.",
+                                   "vd_vn":  "Đúng vậy. Và cô giao cho Lan một bài tập nhỏ."
+                               },
+                               {
+                                   "tu":  "Council",
+                                   "ipa":  "/ˈkaʊnsəl/",
+                                   "loai":  "noun",
+                                   "nghia":  "hội đồng",
+                                   "vd_en":  "We held a family council at dinner.",
+                                   "vd_vn":  "Cả nhà mình họp hội đồng gia đình trong bữa tối."
+                               },
+                               {
+                                   "tu":  "Terms",
+                                   "ipa":  "/tɜːrmz/",
+                                   "loai":  "noun",
+                                   "nghia":  "điều khoản",
+                                   "vd_en":  "And did your dad agree to the terms?",
+                                   "vd_vn":  "Rồi bố có đồng ý các điều khoản không?"
+                               },
+                               {
+                                   "tu":  "Philosophy",
+                                   "ipa":  "/fəˈlɑːsəfi/",
+                                   "loai":  "noun",
+                                   "nghia":  "triết lý, triết học",
+                                   "vd_en":  "His philosophy is simple: be happy and be safe.",
+                                   "vd_vn":  "Triết lý của bố đơn giản: sống vui và an toàn."
+                               },
+                               {
+                                   "tu":  "Acknowledge",
+                                   "ipa":  "/əkˈnɑːlɪdʒ/",
+                                   "loai":  "verb",
+                                   "nghia":  "thừa nhận, công nhận",
+                                   "vd_en":  "So he finally acknowledged your dream?",
+                                   "vd_vn":  "Vậy cuối cùng bố đã công nhận ước mơ của Lan?"
                                }
                            ]
                 }
