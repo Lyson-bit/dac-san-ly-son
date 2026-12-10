@@ -18,7 +18,7 @@
 :root{--bg:#1E1E20;--pan:#28292C;--pan2:#2F3034;--bd:#38393E;--tx:#EDEDEF;--mu:#9A9BA3;
  --red:#A9474F;--red2:#7E343B;--red3:#C97A80;--tea:#3F7E78;--tea2:#2F5F5B;--tea3:#88AAA6;
  --cy:#3EC7D4;--or:#F08C4B;--gr:#4CAF6A;--pu:#9C7CD0;
- --f:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;--m:"JetBrains Mono",Consolas,monospace;color-scheme:dark}
+ --f:"Be Vietnam Pro","Segoe UI",system-ui,"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;--m:"JetBrains Mono",Consolas,"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",monospace;color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 var(--f);min-height:100vh}
@@ -63,7 +63,7 @@ button.pill:hover{border-color:var(--cy)}
 @keyframes chay{to{width:100%}}
 .big{font:800 clamp(2rem,8vw,3rem)/1.1 var(--f);letter-spacing:-.02em;text-align:center;margin:18px 0 6px}
 .q{color:var(--or)}
-.ipa{font-family:"Segoe UI","Noto Sans",sans-serif;color:var(--cy)}
+.ipa{font-family:"Segoe UI","Noto Sans","Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;color:var(--cy)}
 .c{text-align:center}
 .mut{color:var(--mu)}
 .sm{font-size:.86rem}
@@ -97,7 +97,7 @@ mark.r{background:var(--red2)}
 .rc p{margin:8px 0 0}
 .rc-g button{aspect-ratio:1;min-width:0;border-radius:10px;background:#232427;border:1px solid var(--bd);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:2px;color:var(--mu);cursor:pointer;transition:.3s}
 .rc-g button i{font:normal 1.2rem/1 "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;filter:grayscale(1);opacity:.45}
-.rc-g button small{font:700 .58rem/1.1 JBM,Consolas,monospace;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.7}
+.rc-g button small{font:700 .58rem/1.1 var(--m);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.7}
 .rc-g button:hover{border-color:var(--cy)}
 .rc-g button.co{background:var(--tea2);border-color:var(--tea3);color:var(--tx)}
 .rc-g button.co i{filter:none;opacity:1}
