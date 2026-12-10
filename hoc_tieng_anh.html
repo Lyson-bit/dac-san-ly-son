@@ -182,6 +182,29 @@ h1,h2,h3{letter-spacing:-.02em}
 .intro h1 .emo{font-weight:inherit;color:#fff;-webkit-text-fill-color:#fff}
 :root[data-theme="dark"] .top{background:color-mix(in srgb,#1E1E20 88%,transparent)}
 :root[data-theme="dark"] .card.on .c-so{color:#111113}
+
+/* v2.7 (10/12/2026, phiên EL, anh duyệt bản 5): khối "Học như bộ não ghi nhớ" – sơ đồ tư duy kiểu Adam Khoo, lộ trình, tiến bộ. Luôn nền than chì (cả khi chọn Sáng). */
+#lotrinh{--bg:#1E1E20;--surface:#28292C;--fg:#EDEDEF;--muted:#9A9BA3;--line:#38393E;--sea:#3EC7D4;--vio:#9C7CD0;--gold:#F08C4B;--gr:#4FB37A;--rd:#D2604F;--ye:#E2C15A;--f:"Be Vietnam Pro","Segoe UI",system-ui,"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;--m:"JetBrains Mono",Consolas,"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",monospace;background:var(--bg);color:var(--fg);border-radius:16px;padding:16px 14px;margin:6px 0 18px;font-family:var(--f)}#lotrinh *{box-sizing:border-box}
+#lotrinh .lt-lb{font:700 .72rem/1.2 var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#lotrinh .lt-h2{font:800 1.6rem/1.15 var(--f);margin:.35rem 0 .2rem;background:linear-gradient(90deg,var(--vio),#C9CAD1);-webkit-background-clip:text;background-clip:text;color:transparent}
+#lotrinh .lt-sub{color:var(--muted);margin:0 0 14px;font-size:.95rem}
+#lotrinh .lt-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+#lotrinh .lt-map svg{width:100%;height:auto;display:block}
+#lotrinh .lt-map text{font-family:var(--f)}
+#lotrinh .lt-legend{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#lotrinh .lt-pill{font:700 .7rem/1 var(--m);letter-spacing:.08em;padding:6px 9px;border-radius:99px;background:#2F3034;color:var(--fg)}
+#lotrinh .lt-road{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+#lotrinh .lt-st{background:#2F3034;border-radius:10px;padding:10px 8px;text-align:center}
+#lotrinh .lt-st b{display:block;font:700 1.25rem/1.1 var(--m);font-variant-numeric:tabular-nums}
+#lotrinh .lt-st span{font-size:.75rem;color:var(--muted)}
+#lotrinh .lt-bar{height:8px;border-radius:99px;background:#38393E;overflow:hidden;margin:6px 0 2px}#lotrinh .lt-bar i{display:block;height:100%}
+#lotrinh .lt-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:12px}
+#lotrinh .lt-row .lt-v{font:700 .85rem var(--m);font-variant-numeric:tabular-nums}
+#lotrinh .lt-steps{display:flex;gap:6px;margin-top:10px;overflow-x:auto;padding-bottom:4px}
+#lotrinh .lt-step{flex:1 0 96px;background:#2F3034;border-radius:10px;padding:8px;font-size:.78rem;line-height:1.3;border-top:3px solid var(--c)}
+#lotrinh .lt-step b{display:block;font:700 .68rem var(--m);letter-spacing:.1em;color:var(--c);margin-bottom:3px}
+#lotrinh .lt-note{font-size:.78rem;color:var(--muted);margin-top:10px}
+@media (max-width:420px){#lotrinh .lt-road{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -197,6 +220,41 @@ h1,h2,h3{letter-spacing:-.02em}
     <p>Mỗi ngày một tập phim ngắn: Minh, chàng trai quê Lý Sơn, và Lan ở quán cà phê. Câu chuyện chêm từ tiếng Anh mới, mỗi từ đọc hai lần có phiên âm, rồi ôn lại từng từ và tóm tắt cuối bài. Xem xong, bạn góp ý ngay dưới mỗi tập nhé!</p>
     <div class="chips" id="chips"></div>
   </section>
+  <section id="lotrinh" aria-label="Phương pháp, lộ trình và tiến bộ">
+ <div class="lt-lb">PHƯƠNG PHÁP · LỘ TRÌNH · TIẾN BỘ</div>
+ <h2 class="lt-h2">Học như bộ não ghi nhớ</h2>
+ <p class="lt-sub">Mỗi tập 15 phút đi qua 6 bước. Bộ não nhớ lâu khi được đoán, được nói, được thử và được ôn đúng lúc sắp quên.</p>
+
+ <div class="lt-card lt-map">
+  <svg id="lt-mm" viewBox="0 0 440 424" role="img" aria-label="Sơ đồ tư duy 6 bước học một tập"></svg>
+  <div class="lt-note" style="margin-top:4px">Đọc theo số ① → ⑥. Mỗi cành nhỏ ghi một nguyên lý của khoa học ghi nhớ và tác dụng của nó. Nét đứt: hôm sau quay lại ① để ôn.</div>
+ </div>
+
+ <div class="lt-lb" style="margin-top:20px">LỘ TRÌNH 1500 TỪ</div>
+ <div class="lt-steps">
+  <div class="lt-step" style="--c:var(--sea)"><b>MỖI NGÀY</b>1 tập mới (T2–T7) · 15 phút</div>
+  <div class="lt-step" style="--c:var(--gold)"><b>MỖI SÁNG</b>Ôn các từ đến hạn · 3 phút</div>
+  <div class="lt-step" style="--c:var(--vio)"><b>5 TẬP</b>1 video tổng ôn · trộn từ cũ</div>
+  <div class="lt-step" style="--c:var(--gr)"><b>ĐÍCH</b>≈ 50 unit · 1500 từ dùng được</div>
+ </div>
+ <div class="lt-card" style="margin-top:10px">
+  <div class="lt-row"><span class="lt-lb">KÊNH ĐÃ PHÁT HÀNH</span><span class="lt-v" id="lt-kenh">…</span></div>
+  <div class="lt-bar"><i id="lt-kenhBar" style="width:0;background:var(--vio)"></i></div>
+ </div>
+
+ <div class="lt-lb" style="margin-top:20px">TIẾN BỘ CỦA BẠN (LƯU TRÊN MÁY NÀY)</div>
+ <div class="lt-card">
+  <div class="lt-road">
+   <div class="lt-st"><b id="lt-hoc">0</b><span>từ đã học</span></div>
+   <div class="lt-st"><b id="lt-ben" style="color:var(--gr)">0</b><span>nhớ bền ≥ 21 ngày</span></div>
+   <div class="lt-st"><b id="lt-han" style="color:var(--gold)">0</b><span>cần ôn hôm nay</span></div>
+   <div class="lt-st"><b id="lt-chuoi" style="color:var(--sea)">0</b><span>ngày liên tiếp</span></div>
+  </div>
+  <div class="lt-row"><span class="lt-lb">ĐÃ HỌC / 1500 TỪ</span><span class="lt-v" id="lt-pct">0 %</span></div>
+  <div class="lt-bar"><i id="lt-hocBar" style="width:0;background:linear-gradient(90deg,var(--sea),var(--gr))"></i></div>
+  <div class="lt-note">"Nhớ bền" = lịch ôn FSRS dự báo bạn còn nhớ từ đó sau 21 ngày trở lên. Dữ liệu chỉ nằm trên máy bạn.</div>
+ </div>
+</section>
   <div id="app"><p class="load">Đang tải danh sách tập…</p></div>
   <p class="note">Phim hoạt hình, câu ví dụ và mẹo nhớ do kênh tự soạn. Tập mới được thêm tự động mỗi ngày (thứ Hai – thứ Bảy).</p>
 </main>
@@ -400,6 +458,66 @@ h1,h2,h3{letter-spacing:-.02em}
   fetch('videos/el/danh_sach.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
     D=(j.tap||[]).filter(function(t){return t&&t.video&&t.tu;}).sort(function(a,b){return a.tap-b.tap;});render();
   }).catch(function(){app.innerHTML='';app.appendChild(el('p','load','Chưa tải được danh sách tập. Bạn kiểm tra mạng rồi tải lại trang nhé.'));});
+})();
+</script>
+<script>
+(function(){"use strict";
+/* ---------- sơ đồ tư duy: tâm + 6 nhánh cong thuôn (kiểu Adam Khoo / Buzan) ---------- */
+var NS="http://www.w3.org/2000/svg",svg=document.getElementById('lt-mm'),CX=220,CY=212;
+function E(t,a,p){var n=document.createElementNS(NS,t);for(var k in a)n.setAttribute(k,a[k]);(p||svg).appendChild(n);return n;}
+function T(x,y,s,o){var n=E('text',Object.assign({x:x,y:y,'text-anchor':'middle'},o||{}));n.textContent=s;return n;}
+function f1(v){return v.toFixed(1);}
+/* 1) Hình bộ não nhìn từ trên: 2 bán cầu, mép gợn mềm như vỏ não, rãnh giữa – mờ, chỉ làm nền */
+function thuy(trai){var d='',N=260;for(var k=0;k<=N;k++){var th=-Math.PI/2+Math.PI*k/N,s=trai?-1:1,
+  r=1+0.028*Math.sin(11*th+0.6)+0.012*Math.sin(23*th),cx=Math.cos(th),x=CX+s*(6+200*Math.pow(cx,0.85)*r),y=CY+(th<0?186:196)*Math.sin(th)*r;
+  d+=(k?' L':'M')+f1(x)+','+f1(y);}return d+'Z';}
+[true,false].forEach(function(tr){E('path',{d:thuy(tr),fill:'#9C7CD0','fill-opacity':.045,stroke:'#9C7CD0','stroke-opacity':.25,'stroke-width':1.4,'stroke-linejoin':'round'});});
+/* 2) Cây sơ đồ (Adam Khoo / Buzan) đọc theo số ①→⑥: bán cầu trái NẠP VÀO (trên → dưới), bán cầu phải DÙNG RA (dưới → trên),
+      rồi vòng nét đứt ⑥ → ① = hôm sau ôn lại (lặp cách quãng). Mỗi nút: 1 màu · 1 hình · 1 từ khóa; 2 cành con = nguyên lý khoa học (EN) + tác dụng (VN). */
+var Y=[110,212,314],XL=CX-70,XR=CX+70;
+var B=[['#F08C4B','🔁','ÔN',XL,Y[0],'Spaced repetition','ôn lúc sắp quên'],
+ ['#9C7CD0','🤔','ĐOÁN',XL,Y[1],'Pretesting','sai vẫn nhớ lâu'],
+ ['#3EC7D4','🃏','THẺ TỪ',XL,Y[2],'Dual coding','hình + âm + nghĩa'],
+ ['#4FB37A','💬','HỘI THOẠI',XR,Y[2],'Shadowing','nghe, nói theo'],
+ ['#D2604F','⚡','ĐỐ · MIX-UP',XR,Y[1],'Retrieval practice','tự nhớ, bắt lỗi'],
+ ['#E2C15A','🌱','CẢM HỨNG',XR,Y[0],'Elaboration','chuyện + luyện AI']];
+var LN={fill:'none','stroke-linecap':'round'};
+B.forEach(function(b,i){
+ var c=b[0],kx=b[3],ky=b[4],s=kx<CX?-1:1;
+ var a0=Math.atan2(ky-CY,kx-CX),x0=CX+34*Math.cos(a0),y0=CY+34*Math.sin(a0);
+ E('path',Object.assign({d:'M'+f1(x0)+','+f1(y0)+' C'+f1(CX+s*30)+','+f1(CY+(ky-CY)*0.75)+' '+f1(kx-s*34)+','+f1(ky)+' '+f1(kx-s*17)+','+f1(ky),stroke:c,'stroke-width':2.2},LN));
+ E('circle',{cx:kx,cy:ky,r:17,fill:'#2F3034',stroke:c,'stroke-width':2});
+ T(kx,ky+6,b[1],{'font-size':15});
+ E('circle',{cx:kx-s*14,cy:ky-13,r:7,fill:c});                                   // số thứ tự
+ T(kx-s*14,ky-9.6,String(i+1),{'font-size':9,'font-weight':800,fill:'#1E1E20'});
+ T(kx,ky===Y[0]?ky-25:ky+33,b[2],{'font-size':11,'font-weight':800,fill:c,'letter-spacing':'.05em'});
+ [[b[5],-8,{'font-size':9,'font-family':'JetBrains Mono,Consolas,monospace',fill:c}],[b[6],14,{'font-size':10,fill:'#D6D7DC'}]].forEach(function(z){
+  var ex=kx+s*36,ey=ky+z[1],len=Math.max(62,z[0].length*(z[2]['font-family']?5.5:5.3)),tx=ex+s*len;
+  E('path',Object.assign({d:'M'+f1(kx+s*17)+','+f1(ky)+' Q'+f1(kx+s*32)+','+f1(ky)+' '+f1(ex)+','+f1(ey)+' L'+f1(tx)+','+f1(ey),stroke:c,'stroke-width':1.1,'stroke-opacity':.7},LN));
+  T((ex+tx)/2,ey-3.5,z[0],z[2]);});
+});
+// vòng lặp ⑥ → ①: hôm sau ôn lại
+E('defs',{}).innerHTML='<marker id="mui" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9A9BA3"/></marker>';
+E('path',Object.assign({d:'M'+(XR-6)+','+(Y[0]-38)+' C'+(XR-30)+','+(Y[0]-74)+' '+(XL+30)+','+(Y[0]-74)+' '+(XL+6)+','+(Y[0]-40),stroke:'#9A9BA3','stroke-width':1.3,'stroke-dasharray':'4 4','marker-end':'url(#mui)'},LN));
+T(CX,Y[0]-76,'↺ HÔM SAU ÔN LẠI',{'font-size':8.5,'font-weight':700,fill:'#9A9BA3','letter-spacing':'.12em'});
+// tâm
+E('circle',{cx:CX,cy:CY,r:34,fill:'#28292C',stroke:'#9C7CD0','stroke-width':2.2});
+T(CX,CY-2,'🧠',{'font-size':24});
+T(CX,CY+18,'1 TẬP · 15\u2032',{'font-size':8.5,'font-weight':800,fill:'#EDEDEF','letter-spacing':'.06em'});
+T(CX-100,CY+178,'NẠP VÀO',{'font-size':8.5,'font-weight':700,fill:'#9A9BA3','letter-spacing':'.16em'});
+T(CX+100,CY+178,'DÙNG RA',{'font-size':8.5,'font-weight':700,fill:'#9A9BA3','letter-spacing':'.16em'});})();
+(function(){"use strict";/* ---------- tiến bộ người học (localStorage của trang Học trực tiếp) ---------- */
+function ngay(d){d=d||new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+var S={};try{S=JSON.parse(localStorage.getItem('el_srs')||'{}')||{};}catch(e){}
+var h=ngay(),hoc=0,ben=0,han=0;for(var k in S){hoc++;var x=S[k];if((x.s||0)>=21||(x.s==null&&(x.lv||0)>=3))ben++;if(x.due&&x.due<=h)han++;}
+var ch=0;try{var c=JSON.parse(localStorage.getItem('el_chuoi')||'{}');var y=ngay(new Date(Date.now()-864e5));if(c.d===h||c.d===y)ch=c.n||0;}catch(e){}
+function set(id,v){document.getElementById(id).textContent=v;}
+set('lt-hoc',hoc);set('lt-ben',ben);set('lt-han',han);set('lt-chuoi',ch);
+var p=Math.min(100,hoc/1500*100);set('lt-pct',(p<1&&hoc?p.toFixed(1):Math.round(p))+' %');document.getElementById('lt-hocBar').style.width=Math.max(p,hoc?1.5:0)+'%';
+fetch('videos/el/danh_sach.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
+ var tu=0;(d.tap||[]).forEach(function(t){tu+=(t.tu||[]).length;});
+ set('lt-kenh',d.so_tap+' tập · '+tu+' / 1500 từ');document.getElementById('lt-kenhBar').style.width=Math.min(100,tu/15)+'%';
+}).catch(function(){set('lt-kenh','–');});
 })();
 </script>
 </body>
