@@ -6,7 +6,7 @@
 <!-- (trang web Lý Sơn) v2.4 NHÁP 09/12/2026: "Học trực tiếp" – bài học tương tác theo đúng các bước + tông màu video EL tập 10+ (kiểu PA3, /kieuchu than chì).
      Dữ liệu: videos/el/bai/tap_NNN.json (xuat_bai_hoc_web.ps1 xuất từ pa3.json). Tiến độ học lưu trên máy khách (localStorage el_hoc_NNN), không gửi đi đâu.
      Giọng: từ = file videos/el/am/<slug>.mp3; câu = giọng đọc của trình duyệt. Nói theo: nhận giọng của trình duyệt (Chrome gửi âm thanh tới máy chủ Google) – chỉ khi khách bấm 🎤. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://abacus.jasoncameron.dev; base-uri 'self'; form-action 'none'">
 <title>Học trực tiếp – Học tiếng Anh cùng Đạt</title>
 <meta name="description" content="Học từ vựng tiếng Anh trực tiếp trên trang: ôn cách quãng, đoán trước, thẻ từ có phiên âm, hội thoại, nói theo, đố nhanh – cùng Đạt, Minh và Lan.">
 <meta name="theme-color" content="#1E1E20">
@@ -321,7 +321,22 @@ function ngay(d){d=d||new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1
 function cong(n){return ngay(new Date(Date.now()+n*864e5));}
 function luuSRS(){try{localStorage.setItem('el_srs',JSON.stringify(SRS));}catch(e){}}
 function srsHoc(w){if(!SRS[w.tu]){SRS[w.tu]={t:D.tap,lv:0,due:cong(1),n:w.nghia,i:w.ipa||''};luuSRS();}chuoi();}
-function srsCham(tu,ok,info){var e=SRS[tu]||(SRS[tu]={t:(info&&info.tap)||D.tap,lv:0,n:(info&&info.nghia)||'',i:(info&&info.ipa)||''});e.lv=ok?Math.min((e.lv||0)+1,KH.length-1):0;e.due=cong(ok?KH[e.lv]:1);luuSRS();if(kpiEl)veKpi();}
+/* FSRS-4.5 (thuật toán học máy về trí nhớ, công thức công khai – tự viết, không thư viện ngoài): mỗi từ có độ ổn định S (ngày) và độ khó D (1–10);
+   nhớ → S tăng theo D và độ nhớ còn lại R; quên → S giảm. Hẹn ôn khi R dự báo còn 90 %. Từ cũ (mức lv) tự đổi sang S lần đầu. */
+var FW=[0.4872,1.4003,3.7145,13.8206,5.1618,1.2298,0.8975,0.031,1.6474,0.1367,1.0461,2.1072,0.0793,0.3246,1.587,0.2272,2.8755],FF=19/81,FDEC=-0.5;
+function fR(t,S){return Math.pow(1+FF*t/S,FDEC);}
+function fKep(x,a,b){return Math.min(b,Math.max(a,x));}
+function fsrs(e,ok){var G=ok?3:1,hom=ngay();
+ if(!e.s){if(e.lv>0&&(e.last||e.due)){e.s=KH[e.lv]||1;e.d=5;if(!e.last){var x=new Date(e.due);x.setDate(x.getDate()-(KH[e.lv]||1));e.last=x.toISOString().slice(0,10);}}else{e.s=FW[G-1];e.d=fKep(FW[4]-FW[5]*(G-3),1,10);e.last=hom;return;}}
+ var t=Math.max(0,(new Date(hom)-new Date(e.last||hom))/864e5),R=fR(t,e.s);
+ e.d=fKep(FW[7]*(FW[4])+(1-FW[7])*(e.d-FW[6]*(G-3)),1,10);
+ if(ok)e.s=e.s*(Math.exp(FW[8])*(11-e.d)*Math.pow(e.s,-FW[9])*(Math.exp(FW[10]*(1-R))-1)+1);
+ else e.s=Math.min(e.s,FW[11]*Math.pow(e.d,-FW[12])*(Math.pow(e.s+1,FW[13])-1)*Math.exp(FW[14]*(1-R)));
+ e.last=hom;}
+/* đếm ẩn danh nhớ / quên từng từ (Abacus miễn phí, chỉ trên web thật, không tên, không thiết bị) → tập sau chọn từ hay quên nhất để ôn */
+function demNQ(tu,ok,tap){if(location.host!=='lyson-bit.github.io')return;try{fetch('https://abacus.jasoncameron.dev/hit/lyson-bit-dac-san-ly-son/el-'+(ok?'nho':'quen')+'-'+('00'+tap).slice(-3)+'-'+String(tu).toLowerCase().replace(/[^a-z]/g,''),{mode:'cors'}).catch(function(){});}catch(x){}}
+function srsCham(tu,ok,info){var e=SRS[tu]||(SRS[tu]={t:(info&&info.tap)||D.tap,lv:0,n:(info&&info.nghia)||'',i:(info&&info.ipa)||''});fsrs(e,ok);
+ var iv=Math.max(1,Math.round(e.s));e.due=cong(iv);e.lv=Math.max(0,KH.filter(function(k){return k<=iv;}).length-1);luuSRS();demNQ(tu,ok,e.t);if(kpiEl)veKpi();}
 function denHan(){var h=ngay(),r=[];for(var k in SRS)if(SRS[k].due&&SRS[k].due<=h)r.push(k);return r;}
 function chuoi(){var c;try{c=JSON.parse(localStorage.getItem('el_chuoi')||'{}')||{};}catch(e){c={};}var h=ngay();if(c.d===h)return c.n||1;c.n=(c.d===cong(-1))?(c.n||0)+1:1;c.d=h;try{localStorage.setItem('el_chuoi',JSON.stringify(c));}catch(e){}return c.n;}
 function soChuoi(){try{var c=JSON.parse(localStorage.getItem('el_chuoi')||'{}');if(c.d===ngay()||c.d===cong(-1))return c.n||0;}catch(e){}return 0;}
@@ -395,7 +410,7 @@ function dieuKhien(txt,cb){var c=el('div','ctl');var pv=el('button','btn','‹ T
 function kGioi(){dau('Bắt đầu · phương pháp','~15 phút');
   if(D.mo&&D.mo[0])panEl.appendChild(el('p',null,D.mo[0]));
   /* 4 phương pháp đã được nghiên cứu chứng minh – mỗi bước trong bài gắn với 1 phương pháp */
-  var g=el('div','pp');[['01 · Pretest','Đoán trước','Đoán nghĩa trước khi học: sai cũng nhớ lâu hơn.'],['02 · Active recall','Nhớ chủ động','Tự lấy từ ra khỏi trí nhớ thay vì đọc lại.'],['03 · Spaced repetition','Ôn cách quãng','Mỗi từ có lịch ôn riêng 1 · 3 · 7 · 21 · 60 ngày.'],['04 · Shadowing + AI','Nói theo có chấm','Nghe câu mẫu, nói to; máy nhận giọng chấm % từ đúng.']].forEach(function(x){var s=el('div','st');s.appendChild(el('span','lb',x[0]));s.appendChild(el('b',null,x[1]));s.appendChild(el('p',null,x[2]));g.appendChild(s);});panEl.appendChild(g);
+  var g=el('div','pp');[['01 · Pretest','Đoán trước','Đoán nghĩa trước khi học: sai cũng nhớ lâu hơn.'],['02 · Active recall','Nhớ chủ động','Tự lấy từ ra khỏi trí nhớ thay vì đọc lại.'],['03 · Spaced repetition','Ôn cách quãng','Mỗi từ có lịch ôn riêng theo FSRS (thuật toán học máy về trí nhớ): nhớ chắc thì giãn xa, hay quên thì ôn sớm.'],['04 · Shadowing + AI','Nói theo có chấm','Nghe câu mẫu, nói to; máy nhận giọng chấm % từ đúng.']].forEach(function(x){var s=el('div','st');s.appendChild(el('span','lb',x[0]));s.appendChild(el('b',null,x[1]));s.appendChild(el('p',null,x[2]));g.appendChild(s);});panEl.appendChild(g);
   var dh=denHan().length;if(dh)panEl.appendChild(el('p','sm','🔔 Hôm nay có '+dh+' từ đến hạn ôn – bước 00 sẽ ôn trước.'));
   else if(st.hoc.length)panEl.appendChild(el('p','sm mut','Bạn đã học '+st.hoc.length+'/'+T.length+' từ của tập này.'));
   dieuKhien(st.hoc.length?'Học tiếp ›':'Bắt đầu ›');}
@@ -514,7 +529,7 @@ function kNoi(f){var c=D.chuong[f.c];dau('C'+(f.c+1)+' · Lượt của bạn','
     if(SR){var m=el('button','mic','🎤');m.type='button';m.title='Bấm rồi nói câu này';m.setAttribute('aria-label','Nói câu: '+s);m.addEventListener('click',function(){nghe(m,kq,4,function(pa){veKQ(kq,s,pa,'cau');});});r.appendChild(m);}
     else{var ok=el('button','btn sm','Nói được ✓');ok.type='button';ok.addEventListener('click',function(){kq.textContent='Tốt lắm!';kq.className='kq ok';});r.appendChild(ok);}
     panEl.appendChild(r);});
-  if(SR)panEl.appendChild(el('p','mut sm','🔒 Trình duyệt gửi âm thanh tới máy chủ nhận giọng (Chrome: Google). Trang chỉ lưu điểm trên máy bạn, không lưu giọng.'));
+  if(SR)panEl.appendChild(el('p','mut sm','🔒 Trình duyệt gửi âm thanh tới máy chủ nhận giọng (Chrome: Google). Trang chỉ lưu điểm trên máy bạn, không lưu giọng. Khi chấm Nhớ / Quên, trang đếm ẩn danh số lượt từng từ (không tên, không thiết bị) để tập sau ôn đúng từ khó.'));
   dieuKhien();}
 /* luyện phát âm 1 từ (ở thẻ từ) */
 function luyenTu(w,cha){if(!SR)return;var bx=el('div','box');var h=el('div');h.style.cssText='display:flex;align-items:center;gap:10px';var m=el('button','mic','🎤');m.type='button';m.setAttribute('aria-label','Thử phát âm '+w.tu);h.appendChild(m);var tx=el('div');tx.appendChild(el('div','lb','Thử phát âm'));tx.appendChild(el('div','sm mut','Bấm 🎤 rồi nói “'+w.tu+'”'));h.appendChild(tx);bx.appendChild(h);var kq=el('div','kq');bx.appendChild(kq);cha.appendChild(bx);
