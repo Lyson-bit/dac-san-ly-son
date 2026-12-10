@@ -1,6 +1,6 @@
 // Service worker – Đặc Sản Lý Sơn Quê Tôi
 // Mỗi lần sửa trang: tăng số phiên bản CACHE (lyson-v83, v3...) để app trên điện thoại tự cập nhật.
-const CACHE = "lyson-v120";
+const CACHE = "lyson-v121";
 // Ảnh để riêng, KHÔNG xóa khi cập nhật trang: khách quay lại không phải tải lại ảnh (tiết kiệm băng thông).
 // Quy tắc: thay ảnh thì đặt TÊN FILE MỚI, đừng ghi đè ảnh cũ cùng tên.
 const IMG = "lyson-img-1";
@@ -8,10 +8,10 @@ const ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icons/logo-v2-32.png",
-  "./icons/logo-v2-180.png",
-  "./icons/logo-v2-192.png",
-  "./icons/logo-v2-512.png"
+  "./icons/logo-v3-32.png",
+  "./icons/logo-v3-180.png",
+  "./icons/logo-v3-192.png",
+  "./icons/logo-v3-512.png"
 ];
 
 self.addEventListener("install", (e) => {
