@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-09T17:28:33",
-    "so_tap":  12,
+    "cap_nhat":  "2026-12-10T09:17:48",
+    "so_tap":  13,
     "tap":  [
                 {
                     "tap":  1,
@@ -1952,6 +1952,218 @@
                                    "nghia":  "kỳ nghỉ",
                                    "vd_en":  "Now a short holiday, then the next course!",
                                    "vd_vn":  "Giờ nghỉ một chút, rồi học khóa tiếp theo!"
+                               }
+                           ]
+                },
+                {
+                    "tap":  13,
+                    "unit":  "9",
+                    "chu_de":  "Giáo dục 2",
+                    "tieu_de":  "Unit 9: 25 từ mới",
+                    "ngay":  "2026-12-10",
+                    "giay":  831,
+                    "video":  "tep_tap_013_d5b1e236w3.mp4",
+                    "bia":  "tep_tap_013_d5b1e236w3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Abroad",
+                                   "ipa":  "/əˈbrɔːd/",
+                                   "loai":  "adverb",
+                                   "nghia":  "ở nước ngoài",
+                                   "vd_en":  "I want to study abroad next year.",
+                                   "vd_vn":  "Mình muốn đi du học vào năm sau."
+                               },
+                               {
+                                   "tu":  "Concern",
+                                   "ipa":  "/kənˈsɜːrn/",
+                                   "loai":  "noun",
+                                   "nghia":  "mối lo, sự quan tâm",
+                                   "vd_en":  "My only concern is the money.",
+                                   "vd_vn":  "Điều mình lo duy nhất là tiền."
+                               },
+                               {
+                                   "tu":  "Priority",
+                                   "ipa":  "/praɪˈɔːrəti/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự ưu tiên",
+                                   "vd_en":  "Then a scholarship is our first priority.",
+                                   "vd_vn":  "Vậy học bổng là ưu tiên số một của tụi mình."
+                               },
+                               {
+                                   "tu":  "Basis",
+                                   "ipa":  "/ˈbeɪsɪs/",
+                                   "loai":  "noun",
+                                   "nghia":  "nền tảng, cơ sở",
+                                   "vd_en":  "Good grades are the basis of every application.",
+                                   "vd_vn":  "Điểm tốt là nền tảng của mọi bộ hồ sơ."
+                               },
+                               {
+                                   "tu":  "Common",
+                                   "ipa":  "/ˈkɑːmən/",
+                                   "loai":  "adjective",
+                                   "nghia":  "phổ biến, thông thường",
+                                   "vd_en":  "It\u0027s common to feel scared. I feel it too!",
+                                   "vd_vn":  "Sợ là chuyện bình thường. Mình cũng sợ nè!"
+                               },
+                               {
+                                   "tu":  "Library",
+                                   "ipa":  "/ˈlaɪbreri/",
+                                   "loai":  "noun",
+                                   "nghia":  "thư viện",
+                                   "vd_en":  "Let\u0027s meet at the library after class.",
+                                   "vd_vn":  "Tan học gặp nhau ở thư viện nhé."
+                               },
+                               {
+                                   "tu":  "Concentrate",
+                                   "ipa":  "/ˈkɑːnsəntreɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "tập trung",
+                                   "vd_en":  "I can\u0027t concentrate when my phone is on.",
+                                   "vd_vn":  "Điện thoại bật là mình không tập trung được."
+                               },
+                               {
+                                   "tu":  "Draft",
+                                   "ipa":  "/dræft/",
+                                   "loai":  "noun",
+                                   "nghia":  "bản nháp",
+                                   "vd_en":  "Put it away and finish your first draft.",
+                                   "vd_vn":  "Cất đi rồi viết xong bản nháp đầu tiên."
+                               },
+                               {
+                                   "tu":  "Error",
+                                   "ipa":  "/ˈerər/",
+                                   "loai":  "noun",
+                                   "nghia":  "lỗi",
+                                   "vd_en":  "Oh no, there\u0027s an error in the first line!",
+                                   "vd_vn":  "Chết, có lỗi ngay dòng đầu!"
+                               },
+                               {
+                                   "tu":  "Assist",
+                                   "ipa":  "/əˈsɪst/",
+                                   "loai":  "verb",
+                                   "nghia":  "giúp đỡ, hỗ trợ",
+                                   "vd_en":  "Don\u0027t worry, I\u0027ll assist you.",
+                                   "vd_vn":  "Đừng lo, mình giúp cho."
+                               },
+                               {
+                                   "tu":  "Course",
+                                   "ipa":  "/kɔːrs/",
+                                   "loai":  "noun",
+                                   "nghia":  "khóa học",
+                                   "vd_en":  "I signed up for a speaking course.",
+                                   "vd_vn":  "Mình đăng ký một khóa học nói."
+                               },
+                               {
+                                   "tu":  "Diagram",
+                                   "ipa":  "/ˈdaɪəɡræm/",
+                                   "loai":  "noun",
+                                   "nghia":  "sơ đồ",
+                                   "vd_en":  "The teacher drew a diagram of a good answer.",
+                                   "vd_vn":  "Thầy vẽ sơ đồ một câu trả lời hay."
+                               },
+                               {
+                                   "tu":  "Abstract",
+                                   "ipa":  "/ˈæbstrækt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "trừu tượng",
+                                   "vd_en":  "But his ideas were too abstract for me.",
+                                   "vd_vn":  "Nhưng ý của thầy trừu tượng quá với mình."
+                               },
+                               {
+                                   "tu":  "Concrete",
+                                   "ipa":  "/ˈkɑːnkriːt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "cụ thể, rõ ràng",
+                                   "vd_en":  "Then ask him for a concrete example.",
+                                   "vd_vn":  "Vậy xin thầy một ví dụ cụ thể đi."
+                               },
+                               {
+                                   "tu":  "Absent",
+                                   "ipa":  "/ˈæbsənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "vắng mặt",
+                                   "vd_en":  "I can\u0027t. He\u0027s absent today.",
+                                   "vd_vn":  "Không được. Hôm nay thầy vắng mặt."
+                               },
+                               {
+                                   "tu":  "Debate",
+                                   "ipa":  "/dɪˈbeɪt/",
+                                   "loai":  "noun",
+                                   "nghia":  "cuộc tranh luận",
+                                   "vd_en":  "Tonight there\u0027s an English debate at school.",
+                                   "vd_vn":  "Tối nay ở trường có buổi tranh luận tiếng Anh."
+                               },
+                               {
+                                   "tu":  "Hall",
+                                   "ipa":  "/hɔːl/",
+                                   "loai":  "noun",
+                                   "nghia":  "hội trường",
+                                   "vd_en":  "It\u0027s in the big hall on the second floor.",
+                                   "vd_vn":  "Ở hội trường lớn trên tầng hai."
+                               },
+                               {
+                                   "tu":  "Adjacent",
+                                   "ipa":  "/əˈdʒeɪsənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "kế bên, liền kề",
+                                   "vd_en":  "We can practice in the adjacent room first.",
+                                   "vd_vn":  "Mình tập trước ở phòng bên cạnh."
+                               },
+                               {
+                                   "tu":  "Private",
+                                   "ipa":  "/ˈpraɪvət/",
+                                   "loai":  "adjective",
+                                   "nghia":  "riêng tư, tư nhân",
+                                   "vd_en":  "Good idea. It\u0027s quiet and private there.",
+                                   "vd_vn":  "Hay đó. Ở đó yên tĩnh và riêng tư."
+                               },
+                               {
+                                   "tu":  "Conclude",
+                                   "ipa":  "/kənˈkluːd/",
+                                   "loai":  "verb",
+                                   "nghia":  "kết luận",
+                                   "vd_en":  "In the end, the judges concluded that we won!",
+                                   "vd_vn":  "Cuối cùng, ban giám khảo kết luận tụi mình thắng!"
+                               },
+                               {
+                                   "tu":  "Deadline",
+                                   "ipa":  "/ˈdedlaɪn/",
+                                   "loai":  "noun",
+                                   "nghia":  "hạn chót",
+                                   "vd_en":  "The deadline is Friday at midnight.",
+                                   "vd_vn":  "Hạn chót là nửa đêm thứ Sáu."
+                               },
+                               {
+                                   "tu":  "Eligible",
+                                   "ipa":  "/ˈelɪdʒəbəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "đủ điều kiện",
+                                   "vd_en":  "Are we eligible for the scholarship?",
+                                   "vd_vn":  "Tụi mình có đủ điều kiện nhận học bổng không?"
+                               },
+                               {
+                                   "tu":  "Integral",
+                                   "ipa":  "/ˈɪntɪɡrəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "không thể thiếu",
+                                   "vd_en":  "Yes! And English is an integral part of the test.",
+                                   "vd_vn":  "Có! Và tiếng Anh là phần không thể thiếu của bài thi."
+                               },
+                               {
+                                   "tu":  "Advance",
+                                   "ipa":  "/ədˈvæns/",
+                                   "loai":  "verb",
+                                   "nghia":  "tiến lên, tiến bộ",
+                                   "vd_en":  "Then we need to advance one level every month.",
+                                   "vd_vn":  "Vậy mỗi tháng phải tiến lên một bậc."
+                               },
+                               {
+                                   "tu":  "Afterwards",
+                                   "ipa":  "/ˈæftərwərdz/",
+                                   "loai":  "adverb",
+                                   "nghia":  "sau đó",
+                                   "vd_en":  "We submit today, and afterwards, we celebrate!",
+                                   "vd_vn":  "Nộp hôm nay, rồi sau đó ăn mừng!"
                                }
                            ]
                 }
