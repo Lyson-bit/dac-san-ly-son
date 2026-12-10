@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-10T10:36:03",
-    "so_tap":  14,
+    "cap_nhat":  "2026-12-10T16:03:10",
+    "so_tap":  15,
     "tap":  [
                 {
                     "tap":  1,
@@ -2408,6 +2408,226 @@
                                    "nghia":  "thừa nhận, công nhận",
                                    "vd_en":  "So he finally acknowledged your dream?",
                                    "vd_vn":  "Vậy cuối cùng bố đã công nhận ước mơ của Lan?"
+                               }
+                           ]
+                },
+                {
+                    "tap":  15,
+                    "unit":  "11",
+                    "chu_de":  "Work 1",
+                    "tieu_de":  "Unit 11: 26 từ mới",
+                    "ngay":  "2026-12-10",
+                    "giay":  875,
+                    "video":  "tep_tap_015_53f2dca3w3.mp4",
+                    "bia":  "tep_tap_015_53f2dca3w3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Career",
+                                   "ipa":  "/kəˈrɪr/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự nghiệp",
+                                   "vd_en":  "You graduated! So, what career do you want?",
+                                   "vd_vn":  "Đạt tốt nghiệp rồi! Vậy Đạt muốn theo sự nghiệp gì?"
+                               },
+                               {
+                                   "tu":  "Agency",
+                                   "ipa":  "/ˈeɪdʒənsi/",
+                                   "loai":  "noun",
+                                   "nghia":  "môi giới, đại lý, công ty dịch vụ",
+                                   "vd_en":  "I\u0027m not sure. Maybe a job agency can help me.",
+                                   "vd_vn":  "Mình chưa chắc. Chắc nhờ công ty môi giới việc làm."
+                               },
+                               {
+                                   "tu":  "Apply",
+                                   "ipa":  "/əˈplaɪ/",
+                                   "loai":  "verb",
+                                   "nghia":  "nộp đơn, ứng tuyển",
+                                   "vd_en":  "You can also apply online. It\u0027s faster.",
+                                   "vd_vn":  "Đạt cũng nộp đơn trên mạng được. Nhanh hơn."
+                               },
+                               {
+                                   "tu":  "Profile",
+                                   "ipa":  "/ˈproʊfaɪl/",
+                                   "loai":  "noun",
+                                   "nghia":  "hồ sơ",
+                                   "vd_en":  "Okay. But my profile photo is from high school.",
+                                   "vd_vn":  "Được. Nhưng ảnh hồ sơ của mình từ hồi cấp ba."
+                               },
+                               {
+                                   "tu":  "Network",
+                                   "ipa":  "/ˈnetwɜːrk/",
+                                   "loai":  "noun",
+                                   "nghia":  "mạng lưới",
+                                   "vd_en":  "Then change it! And ask your network for help.",
+                                   "vd_vn":  "Thì đổi đi! Rồi nhờ mạng lưới quen biết giúp."
+                               },
+                               {
+                                   "tu":  "Interview",
+                                   "ipa":  "/ˈɪntərvjuː/",
+                                   "loai":  "verb",
+                                   "nghia":  "phỏng vấn",
+                                   "vd_en":  "A solar company wants to interview me tomorrow!",
+                                   "vd_vn":  "Một công ty điện mặt trời muốn phỏng vấn mình ngày mai!"
+                               },
+                               {
+                                   "tu":  "Headquarters",
+                                   "ipa":  "/ˈhedˌkwɔːrtərz/",
+                                   "loai":  "noun",
+                                   "nghia":  "trụ sở chính, bộ chỉ huy",
+                                   "vd_en":  "Where? At their headquarters in the city?",
+                                   "vd_vn":  "Ở đâu? Trụ sở chính trên thành phố hả?"
+                               },
+                               {
+                                   "tu":  "Staff",
+                                   "ipa":  "/stæf/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhân viên",
+                                   "vd_en":  "Yes. They have two hundred staff there.",
+                                   "vd_vn":  "Ừ. Ở đó có hai trăm nhân viên."
+                               },
+                               {
+                                   "tu":  "Function",
+                                   "ipa":  "/ˈfʌŋkʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "chức năng",
+                                   "vd_en":  "Do you know the function of your team?",
+                                   "vd_vn":  "Đạt biết chức năng của nhóm mình chưa?"
+                               },
+                               {
+                                   "tu":  "Duty",
+                                   "ipa":  "/ˈduːti/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhiệm vụ, bổn phận",
+                                   "vd_en":  "We check machines. My main duty is safety.",
+                                   "vd_vn":  "Nhóm kiểm tra máy móc. Nhiệm vụ chính của mình là an toàn."
+                               },
+                               {
+                                   "tu":  "Salary",
+                                   "ipa":  "/ˈsæləri/",
+                                   "loai":  "noun",
+                                   "nghia":  "tiền lương",
+                                   "vd_en":  "So, how much is the salary?",
+                                   "vd_vn":  "Vậy lương bao nhiêu?"
+                               },
+                               {
+                                   "tu":  "Wage",
+                                   "ipa":  "/weɪdʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "tiền công",
+                                   "vd_en":  "Eight million a month, not a daily wage.",
+                                   "vd_vn":  "Tám triệu một tháng, không phải tiền công theo ngày."
+                               },
+                               {
+                                   "tu":  "Earnings",
+                                   "ipa":  "/ˈɜːrnɪŋz/",
+                                   "loai":  "noun",
+                                   "nghia":  "tiền lương, thu nhập",
+                                   "vd_en":  "With overtime, your earnings can be higher.",
+                                   "vd_vn":  "Có tăng ca thì thu nhập còn cao hơn."
+                               },
+                               {
+                                   "tu":  "Income",
+                                   "ipa":  "/ˈɪnkʌm/",
+                                   "loai":  "noun",
+                                   "nghia":  "thu nhập",
+                                   "vd_en":  "My mom says: save half of your income.",
+                                   "vd_vn":  "Mẹ mình dặn: để dành một nửa thu nhập."
+                               },
+                               {
+                                   "tu":  "Benefit",
+                                   "ipa":  "/ˈbenɪfɪt/",
+                                   "loai":  "noun",
+                                   "nghia":  "lợi ích, phúc lợi",
+                                   "vd_en":  "And check the benefits, like health care and free lunch.",
+                                   "vd_vn":  "Rồi xem phúc lợi, như bảo hiểm y tế với cơm trưa miễn phí."
+                               },
+                               {
+                                   "tu":  "Board",
+                                   "ipa":  "/bɔːrd/",
+                                   "loai":  "verb",
+                                   "nghia":  "lên tàu, lên xe, lên máy bay",
+                                   "vd_en":  "Day one! I board the company bus at six.",
+                                   "vd_vn":  "Ngày đầu! Sáu giờ mình lên xe đưa đón của công ty."
+                               },
+                               {
+                                   "tu":  "Factory",
+                                   "ipa":  "/ˈfæktəri/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhà máy",
+                                   "vd_en":  "Is the factory far from town?",
+                                   "vd_vn":  "Nhà máy có xa thị trấn không?"
+                               },
+                               {
+                                   "tu":  "Storage",
+                                   "ipa":  "/ˈstɔːrɪdʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "lưu trữ, kho",
+                                   "vd_en":  "Forty minutes. I work in the storage room.",
+                                   "vd_vn":  "Bốn mươi phút. Mình làm ở phòng kho."
+                               },
+                               {
+                                   "tu":  "Supply",
+                                   "ipa":  "/səˈplaɪ/",
+                                   "loai":  "verb",
+                                   "nghia":  "cung cấp",
+                                   "vd_en":  "We supply solar panels to three provinces.",
+                                   "vd_vn":  "Tụi mình cung cấp tấm pin mặt trời cho ba tỉnh."
+                               },
+                               {
+                                   "tu":  "Yield",
+                                   "ipa":  "/jiːld/",
+                                   "loai":  "noun",
+                                   "nghia":  "lợi nhuận, sản lượng",
+                                   "vd_en":  "Yes. Our yield this month is the best of the year.",
+                                   "vd_vn":  "Có. Sản lượng tháng này cao nhất năm."
+                               },
+                               {
+                                   "tu":  "Hire",
+                                   "ipa":  "/haɪr/",
+                                   "loai":  "verb",
+                                   "nghia":  "thuê",
+                                   "vd_en":  "Great news! They want to hire me full-time.",
+                                   "vd_vn":  "Tin vui! Họ muốn thuê mình làm chính thức."
+                               },
+                               {
+                                   "tu":  "Recruit",
+                                   "ipa":  "/rɪˈkruːt/",
+                                   "loai":  "verb",
+                                   "nghia":  "tuyển dụng",
+                                   "vd_en":  "Wow! Did they recruit anyone else?",
+                                   "vd_vn":  "Ồ! Họ có tuyển thêm ai khác không?"
+                               },
+                               {
+                                   "tu":  "Contract",
+                                   "ipa":  "/ˈkɑːntrækt/",
+                                   "loai":  "noun",
+                                   "nghia":  "hợp đồng",
+                                   "vd_en":  "Only me. I sign the contract on Monday.",
+                                   "vd_vn":  "Chỉ mình thôi. Thứ Hai mình ký hợp đồng."
+                               },
+                               {
+                                   "tu":  "Pension",
+                                   "ipa":  "/ˈpenʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "lương hưu",
+                                   "vd_en":  "Does it include a pension for later?",
+                                   "vd_vn":  "Có cả lương hưu về sau không?"
+                               },
+                               {
+                                   "tu":  "Promote",
+                                   "ipa":  "/prəˈmoʊt/",
+                                   "loai":  "verb",
+                                   "nghia":  "quảng bá",
+                                   "vd_en":  "Yes. And I can promote our panels on my channel.",
+                                   "vd_vn":  "Có. Mình còn được quảng bá tấm pin trên kênh của mình."
+                               },
+                               {
+                                   "tu":  "Passion",
+                                   "ipa":  "/ˈpæʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "đam mê",
+                                   "vd_en":  "So work is your new passion?",
+                                   "vd_vn":  "Vậy công việc thành đam mê mới của Đạt rồi?"
                                }
                            ]
                 }
