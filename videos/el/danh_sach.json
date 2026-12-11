@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-11T11:47:20",
-    "so_tap":  16,
+    "cap_nhat":  "2026-12-11T14:11:25",
+    "so_tap":  17,
     "tap":  [
                 {
                     "tap":  1,
@@ -2872,6 +2872,250 @@
                                    "nghia":  "sự bắt giữ",
                                    "vd_en":  "Let\u0027s take a photo. A perfect capture of this day!",
                                    "vd_vn":  "Chụp tấm ảnh đi. Ghi lại trọn vẹn ngày hôm nay!"
+                               }
+                           ]
+                },
+                {
+                    "tap":  17,
+                    "unit":  "13",
+                    "chu_de":  "Work 3",
+                    "tieu_de":  "Unit 13: 29 từ mới",
+                    "ngay":  "2026-12-11",
+                    "giay":  1152,
+                    "video":  "tep_tap_017_4f1cbe54w3.mp4",
+                    "bia":  "tep_tap_017_4f1cbe54w3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Charity",
+                                   "ipa":  "/ˈtʃerəti/",
+                                   "loai":  "noun",
+                                   "nghia":  "từ thiện, tổ chức từ thiện",
+                                   "vd_en":  "Dat, our club is holding a charity Career Day for students.",
+                                   "vd_vn":  "Đạt ơi, câu lạc bộ tụi mình tổ chức Ngày hội nghề nghiệp từ thiện cho học sinh."
+                               },
+                               {
+                                   "tu":  "Volunteer",
+                                   "ipa":  "/ˌvɑːlənˈtɪr/",
+                                   "loai":  "noun",
+                                   "nghia":  "người tình nguyện",
+                                   "vd_en":  "Great! Do you need another volunteer?",
+                                   "vd_vn":  "Tuyệt! Cần thêm tình nguyện viên không?"
+                               },
+                               {
+                                   "tu":  "Union",
+                                   "ipa":  "/ˈjuːnjən/",
+                                   "loai":  "noun",
+                                   "nghia":  "hiệp hội, liên minh, công đoàn",
+                                   "vd_en":  "Yes. The workers\u0027 union will send speakers too.",
+                                   "vd_vn":  "Có. Công đoàn cũng cử người đến nói chuyện."
+                               },
+                               {
+                                   "tu":  "Campaign",
+                                   "ipa":  "/kæmˈpeɪn/",
+                                   "loai":  "noun",
+                                   "nghia":  "chiến dịch",
+                                   "vd_en":  "It\u0027s like a campaign: one day, fifty jobs.",
+                                   "vd_vn":  "Giống một chiến dịch: một ngày, năm mươi nghề."
+                               },
+                               {
+                                   "tu":  "Economy",
+                                   "ipa":  "/iˈkɑːnəmi/",
+                                   "loai":  "noun",
+                                   "nghia":  "nền kinh tế",
+                                   "vd_en":  "Kids should know how the local economy works.",
+                                   "vd_vn":  "Các em nên biết kinh tế địa phương vận hành ra sao."
+                               },
+                               {
+                                   "tu":  "Chef",
+                                   "ipa":  "/ʃef/",
+                                   "loai":  "noun",
+                                   "nghia":  "bếp trưởng, đầu bếp",
+                                   "vd_en":  "First booth: a chef from the island resort.",
+                                   "vd_vn":  "Gian đầu tiên: một bếp trưởng từ khu nghỉ dưỡng trên đảo."
+                               },
+                               {
+                                   "tu":  "Plumber",
+                                   "ipa":  "/ˈplʌmər/",
+                                   "loai":  "noun",
+                                   "nghia":  "thợ sửa ống nước",
+                                   "vd_en":  "Next to him, a plumber is fixing a fake sink.",
+                                   "vd_vn":  "Cạnh ông ấy, một thợ sửa ống nước đang sửa bồn rửa giả."
+                               },
+                               {
+                                   "tu":  "Driver",
+                                   "ipa":  "/ˈdraɪvər/",
+                                   "loai":  "noun",
+                                   "nghia":  "người lái xe, tài xế",
+                                   "vd_en":  "The kids love the bus driver\u0027s big steering wheel.",
+                                   "vd_vn":  "Tụi nhỏ mê cái vô lăng to của bác tài xế xe buýt."
+                               },
+                               {
+                                   "tu":  "Courier",
+                                   "ipa":  "/ˈkʊriər/",
+                                   "loai":  "noun",
+                                   "nghia":  "người đưa thư, giao hàng",
+                                   "vd_en":  "And a courier shows how fast she delivers packages.",
+                                   "vd_vn":  "Còn chị giao hàng chỉ cách chị giao bưu kiện nhanh cỡ nào."
+                               },
+                               {
+                                   "tu":  "Receptionist",
+                                   "ipa":  "/rɪˈsepʃənɪst/",
+                                   "loai":  "noun",
+                                   "nghia":  "lễ tân",
+                                   "vd_en":  "I\u0027ll be the receptionist at the front desk.",
+                                   "vd_vn":  "Mình sẽ làm lễ tân ở bàn đón khách."
+                               },
+                               {
+                                   "tu":  "Secretary",
+                                   "ipa":  "/ˈsekrəteri/",
+                                   "loai":  "noun",
+                                   "nghia":  "thư ký",
+                                   "vd_en":  "Our company secretary brought free notebooks.",
+                                   "vd_vn":  "Chị thư ký công ty mình mang sổ tay tặng miễn phí."
+                               },
+                               {
+                                   "tu":  "Supervisor",
+                                   "ipa":  "/ˈsuːpərvaɪzər/",
+                                   "loai":  "noun",
+                                   "nghia":  "người giám sát",
+                                   "vd_en":  "And your supervisor came to talk about teamwork.",
+                                   "vd_vn":  "Còn anh giám sát của Đạt đến nói về làm việc nhóm."
+                               },
+                               {
+                                   "tu":  "Apprentice",
+                                   "ipa":  "/əˈprentɪs/",
+                                   "loai":  "noun",
+                                   "nghia":  "người học việc, thực tập sinh",
+                                   "vd_en":  "He started as an apprentice at sixteen.",
+                                   "vd_vn":  "Anh ấy bắt đầu làm người học việc từ năm mười sáu tuổi."
+                               },
+                               {
+                                   "tu":  "Retire",
+                                   "ipa":  "/rɪˈtaɪr/",
+                                   "loai":  "verb",
+                                   "nghia":  "nghỉ hưu",
+                                   "vd_en":  "Now he says he will never retire.",
+                                   "vd_vn":  "Giờ anh ấy nói sẽ không bao giờ nghỉ hưu."
+                               },
+                               {
+                                   "tu":  "Collar",
+                                   "ipa":  "/ˈkɑːlər/",
+                                   "loai":  "noun",
+                                   "nghia":  "cổ áo",
+                                   "vd_en":  "Look, his collar is full of paint. He still works with his hands.",
+                                   "vd_vn":  "Nhìn kìa, cổ áo anh ấy dính đầy sơn. Anh ấy vẫn làm bằng tay."
+                               },
+                               {
+                                   "tu":  "Ambassador",
+                                   "ipa":  "/æmˈbæsədər/",
+                                   "loai":  "noun",
+                                   "nghia":  "đại sứ",
+                                   "vd_en":  "A little girl asked me: can I become an ambassador?",
+                                   "vd_vn":  "Một bé gái hỏi mình: con có thể làm đại sứ không?"
+                               },
+                               {
+                                   "tu":  "Architecture",
+                                   "ipa":  "/ˈɑːrkətektʃər/",
+                                   "loai":  "noun",
+                                   "nghia":  "kiến trúc",
+                                   "vd_en":  "A boy wants to study architecture and build bridges.",
+                                   "vd_vn":  "Một cậu bé muốn học kiến trúc để xây cầu."
+                               },
+                               {
+                                   "tu":  "Astronomy",
+                                   "ipa":  "/əˈstrɑːnəmi/",
+                                   "loai":  "noun",
+                                   "nghia":  "thiên văn học",
+                                   "vd_en":  "Another kid loves astronomy. He asked me about Mars.",
+                                   "vd_vn":  "Một bé khác mê thiên văn học. Bé hỏi mình về sao Hỏa."
+                               },
+                               {
+                                   "tu":  "Industry",
+                                   "ipa":  "/ˈɪndəstri/",
+                                   "loai":  "noun",
+                                   "nghia":  "công nghiệp, ngành công nghiệp",
+                                   "vd_en":  "The tourism industry here needs young people like them.",
+                                   "vd_vn":  "Ngành du lịch ở đây cần những người trẻ như các em."
+                               },
+                               {
+                                   "tu":  "Collector",
+                                   "ipa":  "/kəˈlektər/",
+                                   "loai":  "noun",
+                                   "nghia":  "người sưu tầm",
+                                   "vd_en":  "And one boy is a stamp collector. He showed us his album.",
+                                   "vd_vn":  "Còn một cậu là người sưu tầm tem. Cậu cho tụi mình xem cuốn album."
+                               },
+                               {
+                                   "tu":  "Soldier",
+                                   "ipa":  "/ˈsoʊldʒər/",
+                                   "loai":  "noun",
+                                   "nghia":  "quân nhân, lính",
+                                   "vd_en":  "It tells the story of the old Hoang Sa soldiers.",
+                                   "vd_vn":  "Bảo tàng kể chuyện những người lính Hoàng Sa xưa."
+                               },
+                               {
+                                   "tu":  "Army",
+                                   "ipa":  "/ˈɑːrmi/",
+                                   "loai":  "noun",
+                                   "nghia":  "quân đội",
+                                   "vd_en":  "They were not a big army, just brave fishermen.",
+                                   "vd_vn":  "Họ không phải một đội quân lớn, chỉ là những ngư dân dũng cảm."
+                               },
+                               {
+                                   "tu":  "Sword",
+                                   "ipa":  "/sɔːrd/",
+                                   "loai":  "noun",
+                                   "nghia":  "kiếm, thanh kiếm",
+                                   "vd_en":  "Look at this old sword in the glass case.",
+                                   "vd_vn":  "Nhìn thanh kiếm cổ trong tủ kính này."
+                               },
+                               {
+                                   "tu":  "Command",
+                                   "ipa":  "/kəˈmænd/",
+                                   "loai":  "verb",
+                                   "nghia":  "chỉ huy, ra lệnh",
+                                   "vd_en":  "The captain used it to command his small team.",
+                                   "vd_vn":  "Người đội trưởng dùng nó để chỉ huy nhóm nhỏ của mình."
+                               },
+                               {
+                                   "tu":  "Bullet",
+                                   "ipa":  "/ˈbʊlɪt/",
+                                   "loai":  "noun",
+                                   "nghia":  "đạn, viên đạn",
+                                   "vd_en":  "And this bullet is from a much later war.",
+                                   "vd_vn":  "Còn viên đạn này từ một cuộc chiến về sau rất lâu."
+                               },
+                               {
+                                   "tu":  "Guard",
+                                   "ipa":  "/ɡɑːrd/",
+                                   "loai":  "noun",
+                                   "nghia":  "người bảo vệ, lính canh",
+                                   "vd_en":  "An old museum guard told the kids a true story.",
+                                   "vd_vn":  "Một bác bảo vệ bảo tàng già kể cho tụi nhỏ một chuyện có thật."
+                               },
+                               {
+                                   "tu":  "Refugee",
+                                   "ipa":  "/ˌrefjəˈdʒiː/",
+                                   "loai":  "noun",
+                                   "nghia":  "người tị nạn",
+                                   "vd_en":  "His family came here as refugees after a big storm.",
+                                   "vd_vn":  "Gia đình bác đến đây làm người tị nạn sau một cơn bão lớn."
+                               },
+                               {
+                                   "tu":  "Slave",
+                                   "ipa":  "/sleɪv/",
+                                   "loai":  "noun",
+                                   "nghia":  "nô lệ",
+                                   "vd_en":  "He said: work hard, but never be a slave to money.",
+                                   "vd_vn":  "Bác dặn: làm việc chăm chỉ, nhưng đừng bao giờ làm nô lệ cho đồng tiền."
+                               },
+                               {
+                                   "tu":  "Affair",
+                                   "ipa":  "/əˈfer/",
+                                   "loai":  "noun",
+                                   "nghia":  "việc, sự vụ, vụ việc",
+                                   "vd_en":  "Wise words. Helping others is everyone\u0027s affair.",
+                                   "vd_vn":  "Lời hay quá. Giúp người khác là việc của tất cả mọi người."
                                }
                            ]
                 }
