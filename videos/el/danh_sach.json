@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-10T16:03:10",
-    "so_tap":  15,
+    "cap_nhat":  "2026-12-11T11:47:20",
+    "so_tap":  16,
     "tap":  [
                 {
                     "tap":  1,
@@ -2628,6 +2628,250 @@
                                    "nghia":  "đam mê",
                                    "vd_en":  "So work is your new passion?",
                                    "vd_vn":  "Vậy công việc thành đam mê mới của Đạt rồi?"
+                               }
+                           ]
+                },
+                {
+                    "tap":  16,
+                    "unit":  "12",
+                    "chu_de":  "Work 2",
+                    "tieu_de":  "Unit 12: 29 từ mới",
+                    "ngay":  "2026-12-11",
+                    "giay":  1095,
+                    "video":  "tep_tap_016_93e653c2w3.mp4",
+                    "bia":  "tep_tap_016_93e653c2w3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Candidate",
+                                   "ipa":  "/ˈkændɪdət/",
+                                   "loai":  "noun",
+                                   "nghia":  "ứng viên",
+                                   "vd_en":  "Big news! My boss says I\u0027m a candidate for team leader.",
+                                   "vd_vn":  "Tin lớn! Sếp nói mình là ứng viên trưởng nhóm."
+                               },
+                               {
+                                   "tu":  "Appoint",
+                                   "ipa":  "/əˈpɔɪnt/",
+                                   "loai":  "verb",
+                                   "nghia":  "bổ nhiệm, chỉ định",
+                                   "vd_en":  "Wow! When will they appoint the new leader?",
+                                   "vd_vn":  "Ồ! Khi nào họ bổ nhiệm trưởng nhóm mới?"
+                               },
+                               {
+                                   "tu":  "Ambition",
+                                   "ipa":  "/æmˈbɪʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "hoài bão, tham vọng",
+                                   "vd_en":  "Next month. It\u0027s been my ambition since day one.",
+                                   "vd_vn":  "Tháng sau. Đó là hoài bão của mình từ ngày đầu."
+                               },
+                               {
+                                   "tu":  "Capable",
+                                   "ipa":  "/ˈkeɪpəbəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "có năng lực, có khả năng",
+                                   "vd_en":  "You\u0027re capable. You fixed the storage system alone.",
+                                   "vd_vn":  "Đạt có năng lực mà. Đạt tự sửa cả hệ thống kho."
+                               },
+                               {
+                                   "tu":  "Deserve",
+                                   "ipa":  "/dɪˈzɜːrv/",
+                                   "loai":  "verb",
+                                   "nghia":  "xứng đáng",
+                                   "vd_en":  "Thanks. I just hope I deserve it.",
+                                   "vd_vn":  "Cảm ơn. Mình chỉ mong mình xứng đáng."
+                               },
+                               {
+                                   "tu":  "Opponent",
+                                   "ipa":  "/əˈpoʊnənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "đối thủ",
+                                   "vd_en":  "But there\u0027s one problem. My opponent is Mr. Hung.",
+                                   "vd_vn":  "Nhưng có một vấn đề. Đối thủ của mình là anh Hùng."
+                               },
+                               {
+                                   "tu":  "Advantage",
+                                   "ipa":  "/ədˈvæntɪdʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "lợi thế, thuận lợi",
+                                   "vd_en":  "Yes, that\u0027s his big advantage.",
+                                   "vd_vn":  "Đúng, đó là lợi thế lớn của anh ấy."
+                               },
+                               {
+                                   "tu":  "Critic",
+                                   "ipa":  "/ˈkrɪtɪk/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhà phê bình",
+                                   "vd_en":  "And he\u0027s a tough critic of new ideas.",
+                                   "vd_vn":  "Và anh ấy là người phê bình ý tưởng mới rất gắt."
+                               },
+                               {
+                                   "tu":  "Conflict",
+                                   "ipa":  "/ˈkɑːnflɪkt/",
+                                   "loai":  "noun",
+                                   "nghia":  "xung đột",
+                                   "vd_en":  "I don\u0027t want any conflict with him.",
+                                   "vd_vn":  "Mình không muốn xung đột gì với anh ấy."
+                               },
+                               {
+                                   "tu":  "Delicate",
+                                   "ipa":  "/ˈdeləkət/",
+                                   "loai":  "adjective",
+                                   "nghia":  "tinh tế, tế nhị, mỏng manh",
+                                   "vd_en":  "Then be polite. It\u0027s a delicate situation.",
+                                   "vd_vn":  "Vậy thì lịch sự. Tình huống này tế nhị lắm."
+                               },
+                               {
+                                   "tu":  "Spreadsheet",
+                                   "ipa":  "/ˈspredʃiːt/",
+                                   "loai":  "noun",
+                                   "nghia":  "bảng tính",
+                                   "vd_en":  "I made a spreadsheet of our team\u0027s work.",
+                                   "vd_vn":  "Mình làm một bảng tính công việc của cả nhóm."
+                               },
+                               {
+                                   "tu":  "Compile",
+                                   "ipa":  "/kəmˈpaɪl/",
+                                   "loai":  "verb",
+                                   "nghia":  "biên soạn, tổng hợp",
+                                   "vd_en":  "Did you compile all the numbers yourself?",
+                                   "vd_vn":  "Đạt tự tổng hợp hết số liệu à?"
+                               },
+                               {
+                                   "tu":  "Consist",
+                                   "ipa":  "/kənˈsɪst/",
+                                   "loai":  "verb",
+                                   "nghia":  "gồm có, bao gồm",
+                                   "vd_en":  "Yes. It consists of three parts: cost, time, and quality.",
+                                   "vd_vn":  "Ừ. Nó gồm ba phần: chi phí, thời gian và chất lượng."
+                               },
+                               {
+                                   "tu":  "Effective",
+                                   "ipa":  "/əˈfektɪv/",
+                                   "loai":  "adjective",
+                                   "nghia":  "có hiệu quả",
+                                   "vd_en":  "Smart. Numbers are effective with bosses.",
+                                   "vd_vn":  "Thông minh. Số liệu rất hiệu quả với sếp."
+                               },
+                               {
+                                   "tu":  "Efficient",
+                                   "ipa":  "/ɪˈfɪʃənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "có năng suất cao, hiệu suất cao",
+                                   "vd_en":  "My goal is a more efficient team, not just me.",
+                                   "vd_vn":  "Mục tiêu của mình là cả nhóm năng suất hơn, không chỉ riêng mình."
+                               },
+                               {
+                                   "tu":  "Consult",
+                                   "ipa":  "/kənˈsʌlt/",
+                                   "loai":  "verb",
+                                   "nghia":  "tham khảo ý kiến, hỏi ý kiến",
+                                   "vd_en":  "I also consulted my old manager.",
+                                   "vd_vn":  "Mình cũng đã hỏi ý kiến quản lý cũ."
+                               },
+                               {
+                                   "tu":  "Appreciate",
+                                   "ipa":  "/əˈpriːʃieɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "đánh giá cao, trân trọng",
+                                   "vd_en":  "She said bosses appreciate people who listen.",
+                                   "vd_vn":  "Chị ấy nói sếp trân trọng người biết lắng nghe."
+                               },
+                               {
+                                   "tu":  "Facilitate",
+                                   "ipa":  "/fəˈsɪləteɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "tạo thuận lợi, làm cho dễ dàng",
+                                   "vd_en":  "True. A good leader facilitates the team\u0027s work.",
+                                   "vd_vn":  "Đúng. Trưởng nhóm giỏi giúp công việc của nhóm dễ dàng hơn."
+                               },
+                               {
+                                   "tu":  "Regulation",
+                                   "ipa":  "/ˌregjəˈleɪʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "quy tắc, quy định",
+                                   "vd_en":  "And follows every safety regulation.",
+                                   "vd_vn":  "Và tuân thủ mọi quy định an toàn."
+                               },
+                               {
+                                   "tu":  "Lead time",
+                                   "ipa":  "/ˈliːd ˌtaɪm/",
+                                   "loai":  "noun",
+                                   "nghia":  "thời gian chờ, thời gian thực hiện",
+                                   "vd_en":  "Also, cut the lead time for orders. Customers hate waiting.",
+                                   "vd_vn":  "Còn nữa, rút ngắn thời gian chờ đơn hàng. Khách ghét chờ đợi."
+                               },
+                               {
+                                   "tu":  "Conduct",
+                                   "ipa":  "/kənˈdʌkt/",
+                                   "loai":  "verb",
+                                   "nghia":  "điều khiển, tiến hành",
+                                   "vd_en":  "Today the director will conduct the final meeting.",
+                                   "vd_vn":  "Hôm nay giám đốc sẽ tiến hành buổi họp cuối."
+                               },
+                               {
+                                   "tu":  "Overall",
+                                   "ipa":  "/ˌoʊvərˈɔːl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "nhìn chung, toàn bộ",
+                                   "vd_en":  "How do you feel overall?",
+                                   "vd_vn":  "Nhìn chung Đạt thấy sao?"
+                               },
+                               {
+                                   "tu":  "Productive",
+                                   "ipa":  "/prəˈdʌktɪv/",
+                                   "loai":  "adjective",
+                                   "nghia":  "năng suất, có hiệu quả",
+                                   "vd_en":  "Nervous, but my week was very productive.",
+                                   "vd_vn":  "Hồi hộp, nhưng tuần này mình làm việc rất năng suất."
+                               },
+                               {
+                                   "tu":  "Stationery",
+                                   "ipa":  "/ˈsteɪʃəneri/",
+                                   "loai":  "noun",
+                                   "nghia":  "đồ dùng văn phòng, văn phòng phẩm",
+                                   "vd_en":  "Do you have everything? Pens, paper, stationery?",
+                                   "vd_vn":  "Đủ đồ chưa? Bút, giấy, văn phòng phẩm?"
+                               },
+                               {
+                                   "tu":  "Escort",
+                                   "ipa":  "/ˈeskɔːrt/",
+                                   "loai":  "noun",
+                                   "nghia":  "đội hộ tống, người hộ tống",
+                                   "vd_en":  "Yes. A guard is my escort to the top floor. Very VIP.",
+                                   "vd_vn":  "Rồi. Một anh bảo vệ hộ tống mình lên tầng thượng. Rất VIP."
+                               },
+                               {
+                                   "tu":  "Designate",
+                                   "ipa":  "/ˈdezɪɡneɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "chỉ định",
+                                   "vd_en":  "Lan! They designated me as team leader!",
+                                   "vd_vn":  "Lan ơi! Họ chỉ định mình làm trưởng nhóm rồi!"
+                               },
+                               {
+                                   "tu":  "Worldwide",
+                                   "ipa":  "/ˈwɜːrldwaɪd/",
+                                   "loai":  "adjective",
+                                   "nghia":  "khắp thế giới, toàn cầu",
+                                   "vd_en":  "He got a worldwide project. He\u0027s going to Japan!",
+                                   "vd_vn":  "Anh ấy nhận dự án toàn cầu. Anh ấy sắp đi Nhật!"
+                               },
+                               {
+                                   "tu":  "Despair",
+                                   "ipa":  "/dɪˈsper/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự tuyệt vọng",
+                                   "vd_en":  "So no despair for anyone. Everyone wins.",
+                                   "vd_vn":  "Vậy không ai phải tuyệt vọng. Ai cũng thắng."
+                               },
+                               {
+                                   "tu":  "Capture",
+                                   "ipa":  "/ˈkæptʃər/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự bắt giữ",
+                                   "vd_en":  "Let\u0027s take a photo. A perfect capture of this day!",
+                                   "vd_vn":  "Chụp tấm ảnh đi. Ghi lại trọn vẹn ngày hôm nay!"
                                }
                            ]
                 }
