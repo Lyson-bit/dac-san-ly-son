@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-12T10:12:08",
-    "so_tap":  18,
+    "cap_nhat":  "2026-12-12T14:11:03",
+    "so_tap":  19,
     "tap":  [
                 {
                     "tap":  1,
@@ -3344,6 +3344,218 @@
                                    "nghia":  "khao khát, ước mơ",
                                    "vd_en":  "One day, I aspire to tell stories in English.",
                                    "vd_vn":  "Một ngày nào đó, mình khao khát kể chuyện bằng tiếng Anh."
+                               }
+                           ]
+                },
+                {
+                    "tap":  19,
+                    "unit":  "15",
+                    "chu_de":  "Personality \u0026 Appearance 1",
+                    "tieu_de":  "Unit 15: 25 từ mới",
+                    "ngay":  "2026-12-12",
+                    "giay":  979,
+                    "video":  "tep_tap_019_25cf1599w3.mp4",
+                    "bia":  "tep_tap_019_25cf1599w3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Curious",
+                                   "ipa":  "/ˈkjʊriəs/",
+                                   "loai":  "adjective",
+                                   "nghia":  "tò mò, hiếu kỳ",
+                                   "vd_en":  "I\u0027m curious about my new neighbor.",
+                                   "vd_vn":  "Mình tò mò về người hàng xóm mới quá."
+                               },
+                               {
+                                   "tu":  "Busy",
+                                   "ipa":  "/ˈbɪzi/",
+                                   "loai":  "adjective",
+                                   "nghia":  "bận rộn",
+                                   "vd_en":  "The tall man with the black cat? He always looks busy.",
+                                   "vd_vn":  "Người cao cao có con mèo đen hả? Trông lúc nào cũng bận."
+                               },
+                               {
+                                   "tu":  "Rude",
+                                   "ipa":  "/ruːd/",
+                                   "loai":  "adjective",
+                                   "nghia":  "thô lỗ, bất lịch sự",
+                                   "vd_en":  "I said hello three times. He said nothing. So rude!",
+                                   "vd_vn":  "Mình chào ba lần mà không thèm đáp. Thô lỗ ghê!"
+                               },
+                               {
+                                   "tu":  "Attitude",
+                                   "ipa":  "/ˈætətuːd/",
+                                   "loai":  "noun",
+                                   "nghia":  "thái độ, quan điểm",
+                                   "vd_en":  "Maybe it\u0027s just a bad day, not a bad attitude.",
+                                   "vd_vn":  "Chắc là một ngày tệ thôi, không phải thái độ tệ đâu."
+                               },
+                               {
+                                   "tu":  "Annoy",
+                                   "ipa":  "/əˈnɔɪ/",
+                                   "loai":  "verb",
+                                   "nghia":  "làm phiền, làm bực mình, quấy rầy",
+                                   "vd_en":  "His loud music annoys me every night. Even his cat sings!",
+                                   "vd_vn":  "Nhạc mở to làm phiền mình mỗi tối. Đến con mèo cũng hát!"
+                               },
+                               {
+                                   "tu":  "Opinion",
+                                   "ipa":  "/əˈpɪnjən/",
+                                   "loai":  "noun",
+                                   "nghia":  "ý kiến, quan điểm",
+                                   "vd_en":  "That\u0027s a strong opinion about a man you don\u0027t know.",
+                                   "vd_vn":  "Ý kiến hơi mạnh về một người mình chưa quen đó."
+                               },
+                               {
+                                   "tu":  "Negative",
+                                   "ipa":  "/ˈneɡətɪv/",
+                                   "loai":  "adjective",
+                                   "nghia":  "tiêu cực, âm tính",
+                                   "vd_en":  "Yes, and it\u0027s a very negative one.",
+                                   "vd_vn":  "Ừ, mà còn rất tiêu cực nữa."
+                               },
+                               {
+                                   "tu":  "Background",
+                                   "ipa":  "/ˈbækɡraʊnd/",
+                                   "loai":  "noun",
+                                   "nghia":  "nền, bối cảnh, lý lịch",
+                                   "vd_en":  "Do you know anything about his background?",
+                                   "vd_vn":  "Đạt có biết gì về lai lịch của người ta không?"
+                               },
+                               {
+                                   "tu":  "Cruel",
+                                   "ipa":  "/ˈkruːəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "tàn nhẫn, độc ác",
+                                   "vd_en":  "No, but he looks cruel, like a movie villain.",
+                                   "vd_vn":  "Không, nhưng trông độc ác như vai phản diện trong phim."
+                               },
+                               {
+                                   "tu":  "Afraid",
+                                   "ipa":  "/əˈfreɪd/",
+                                   "loai":  "adjective",
+                                   "nghia":  "sợ, lo sợ, e rằng",
+                                   "vd_en":  "Dat, are you afraid of him?",
+                                   "vd_vn":  "Đạt, Đạt sợ người ta hả?"
+                               },
+                               {
+                                   "tu":  "Polite",
+                                   "ipa":  "/pəˈlaɪt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "lịch sự",
+                                   "vd_en":  "I met your neighbor today. He is very polite.",
+                                   "vd_vn":  "Hôm nay mình gặp hàng xóm của Đạt rồi. Rất lịch sự."
+                               },
+                               {
+                                   "tu":  "Ashamed",
+                                   "ipa":  "/əˈʃeɪmd/",
+                                   "loai":  "adjective",
+                                   "nghia":  "xấu hổ, hổ thẹn",
+                                   "vd_en":  "Oh no. I\u0027m so ashamed of myself.",
+                                   "vd_vn":  "Trời ơi. Mình xấu hổ với bản thân quá."
+                               },
+                               {
+                                   "tu":  "Patient",
+                                   "ipa":  "/ˈpeɪʃənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "kiên nhẫn",
+                                   "vd_en":  "He is patient too. He teaches music to children.",
+                                   "vd_vn":  "Còn kiên nhẫn nữa. Anh ấy dạy nhạc cho trẻ con."
+                               },
+                               {
+                                   "tu":  "Admire",
+                                   "ipa":  "/ədˈmaɪr/",
+                                   "loai":  "verb",
+                                   "nghia":  "ngưỡng mộ, hâm mộ, khâm phục",
+                                   "vd_en":  "And the parents must admire him.",
+                                   "vd_vn":  "Chắc phụ huynh ngưỡng mộ lắm."
+                               },
+                               {
+                                   "tu":  "Guilty",
+                                   "ipa":  "/ˈɡɪlti/",
+                                   "loai":  "adjective",
+                                   "nghia":  "có tội, cảm thấy tội lỗi",
+                                   "vd_en":  "They do. Why do you look so guilty?",
+                                   "vd_vn":  "Đúng vậy. Sao mặt Đạt trông có lỗi thế?"
+                               },
+                               {
+                                   "tu":  "Charming",
+                                   "ipa":  "/ˈtʃɑːrmɪŋ/",
+                                   "loai":  "adjective",
+                                   "nghia":  "quyến rũ, duyên dáng",
+                                   "vd_en":  "Yes. He smiled and made tea. He\u0027s charming, actually!",
+                                   "vd_vn":  "Rồi. Anh ấy cười và pha trà. Thật ra rất có duyên!"
+                               },
+                               {
+                                   "tu":  "Favorite",
+                                   "ipa":  "/ˈfeɪvərət/",
+                                   "loai":  "adjective",
+                                   "nghia":  "yêu thích, ưa thích nhất",
+                                   "vd_en":  "They are his favorite songs, and a memory of his wife.",
+                                   "vd_vn":  "Đó là những bài anh ấy thích nhất, và là kỷ niệm về vợ."
+                               },
+                               {
+                                   "tu":  "Memory",
+                                   "ipa":  "/ˈmeməri/",
+                                   "loai":  "noun",
+                                   "nghia":  "trí nhớ, ký ức",
+                                   "vd_en":  "They are his favorite songs, and a memory of his wife.",
+                                   "vd_vn":  "Đó là những bài anh ấy thích nhất, và là kỷ niệm về vợ."
+                               },
+                               {
+                                   "tu":  "Peaceful",
+                                   "ipa":  "/ˈpiːsfəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "yên bình, thanh bình",
+                                   "vd_en":  "We sat in his peaceful garden. It was a real pleasure.",
+                                   "vd_vn":  "Tụi mình ngồi trong khu vườn yên bình. Vui thật sự."
+                               },
+                               {
+                                   "tu":  "Pleasure",
+                                   "ipa":  "/ˈpleʒər/",
+                                   "loai":  "noun",
+                                   "nghia":  "niềm vui, sự hài lòng",
+                                   "vd_en":  "We sat in his peaceful garden. It was a real pleasure.",
+                                   "vd_vn":  "Tụi mình ngồi trong khu vườn yên bình. Vui thật sự."
+                               },
+                               {
+                                   "tu":  "Attract",
+                                   "ipa":  "/əˈtrækt/",
+                                   "loai":  "verb",
+                                   "nghia":  "thu hút, hấp dẫn, lôi cuốn",
+                                   "vd_en":  "His street concert attracted the whole town!",
+                                   "vd_vn":  "Đêm nhạc của anh ấy thu hút cả thị trấn!"
+                               },
+                               {
+                                   "tu":  "Powerful",
+                                   "ipa":  "/ˈpaʊərfəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "mạnh mẽ, quyền lực",
+                                   "vd_en":  "Music is powerful. Even the cat was quiet.",
+                                   "vd_vn":  "Âm nhạc mạnh mẽ thật. Đến con mèo cũng im lặng."
+                               },
+                               {
+                                   "tu":  "Positive",
+                                   "ipa":  "/ˈpɑːzətɪv/",
+                                   "loai":  "adjective",
+                                   "nghia":  "tích cực, lạc quan",
+                                   "vd_en":  "You sound so positive about him now.",
+                                   "vd_vn":  "Giờ nghe Đạt nói về anh ấy tích cực ghê."
+                               },
+                               {
+                                   "tu":  "Jealous",
+                                   "ipa":  "/ˈdʒeləs/",
+                                   "loai":  "adjective",
+                                   "nghia":  "ghen, ghen tị",
+                                   "vd_en":  "I am. But I\u0027m jealous. Everyone brings him cakes.",
+                                   "vd_vn":  "Ừ. Nhưng mình ghen tị. Ai cũng mang bánh cho anh ấy."
+                               },
+                               {
+                                   "tu":  "Envy",
+                                   "ipa":  "/ˈenvi/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự ghen tị, đố kỵ",
+                                   "vd_en":  "Is that envy, or are you just hungry?",
+                                   "vd_vn":  "Đó là ghen tị, hay Đạt chỉ đang đói?"
                                }
                            ]
                 }
