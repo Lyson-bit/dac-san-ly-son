@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-11T14:11:25",
-    "so_tap":  17,
+    "cap_nhat":  "2026-12-12T10:12:08",
+    "so_tap":  18,
     "tap":  [
                 {
                     "tap":  1,
@@ -3116,6 +3116,234 @@
                                    "nghia":  "việc, sự vụ, vụ việc",
                                    "vd_en":  "Wise words. Helping others is everyone\u0027s affair.",
                                    "vd_vn":  "Lời hay quá. Giúp người khác là việc của tất cả mọi người."
+                               }
+                           ]
+                },
+                {
+                    "tap":  18,
+                    "unit":  "14",
+                    "chu_de":  "Work 4",
+                    "tieu_de":  "Unit 14: 27 từ mới",
+                    "ngay":  "2026-12-12",
+                    "giay":  1230,
+                    "video":  "tep_tap_018_3dcf1b2aw3.mp4",
+                    "bia":  "tep_tap_018_3dcf1b2aw3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Corporation",
+                                   "ipa":  "/ˌkɔːrpəˈreɪʃən/",
+                                   "loai":  "noun",
+                                   "nghia":  "tập đoàn, công ty lớn",
+                                   "vd_en":  "Lan, a big corporation in Japan emailed me!",
+                                   "vd_vn":  "Lan ơi, một tập đoàn lớn ở Nhật gửi email cho mình!"
+                               },
+                               {
+                                   "tu":  "Opportunity",
+                                   "ipa":  "/ˌɑːpərˈtuːnəti/",
+                                   "loai":  "noun",
+                                   "nghia":  "cơ hội",
+                                   "vd_en":  "Wow, what an opportunity! What did they say?",
+                                   "vd_vn":  "Ồ, cơ hội tuyệt quá! Họ nói gì?"
+                               },
+                               {
+                                   "tu":  "Remote",
+                                   "ipa":  "/rɪˈmoʊt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "xa xôi, hẻo lánh",
+                                   "vd_en":  "They said: your island is remote, but your work is world-class.",
+                                   "vd_vn":  "Họ nói: đảo của bạn xa xôi, nhưng công việc của bạn tầm cỡ thế giới."
+                               },
+                               {
+                                   "tu":  "Specialize",
+                                   "ipa":  "/ˈspeʃəlaɪz/",
+                                   "loai":  "verb",
+                                   "nghia":  "chuyên môn hoá, chuyên về",
+                                   "vd_en":  "They specialize in solar energy, just like us.",
+                                   "vd_vn":  "Họ chuyên về năng lượng mặt trời, giống hệt tụi mình."
+                               },
+                               {
+                                   "tu":  "Desire",
+                                   "ipa":  "/dɪˈzaɪr/",
+                                   "loai":  "verb",
+                                   "nghia":  "mong muốn, khao khát",
+                                   "vd_en":  "You always desired a job like that.",
+                                   "vd_vn":  "Đạt luôn mong muốn một công việc như vậy mà."
+                               },
+                               {
+                                   "tu":  "Complicated",
+                                   "ipa":  "/ˈkɑːmpləkeɪtɪd/",
+                                   "loai":  "adjective",
+                                   "nghia":  "phức tạp, rắc rối",
+                                   "vd_en":  "But it\u0027s complicated. I just became team leader.",
+                                   "vd_vn":  "Nhưng phức tạp lắm. Mình vừa lên trưởng nhóm."
+                               },
+                               {
+                                   "tu":  "Deliberate",
+                                   "ipa":  "/dɪˈlɪbəreɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "cân nhắc, bàn bạc kỹ",
+                                   "vd_en":  "Take your time and deliberate before you answer.",
+                                   "vd_vn":  "Cứ từ từ, cân nhắc kỹ rồi hãy trả lời."
+                               },
+                               {
+                                   "tu":  "Responsible",
+                                   "ipa":  "/rɪˈspɑːnsəbəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "có trách nhiệm, chịu trách nhiệm",
+                                   "vd_en":  "I\u0027m responsible for eight people here.",
+                                   "vd_vn":  "Mình chịu trách nhiệm cho tám người ở đây."
+                               },
+                               {
+                                   "tu":  "Resign",
+                                   "ipa":  "/rɪˈzaɪn/",
+                                   "loai":  "verb",
+                                   "nghia":  "từ chức, xin nghỉ việc",
+                                   "vd_en":  "If you resign, who will lead them?",
+                                   "vd_vn":  "Nếu Đạt từ chức, ai sẽ dẫn dắt họ?"
+                               },
+                               {
+                                   "tu":  "Unemployment",
+                                   "ipa":  "/ˌʌnɪmˈplɔɪmənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "thất nghiệp, nạn thất nghiệp",
+                                   "vd_en":  "And some of them remember unemployment last year.",
+                                   "vd_vn":  "Vài người trong nhóm còn nhớ cảnh thất nghiệp năm ngoái."
+                               },
+                               {
+                                   "tu":  "Agenda",
+                                   "ipa":  "/əˈdʒendə/",
+                                   "loai":  "noun",
+                                   "nghia":  "chương trình nghị sự, danh sách vấn đề họp",
+                                   "vd_en":  "I put the offer on our meeting agenda.",
+                                   "vd_vn":  "Mình đưa lời mời vào chương trình họp của nhóm."
+                               },
+                               {
+                                   "tu":  "Collaborate",
+                                   "ipa":  "/kəˈlæbəreɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "cộng tác, hợp tác",
+                                   "vd_en":  "Smart. Did everyone collaborate on an answer?",
+                                   "vd_vn":  "Thông minh. Mọi người có cộng tác tìm câu trả lời không?"
+                               },
+                               {
+                                   "tu":  "Coordinate",
+                                   "ipa":  "/koʊˈɔːrdəneɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "phối hợp, điều phối",
+                                   "vd_en":  "Yes. Mai coordinated the discussion, and everyone spoke.",
+                                   "vd_vn":  "Có. Mai điều phối buổi thảo luận, và ai cũng nói."
+                               },
+                               {
+                                   "tu":  "Contribute",
+                                   "ipa":  "/kənˈtrɪbjuːt/",
+                                   "loai":  "verb",
+                                   "nghia":  "đóng góp, góp phần",
+                                   "vd_en":  "What did they contribute?",
+                                   "vd_vn":  "Họ đóng góp gì?"
+                               },
+                               {
+                                   "tu":  "Assess",
+                                   "ipa":  "/əˈses/",
+                                   "loai":  "verb",
+                                   "nghia":  "đánh giá, ước định",
+                                   "vd_en":  "Then assess everything, not just the cake.",
+                                   "vd_vn":  "Vậy thì đánh giá mọi thứ, đừng chỉ đánh giá cái bánh."
+                               },
+                               {
+                                   "tu":  "Compromise",
+                                   "ipa":  "/ˈkɑːmprəmaɪz/",
+                                   "loai":  "verb",
+                                   "nghia":  "thỏa hiệp, nhượng bộ",
+                                   "vd_en":  "We found a way to compromise. I stay, and we work with Japan together.",
+                                   "vd_vn":  "Tụi mình tìm được cách thỏa hiệp. Mình ở lại, và cả nhóm cùng làm với Nhật."
+                               },
+                               {
+                                   "tu":  "Cooperate",
+                                   "ipa":  "/koʊˈɑːpəreɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "hợp tác",
+                                   "vd_en":  "So the two companies will cooperate?",
+                                   "vd_vn":  "Vậy hai công ty sẽ hợp tác?"
+                               },
+                               {
+                                   "tu":  "Compensate",
+                                   "ipa":  "/ˈkɑːmpənseɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "bồi thường, đền bù",
+                                   "vd_en":  "Yes. They will compensate us for the extra hours.",
+                                   "vd_vn":  "Đúng. Họ sẽ bù cho tụi mình số giờ làm thêm."
+                               },
+                               {
+                                   "tu":  "Authorize",
+                                   "ipa":  "/ˈɑːθəraɪz/",
+                                   "loai":  "verb",
+                                   "nghia":  "ủy quyền, cho phép",
+                                   "vd_en":  "Did your boss authorize the plan?",
+                                   "vd_vn":  "Sếp có cho phép kế hoạch này không?"
+                               },
+                               {
+                                   "tu":  "Dedicate",
+                                   "ipa":  "/ˈdedəkeɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "cống hiến, dành hết",
+                                   "vd_en":  "Our team dedicated three months to the island project.",
+                                   "vd_vn":  "Nhóm mình dành trọn ba tháng cho dự án trên đảo."
+                               },
+                               {
+                                   "tu":  "Devote",
+                                   "ipa":  "/dɪˈvoʊt/",
+                                   "loai":  "verb",
+                                   "nghia":  "dành hết, cống hiến",
+                                   "vd_en":  "And you devoted every weekend to it too.",
+                                   "vd_vn":  "Và Đạt dồn cả cuối tuần vào đó nữa."
+                               },
+                               {
+                                   "tu":  "Accomplish",
+                                   "ipa":  "/əˈkɑːmplɪʃ/",
+                                   "loai":  "verb",
+                                   "nghia":  "hoàn thành, đạt được",
+                                   "vd_en":  "But we accomplished it. Every school now has solar light.",
+                                   "vd_vn":  "Nhưng tụi mình đã hoàn thành. Trường nào giờ cũng có đèn mặt trời."
+                               },
+                               {
+                                   "tu":  "Cater",
+                                   "ipa":  "/ˈkeɪtər/",
+                                   "loai":  "verb",
+                                   "nghia":  "cung cấp thực phẩm, phục vụ",
+                                   "vd_en":  "My cafe catered the opening party.",
+                                   "vd_vn":  "Quán mình phục vụ tiệc khai trương."
+                               },
+                               {
+                                   "tu":  "Abolish",
+                                   "ipa":  "/əˈbɑːlɪʃ/",
+                                   "loai":  "verb",
+                                   "nghia":  "bãi bỏ, huỷ bỏ",
+                                   "vd_en":  "The Japanese team abolished their Monday meetings.",
+                                   "vd_vn":  "Nhóm Nhật bãi bỏ luôn họp thứ Hai."
+                               },
+                               {
+                                   "tu":  "Correspond",
+                                   "ipa":  "/ˌkɔːrəˈspɑːnd/",
+                                   "loai":  "verb",
+                                   "nghia":  "phù hợp, tương ứng",
+                                   "vd_en":  "Do their working hours correspond with ours?",
+                                   "vd_vn":  "Giờ làm của họ có khớp với mình không?"
+                               },
+                               {
+                                   "tu":  "Collocate",
+                                   "ipa":  "/ˈkɑːləkeɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "sắp xếp cạnh nhau, kết hợp từ",
+                                   "vd_en":  "Right! Some words just collocate.",
+                                   "vd_vn":  "Đúng rồi! Có những từ cứ tự nhiên đi cặp với nhau."
+                               },
+                               {
+                                   "tu":  "Aspire",
+                                   "ipa":  "/əˈspaɪər/",
+                                   "loai":  "verb",
+                                   "nghia":  "khao khát, ước mơ",
+                                   "vd_en":  "One day, I aspire to tell stories in English.",
+                                   "vd_vn":  "Một ngày nào đó, mình khao khát kể chuyện bằng tiếng Anh."
                                }
                            ]
                 }
