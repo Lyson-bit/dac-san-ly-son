@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-12T14:11:03",
-    "so_tap":  19,
+    "cap_nhat":  "2026-12-14T14:35:39",
+    "so_tap":  20,
     "tap":  [
                 {
                     "tap":  1,
@@ -3556,6 +3556,218 @@
                                    "nghia":  "sự ghen tị, đố kỵ",
                                    "vd_en":  "Is that envy, or are you just hungry?",
                                    "vd_vn":  "Đó là ghen tị, hay Đạt chỉ đang đói?"
+                               }
+                           ]
+                },
+                {
+                    "tap":  20,
+                    "unit":  "16",
+                    "chu_de":  "Personality \u0026 Appearance 2",
+                    "tieu_de":  "Unit 16: 25 từ mới",
+                    "ngay":  "2026-12-14",
+                    "giay":  1031,
+                    "video":  "tep_tap_020_60887a92w3.mp4",
+                    "bia":  "tep_tap_020_60887a92w3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Childhood",
+                                   "ipa":  "/ˈtʃaɪldhʊd/",
+                                   "loai":  "noun",
+                                   "nghia":  "thời thơ ấu, tuổi thơ",
+                                   "vd_en":  "Dat, a letter! It\u0027s from your childhood friends.",
+                                   "vd_vn":  "Đạt ơi, có thư! Của mấy người bạn thời thơ ấu."
+                               },
+                               {
+                                   "tu":  "Familiar",
+                                   "ipa":  "/fəˈmɪljər/",
+                                   "loai":  "adjective",
+                                   "nghia":  "quen thuộc, thân quen",
+                                   "vd_en":  "A class reunion! But one face here is not familiar.",
+                                   "vd_vn":  "Họp lớp! Mà có một gương mặt trong ảnh không quen."
+                               },
+                               {
+                                   "tu":  "Blond",
+                                   "ipa":  "/blɑːnd/",
+                                   "loai":  "adjective",
+                                   "nghia":  "vàng hoe, tóc vàng",
+                                   "vd_en":  "The blond woman in the red dress?",
+                                   "vd_vn":  "Người tóc vàng mặc váy đỏ hả?"
+                               },
+                               {
+                                   "tu":  "Elegant",
+                                   "ipa":  "/ˈelɪɡənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "thanh lịch, tao nhã",
+                                   "vd_en":  "Yes. She looks so elegant. Who is she?",
+                                   "vd_vn":  "Ừ. Trông thanh lịch quá. Ai vậy ta?"
+                               },
+                               {
+                                   "tu":  "Careful",
+                                   "ipa":  "/ˈkerfəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "cẩn thận, thận trọng",
+                                   "vd_en":  "Be careful. Maybe you forgot someone important.",
+                                   "vd_vn":  "Cẩn thận nha. Có khi Đạt quên mất ai quan trọng."
+                               },
+                               {
+                                   "tu":  "Strict",
+                                   "ipa":  "/strɪkt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "nghiêm khắc, chặt chẽ",
+                                   "vd_en":  "My old teacher will be there. She was so strict!",
+                                   "vd_vn":  "Cô giáo cũ của mình cũng đến. Hồi đó cô nghiêm khắc lắm!"
+                               },
+                               {
+                                   "tu":  "Idiot",
+                                   "ipa":  "/ˈɪdiət/",
+                                   "loai":  "noun",
+                                   "nghia":  "kẻ ngốc, đồ ngu",
+                                   "vd_en":  "Even the chairs sat straight. I felt like an idiot in every math test.",
+                                   "vd_vn":  "Đến cái ghế cũng ngồi thẳng. Bài kiểm tra toán nào mình cũng thấy mình như đồ ngốc."
+                               },
+                               {
+                                   "tu":  "Skill",
+                                   "ipa":  "/skɪl/",
+                                   "loai":  "noun",
+                                   "nghia":  "kỹ năng, tay nghề",
+                                   "vd_en":  "But she taught you one great skill: never give up.",
+                                   "vd_vn":  "Nhưng cô dạy Đạt một kỹ năng tuyệt vời: không bao giờ bỏ cuộc."
+                               },
+                               {
+                                   "tu":  "Experience",
+                                   "ipa":  "/ɪkˈspɪriəns/",
+                                   "loai":  "noun",
+                                   "nghia":  "kinh nghiệm, trải nghiệm",
+                                   "vd_en":  "True. That is thirty years of experience.",
+                                   "vd_vn":  "Đúng. Đó là ba mươi năm kinh nghiệm."
+                               },
+                               {
+                                   "tu":  "Grateful",
+                                   "ipa":  "/ˈɡreɪtfəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "biết ơn, thấy biết ơn",
+                                   "vd_en":  "So are you grateful now?",
+                                   "vd_vn":  "Vậy giờ Đạt biết ơn chưa?"
+                               },
+                               {
+                                   "tu":  "Intelligent",
+                                   "ipa":  "/ɪnˈtelɪdʒənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "thông minh",
+                                   "vd_en":  "Maybe she is very intelligent. Or she reads your email.",
+                                   "vd_vn":  "Chắc người ta rất thông minh. Hoặc là đọc trộm email của Đạt."
+                               },
+                               {
+                                   "tu":  "Expert",
+                                   "ipa":  "/ˈekspɜːrt/",
+                                   "loai":  "noun",
+                                   "nghia":  "chuyên gia",
+                                   "vd_en":  "She says she is an expert on me!",
+                                   "vd_vn":  "Người ta nói mình là chuyên gia về Đạt!"
+                               },
+                               {
+                                   "tu":  "Dishonest",
+                                   "ipa":  "/dɪsˈɑːnɪst/",
+                                   "loai":  "adjective",
+                                   "nghia":  "không trung thực, gian dối",
+                                   "vd_en":  "Is she dishonest, or do you have a bad memory?",
+                                   "vd_vn":  "Người ta không trung thực, hay là trí nhớ Đạt tệ?"
+                               },
+                               {
+                                   "tu":  "Desperate",
+                                   "ipa":  "/ˈdespərət/",
+                                   "loai":  "adjective",
+                                   "nghia":  "tuyệt vọng, liều lĩnh, khẩn thiết",
+                                   "vd_en":  "I\u0027m desperate, Lan. Everyone is laughing, and I don\u0027t know why!",
+                                   "vd_vn":  "Mình tuyệt vọng rồi Lan. Ai cũng cười mà mình không biết vì sao!"
+                               },
+                               {
+                                   "tu":  "Conscious",
+                                   "ipa":  "/ˈkɑːnʃəs/",
+                                   "loai":  "adjective",
+                                   "nghia":  "có ý thức, tỉnh táo, nhận biết",
+                                   "vd_en":  "Are you conscious of the soup on your shirt?",
+                                   "vd_vn":  "Đạt có để ý vết súp trên áo mình không?"
+                               },
+                               {
+                                   "tu":  "Silly",
+                                   "ipa":  "/ˈsɪli/",
+                                   "loai":  "adjective",
+                                   "nghia":  "ngớ ngẩn, ngốc nghếch",
+                                   "vd_en":  "Your best friend? That\u0027s so silly!",
+                                   "vd_vn":  "Bạn thân của Đạt hả? Ngớ ngẩn quá đi!"
+                               },
+                               {
+                                   "tu":  "Humor",
+                                   "ipa":  "/ˈhjuːmər/",
+                                   "loai":  "verb",
+                                   "nghia":  "chiều theo, chiều lòng, nuông chiều",
+                                   "vd_en":  "He lost a bet, and everybody decided to humor him.",
+                                   "vd_vn":  "Nam thua cược, và cả lớp quyết định chiều theo."
+                               },
+                               {
+                                   "tu":  "Innocent",
+                                   "ipa":  "/ˈɪnəsənt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "vô tội, ngây thơ",
+                                   "vd_en":  "And you believed it. You are so innocent!",
+                                   "vd_vn":  "Vậy mà Đạt cũng tin. Ngây thơ quá!"
+                               },
+                               {
+                                   "tu":  "Courtesy",
+                                   "ipa":  "/ˈkɜːrtəsi/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự lịch sự, nhã nhặn",
+                                   "vd_en":  "I told him, with great courtesy, that red is not his color.",
+                                   "vd_vn":  "Mình nói rất nhã nhặn rằng màu đỏ không hợp với Nam."
+                               },
+                               {
+                                   "tu":  "Coward",
+                                   "ipa":  "/ˈkaʊərd/",
+                                   "loai":  "noun",
+                                   "nghia":  "kẻ hèn nhát, đồ nhát gan",
+                                   "vd_en":  "No. I\u0027m a coward with a good tie.",
+                                   "vd_vn":  "Không. Mình là kẻ nhát gan đeo cà vạt đẹp."
+                               },
+                               {
+                                   "tu":  "Generous",
+                                   "ipa":  "/ˈdʒenərəs/",
+                                   "loai":  "adjective",
+                                   "nghia":  "hào phóng, rộng lượng",
+                                   "vd_en":  "That is so generous. Is your handwriting neat?",
+                                   "vd_vn":  "Cô rộng lượng quá. Chữ của Đạt có gọn gàng không?"
+                               },
+                               {
+                                   "tu":  "Neat",
+                                   "ipa":  "/niːt/",
+                                   "loai":  "adjective",
+                                   "nghia":  "gọn gàng, ngăn nắp",
+                                   "vd_en":  "That is so generous. Is your handwriting neat?",
+                                   "vd_vn":  "Cô rộng lượng quá. Chữ của Đạt có gọn gàng không?"
+                               },
+                               {
+                                   "tu":  "Miserable",
+                                   "ipa":  "/ˈmɪzərəbəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "đau khổ, khốn khổ, tồi tệ",
+                                   "vd_en":  "No. It looks like a miserable chicken walked on the page.",
+                                   "vd_vn":  "Không. Nhìn như một con gà khốn khổ đi ngang trang giấy."
+                               },
+                               {
+                                   "tu":  "Mature",
+                                   "ipa":  "/məˈtʊr/",
+                                   "loai":  "adjective",
+                                   "nghia":  "trưởng thành, chín chắn",
+                                   "vd_en":  "Well, at least you are more mature now.",
+                                   "vd_vn":  "Thôi, ít ra giờ Đạt cũng chín chắn hơn rồi."
+                               },
+                               {
+                                   "tu":  "Cheer",
+                                   "ipa":  "/tʃɪr/",
+                                   "loai":  "noun",
+                                   "nghia":  "tiếng reo hò, sự cổ vũ, niềm vui",
+                                   "vd_en":  "I read my first poem, and a big cheer filled the room.",
+                                   "vd_vn":  "Mình đọc bài thơ đầu tiên, và tiếng reo hò vang cả phòng."
                                }
                            ]
                 }
