@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-14T15:32:00",
-    "so_tap":  21,
+    "cap_nhat":  "2026-12-14T17:20:05",
+    "so_tap":  22,
     "tap":  [
                 {
                     "tap":  1,
@@ -3980,6 +3980,234 @@
                                    "nghia":  "sự khôn ngoan, trí tuệ",
                                    "vd_en":  "Yes. And my new wisdom is simple: never smell like fish.",
                                    "vd_vn":  "Ừ. Và sự khôn ngoan mới của mình rất đơn giản: đừng bao giờ có mùi cá."
+                               }
+                           ]
+                },
+                {
+                    "tap":  22,
+                    "unit":  "18",
+                    "chu_de":  "Home 1",
+                    "tieu_de":  "Unit 18: 27 từ mới",
+                    "ngay":  "2026-12-14",
+                    "giay":  986,
+                    "video":  "tep_tap_022_fb325eaaw3.mp4",
+                    "bia":  "tep_tap_022_fb325eaaw3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Apartment",
+                                   "ipa":  "/əˈpɑːrtmənt/",
+                                   "loai":  "noun",
+                                   "nghia":  "căn hộ, chung cư",
+                                   "vd_en":  "I\u0027m tired of my small apartment. Let\u0027s rent a cottage by the sea!",
+                                   "vd_vn":  "Mình chán căn hộ nhỏ của mình rồi. Thuê một căn nhà nhỏ ven biển đi!"
+                               },
+                               {
+                                   "tu":  "Cottage",
+                                   "ipa":  "/ˈkɑːtɪdʒ/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhà tranh, nhà nhỏ ở quê",
+                                   "vd_en":  "I\u0027m tired of my small apartment. Let\u0027s rent a cottage by the sea!",
+                                   "vd_vn":  "Mình chán căn hộ nhỏ của mình rồi. Thuê một căn nhà nhỏ ven biển đi!"
+                               },
+                               {
+                                   "tu":  "Balcony",
+                                   "ipa":  "/ˈbælkəni/",
+                                   "loai":  "noun",
+                                   "nghia":  "ban công",
+                                   "vd_en":  "The photo shows a balcony with an ocean view.",
+                                   "vd_vn":  "Trong ảnh có ban công nhìn ra biển nè."
+                               },
+                               {
+                                   "tu":  "Yard",
+                                   "ipa":  "/jɑːrd/",
+                                   "loai":  "noun",
+                                   "nghia":  "sân, sân vườn",
+                                   "vd_en":  "And a big yard with a white fence.",
+                                   "vd_vn":  "Và sân rộng có hàng rào trắng."
+                               },
+                               {
+                                   "tu":  "Fence",
+                                   "ipa":  "/fens/",
+                                   "loai":  "noun",
+                                   "nghia":  "hàng rào",
+                                   "vd_en":  "And a big yard with a white fence.",
+                                   "vd_vn":  "Và sân rộng có hàng rào trắng."
+                               },
+                               {
+                                   "tu":  "Property",
+                                   "ipa":  "/ˈprɑːpərti/",
+                                   "loai":  "noun",
+                                   "nghia":  "tài sản, bất động sản, quyền sở hữu",
+                                   "vd_en":  "Who owns this property? The price is very low.",
+                                   "vd_vn":  "Nhà này của ai vậy? Giá rẻ quá."
+                               },
+                               {
+                                   "tu":  "Brick",
+                                   "ipa":  "/brɪk/",
+                                   "loai":  "noun",
+                                   "nghia":  "gạch, viên gạch",
+                                   "vd_en":  "We are here. The house is half brick, half hope.",
+                                   "vd_vn":  "Tới nơi rồi. Căn nhà một nửa là gạch, một nửa là hy vọng."
+                               },
+                               {
+                                   "tu":  "Structure",
+                                   "ipa":  "/ˈstrʌktʃər/",
+                                   "loai":  "noun",
+                                   "nghia":  "kết cấu, cấu trúc, công trình",
+                                   "vd_en":  "Is the structure safe?",
+                                   "vd_vn":  "Kết cấu có an toàn không?"
+                               },
+                               {
+                                   "tu":  "Ceiling",
+                                   "ipa":  "/ˈsiːlɪŋ/",
+                                   "loai":  "noun",
+                                   "nghia":  "trần nhà, mức trần",
+                                   "vd_en":  "I think so. But I can see the sky through the ceiling.",
+                                   "vd_vn":  "Chắc có. Nhưng mình thấy cả bầu trời qua trần nhà."
+                               },
+                               {
+                                   "tu":  "Carpet",
+                                   "ipa":  "/ˈkɑːrpət/",
+                                   "loai":  "noun",
+                                   "nghia":  "thảm, tấm thảm",
+                                   "vd_en":  "The carpet is wet, and the curtain is a fishing net.",
+                                   "vd_vn":  "Thảm thì ướt, còn rèm cửa là một cái lưới đánh cá."
+                               },
+                               {
+                                   "tu":  "Curtain",
+                                   "ipa":  "/ˈkɜːrtən/",
+                                   "loai":  "noun",
+                                   "nghia":  "rèm cửa, màn",
+                                   "vd_en":  "The carpet is wet, and the curtain is a fishing net.",
+                                   "vd_vn":  "Thảm thì ướt, còn rèm cửa là một cái lưới đánh cá."
+                               },
+                               {
+                                   "tu":  "Faucet",
+                                   "ipa":  "/ˈfɔːsət/",
+                                   "loai":  "noun",
+                                   "nghia":  "vòi nước",
+                                   "vd_en":  "Please turn on the faucet.",
+                                   "vd_vn":  "Đạt mở vòi nước thử xem."
+                               },
+                               {
+                                   "tu":  "Blanket",
+                                   "ipa":  "/ˈblæŋkɪt/",
+                                   "loai":  "noun",
+                                   "nghia":  "chăn, mền",
+                                   "vd_en":  "There is only one blanket for three people.",
+                                   "vd_vn":  "Chỉ có một cái chăn cho ba người."
+                               },
+                               {
+                                   "tu":  "Pillow",
+                                   "ipa":  "/ˈpɪloʊ/",
+                                   "loai":  "noun",
+                                   "nghia":  "gối, cái gối",
+                                   "vd_en":  "Give it to Grandma. Do you have a pillow?",
+                                   "vd_vn":  "Đưa cho bà đi. Đạt có gối không?"
+                               },
+                               {
+                                   "tu":  "Sheet",
+                                   "ipa":  "/ʃiːt/",
+                                   "loai":  "noun",
+                                   "nghia":  "ga trải giường, tờ, tấm",
+                                   "vd_en":  "I have a bag of rice and a clean sheet.",
+                                   "vd_vn":  "Mình có một bao gạo và một tấm ga sạch."
+                               },
+                               {
+                                   "tu":  "Closet",
+                                   "ipa":  "/ˈklɑːzət/",
+                                   "loai":  "noun",
+                                   "nghia":  "tủ quần áo, tủ tường",
+                                   "vd_en":  "Good. What is that noise in the closet?",
+                                   "vd_vn":  "Tốt. Tiếng gì trong tủ quần áo vậy?"
+                               },
+                               {
+                                   "tu":  "Mirror",
+                                   "ipa":  "/ˈmɪrər/",
+                                   "loai":  "noun",
+                                   "nghia":  "gương, tấm gương",
+                                   "vd_en":  "I looked. It was my own face in an old mirror.",
+                                   "vd_vn":  "Mình xem rồi. Là mặt mình trong cái gương cũ."
+                               },
+                               {
+                                   "tu":  "Trash",
+                                   "ipa":  "/træʃ/",
+                                   "loai":  "verb",
+                                   "nghia":  "phá hoại, tàn phá, vứt bỏ",
+                                   "vd_en":  "Let\u0027s clean. Someone trashed this place before us.",
+                                   "vd_vn":  "Dọn thôi. Có ai đó đã phá tan chỗ này trước mình."
+                               },
+                               {
+                                   "tu":  "Furniture",
+                                   "ipa":  "/ˈfɜːrnɪtʃər/",
+                                   "loai":  "noun",
+                                   "nghia":  "đồ đạc, nội thất",
+                                   "vd_en":  "I can fix the furniture. I\u0027m good with wood.",
+                                   "vd_vn":  "Mình sửa được đồ nội thất. Mình giỏi làm gỗ."
+                               },
+                               {
+                                   "tu":  "Laundry",
+                                   "ipa":  "/ˈlɔːndri/",
+                                   "loai":  "noun",
+                                   "nghia":  "đồ giặt, quần áo cần giặt, tiệm giặt",
+                                   "vd_en":  "I\u0027ll do the laundry, but I need a dry towel.",
+                                   "vd_vn":  "Mình giặt đồ, nhưng cần một cái khăn khô."
+                               },
+                               {
+                                   "tu":  "Towel",
+                                   "ipa":  "/ˈtaʊəl/",
+                                   "loai":  "noun",
+                                   "nghia":  "khăn tắm, khăn lau",
+                                   "vd_en":  "I\u0027ll do the laundry, but I need a dry towel.",
+                                   "vd_vn":  "Mình giặt đồ, nhưng cần một cái khăn khô."
+                               },
+                               {
+                                   "tu":  "Restroom",
+                                   "ipa":  "/ˈrestruːm/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhà vệ sinh",
+                                   "vd_en":  "Then who is going to clean the restroom?",
+                                   "vd_vn":  "Vậy ai sẽ dọn nhà vệ sinh?"
+                               },
+                               {
+                                   "tu":  "Wheelchair",
+                                   "ipa":  "/ˈwiːltʃer/",
+                                   "loai":  "noun",
+                                   "nghia":  "xe lăn",
+                                   "vd_en":  "I built a small road for Grandma\u0027s wheelchair.",
+                                   "vd_vn":  "Mình làm một con đường nhỏ cho xe lăn của bà."
+                               },
+                               {
+                                   "tu":  "Lobby",
+                                   "ipa":  "/ˈlɑːbi/",
+                                   "loai":  "noun",
+                                   "nghia":  "sảnh, hành lang",
+                                   "vd_en":  "And the old boat is now a lobby with a bench!",
+                                   "vd_vn":  "Và chiếc thuyền cũ giờ là sảnh có ghế dài!"
+                               },
+                               {
+                                   "tu":  "Bench",
+                                   "ipa":  "/bentʃ/",
+                                   "loai":  "noun",
+                                   "nghia":  "ghế dài, băng ghế",
+                                   "vd_en":  "And the old boat is now a lobby with a bench!",
+                                   "vd_vn":  "Và chiếc thuyền cũ giờ là sảnh có ghế dài!"
+                               },
+                               {
+                                   "tu":  "Napkin",
+                                   "ipa":  "/ˈnæpkɪn/",
+                                   "loai":  "noun",
+                                   "nghia":  "khăn ăn",
+                                   "vd_en":  "The owner came back. He cried into a napkin.",
+                                   "vd_vn":  "Chủ nhà quay lại. Ông ấy khóc ướt cả khăn ăn."
+                               },
+                               {
+                                   "tu":  "Border",
+                                   "ipa":  "/ˈbɔːrdər/",
+                                   "loai":  "noun",
+                                   "nghia":  "biên giới, đường viền",
+                                   "vd_en":  "No! He said people will cross the border to stay here.",
+                                   "vd_vn":  "Không! Ông ấy nói người ta sẽ vượt biên giới để tới đây ở."
                                }
                            ]
                 }
