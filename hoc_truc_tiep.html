@@ -621,7 +621,7 @@ function khoi(){
   if(D.tao_cau&&(D.tao_cau.cau||[]).length)FR.push({k:'tao',tab:'Tự tạo câu'});
   if(D.chuyen&&(D.chuyen.cau||[]).length)FR.push({k:'chuyen',tab:'Chuyện'});
   if(D.re_nhanh&&(D.re_nhanh.canh||[]).length)FR.push({k:'re',tab:'Bạn quyết định'});
-  if(D.doan_nguoi&&(D.doan_nguoi.vong||[]).length)FR.push({k:'ai',tab:'Ai là ai?'});
+  if(D.doan_nguoi&&(D.doan_nguoi.vong||[]).length)FR.push({k:'ai',tab:tenDoan()});
   if(D.ke_lai&&(D.ke_lai.cau||[]).length)FR.push({k:'ke',tab:'Kể lại chuyện'});
   if(D.cam_hung&&(D.cam_hung.loi||[]).length)FR.push({k:'camhung',tab:'Cảm hứng'});
   FR.push({k:'ket',tab:'Hoàn thành'});
@@ -1190,7 +1190,9 @@ function kRe(){var C=D.re_nhanh,L=C.canh,k=0,chon=[];dau('Bạn quyết định'
   }
   mot();}
 /* ---------- ai là ai? (khóa doan_nguoi, từ tập 20) ---------- */
-function kAi(){var C=D.doan_nguoi,L=C.vong,k=0,dung=0;dau('Ai là ai?',L.length+' vòng');panEl.appendChild(el('p','mut sm','Nghe ba manh mối tiếng Anh, không có chữ. Nói to tên người đó rồi chọn.'));var vung=el('div');panEl.appendChild(vung);dieuKhien();
+/* tên bước: khóa nhan viết HOA cho video → về dạng câu thường */
+function tenDoan(){var s=String((D.doan_nguoi||{}).nhan||'').trim();return s?s.charAt(0).toUpperCase()+s.slice(1).toLowerCase():'Ai là ai?';}
+function kAi(){var C=D.doan_nguoi,L=C.vong,k=0,dung=0,vat=!!C.nhan;dau(tenDoan(),L.length+' vòng');panEl.appendChild(el('p','mut sm','Nghe ba manh mối tiếng Anh, không có chữ. Nói to tên '+(vat?'đồ vật bằng tiếng Anh':'người đó')+' rồi chọn.'));var vung=el('div');panEl.appendChild(vung);dieuKhien();
   function mot(){vung.innerHTML='';
     if(k>=L.length){vung.appendChild(el('p','big',dung+' / '+L.length));vung.appendChild(el('p','c',dung===L.length?C.ket||'':'Nghe lại một lần nữa, lần này bạn sẽ bắt được nhiều ý hơn.'));var l=el('p','c'),lai=el('button','btn sm','Chơi lại');lai.type='button';lai.addEventListener('click',function(){k=0;dung=0;mot();});l.appendChild(lai);vung.appendChild(l);return;}
     var c=L[k],M=c.manh_moi||[],het=false,luot=0;vung.appendChild(el('div','lb','Vòng '+(k+1)+'/'+L.length));
@@ -1199,7 +1201,7 @@ function kAi(){var C=D.doan_nguoi,L=C.vong,k=0,dung=0;dau('Ai là ai?',L.length+
     function phat(i,den,l){if(l!==luot||!vung.contains(mm))return;so.forEach(function(b){b.classList.remove('dang');});if(i>den)return;so[i].classList.add('dang','nghe');doc(M[i].en,function(){setTimeout(function(){phat(i+1,den,l);},700);});}
     ng.addEventListener('click',function(){luot++;phat(0,M.length-1,luot);ng.textContent='▶ Nghe lại cả ba';});
     var g=el('div','ai-g'),nut=(c.nguoi||[]).map(function(n,i){var b=el('button');b.type='button';b.appendChild(el('i',null,bieu(n.emo||'🙂',n.ten)));b.appendChild(el('b',null,n.ten));b.appendChild(el('span','sm',n.tu));b.appendChild(el('span','sm mut',n.vi));b.addEventListener('click',function(){chon(i);});g.appendChild(b);return b;});vung.appendChild(g);
-    function chon(i){if(het)return;het=true;luot++;so.forEach(function(b){b.classList.remove('dang');});var ok=i===c.dap;if(ok)dung++;ghiLog('nghe',D.tap,(c.nguoi[c.dap]||{}).tu||'',ok);nut.forEach(function(b){b.disabled=true;});nut[c.dap].classList.add('dung');if(!ok)nut[i].classList.add('sai');
+    function chon(i){if(het)return;het=true;luot++;so.forEach(function(b){b.classList.remove('dang');});var ok=i===c.dap;if(ok)dung++;ghiLog('nghe',D.tap,(c.nguoi[c.dap]||{})[vat?'ten':'tu']||'',ok);nut.forEach(function(b){b.disabled=true;});nut[c.dap].classList.add('dung');if(!ok)nut[i].classList.add('sai');
       var h=el('div','lb',ok?'Đúng rồi · ba manh mối':'Chưa đúng · đọc lại ba manh mối');h.style.margin='18px 0 8px';vung.appendChild(h);var ch=el('div','chat');M.forEach(function(m){var b=el('button','bub minh');b.type='button';b.style.maxWidth='100%';var en=el('span','en');to(en,m.en,m.tu||[]);b.appendChild(en);var ip=IPAF[m.en]||m.ipa;if(ip)b.appendChild(el('span','ipa sm vi',ip));b.appendChild(el('span','vi',m.vi));b.addEventListener('click',function(){luot++;doc(m.en);});ch.appendChild(b);});vung.appendChild(ch);
       var a=c.dap_an;if(a){var bx=el('div','box');bx.appendChild(el('div','lb','Nói câu trả lời'));luyenCau(bx,a.en,a.vi,IPAF[a.en]||a.ipa,a.tu,true);vung.appendChild(bx);doc(a.en);}
       var r=el('div','pills'),s=el('button','btn sm pri',k+1<L.length?'Vòng sau ›':'Xem kết quả');s.type='button';s.addEventListener('click',function(){k++;mot();});r.appendChild(s);vung.appendChild(r);}
