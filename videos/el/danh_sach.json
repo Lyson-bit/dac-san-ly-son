@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-14T14:35:39",
-    "so_tap":  20,
+    "cap_nhat":  "2026-12-14T15:32:00",
+    "so_tap":  21,
     "tap":  [
                 {
                     "tap":  1,
@@ -3768,6 +3768,218 @@
                                    "nghia":  "tiếng reo hò, sự cổ vũ, niềm vui",
                                    "vd_en":  "I read my first poem, and a big cheer filled the room.",
                                    "vd_vn":  "Mình đọc bài thơ đầu tiên, và tiếng reo hò vang cả phòng."
+                               }
+                           ]
+                },
+                {
+                    "tap":  21,
+                    "unit":  "17",
+                    "chu_de":  "Personality \u0026 Appearance 3",
+                    "tieu_de":  "Unit 17: 25 từ mới",
+                    "ngay":  "2026-12-14",
+                    "giay":  1014,
+                    "video":  "tep_tap_021_785ce6few3.mp4",
+                    "bia":  "tep_tap_021_785ce6few3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Adorable",
+                                   "ipa":  "/əˈdɔːrəbəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "đáng yêu, dễ thương",
+                                   "vd_en":  "The singing cat? He is adorable!",
+                                   "vd_vn":  "Con mèo biết hát hả? Nó đáng yêu lắm!"
+                               },
+                               {
+                                   "tu":  "Beginner",
+                                   "ipa":  "/bɪˈɡɪnər/",
+                                   "loai":  "noun",
+                                   "nghia":  "người mới bắt đầu, người mới học",
+                                   "vd_en":  "I\u0027m a beginner, Lan. I can\u0027t even keep a plant alive.",
+                                   "vd_vn":  "Mình là người mới mà Lan. Đến cái cây mình còn nuôi không sống."
+                               },
+                               {
+                                   "tu":  "Nervous",
+                                   "ipa":  "/ˈnɜːrvəs/",
+                                   "loai":  "adjective",
+                                   "nghia":  "lo lắng, căng thẳng, bồn chồn",
+                                   "vd_en":  "Don\u0027t be nervous. A cat only needs food and love.",
+                                   "vd_vn":  "Đừng lo lắng. Mèo chỉ cần đồ ăn và tình thương."
+                               },
+                               {
+                                   "tu":  "Beard",
+                                   "ipa":  "/bɪrd/",
+                                   "loai":  "noun",
+                                   "nghia":  "bộ râu, râu quai nón",
+                                   "vd_en":  "My neighbor has a big beard, and the cat loves to sleep in it.",
+                                   "vd_vn":  "Hàng xóm mình có bộ râu to, và con mèo thích ngủ trong đó."
+                               },
+                               {
+                                   "tu":  "Reliable",
+                                   "ipa":  "/rɪˈlaɪəbəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "đáng tin cậy, chắc chắn",
+                                   "vd_en":  "He chose you because you are reliable.",
+                                   "vd_vn":  "Người ta chọn Đạt vì Đạt đáng tin cậy."
+                               },
+                               {
+                                   "tu":  "Stubborn",
+                                   "ipa":  "/ˈstʌbərn/",
+                                   "loai":  "adjective",
+                                   "nghia":  "bướng bỉnh, ngoan cố",
+                                   "vd_en":  "Day one. This cat is so stubborn!",
+                                   "vd_vn":  "Ngày đầu tiên. Con mèo này bướng bỉnh ghê!"
+                               },
+                               {
+                                   "tu":  "Serious",
+                                   "ipa":  "/ˈsɪriəs/",
+                                   "loai":  "adjective",
+                                   "nghia":  "nghiêm túc, nghiêm trọng",
+                                   "vd_en":  "Be serious. He is only a small cat.",
+                                   "vd_vn":  "Nghiêm túc nào. Nó chỉ là một con mèo nhỏ thôi."
+                               },
+                               {
+                                   "tu":  "Behavior",
+                                   "ipa":  "/bɪˈheɪvjər/",
+                                   "loai":  "noun",
+                                   "nghia":  "cách cư xử, hành vi",
+                                   "vd_en":  "Look at his behavior! He took my chair, my pillow, and my fish.",
+                                   "vd_vn":  "Nhìn cách cư xử của nó đi! Nó chiếm ghế, gối, và cả con cá của mình."
+                               },
+                               {
+                                   "tu":  "Selfish",
+                                   "ipa":  "/ˈselfɪʃ/",
+                                   "loai":  "adjective",
+                                   "nghia":  "ích kỷ, vị kỷ",
+                                   "vd_en":  "Maybe you are the selfish one. Did you share?",
+                                   "vd_vn":  "Có khi Đạt mới là người ích kỷ. Đạt có chia cho nó không?"
+                               },
+                               {
+                                   "tu":  "Upset",
+                                   "ipa":  "/ʌpˈset/",
+                                   "loai":  "adjective",
+                                   "nghia":  "buồn bực, khó chịu, thất vọng",
+                                   "vd_en":  "I shared everything! Now he is upset, and he won\u0027t sing.",
+                                   "vd_vn":  "Mình chia hết rồi! Giờ nó buồn bực, không chịu hát."
+                               },
+                               {
+                                   "tu":  "Panic",
+                                   "ipa":  "/ˈpænɪk/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự hoảng sợ, hoảng loạn",
+                                   "vd_en":  "Lan, the cat is gone! I\u0027m in a panic!",
+                                   "vd_vn":  "Lan ơi, con mèo biến mất rồi! Mình hoảng quá!"
+                               },
+                               {
+                                   "tu":  "Anxiety",
+                                   "ipa":  "/æŋˈzaɪəti/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự lo lắng, nỗi bất an",
+                                   "vd_en":  "Breathe. Anxiety never finds a cat.",
+                                   "vd_vn":  "Hít thở đi. Lo lắng không tìm ra con mèo đâu."
+                               },
+                               {
+                                   "tu":  "Apprehensive",
+                                   "ipa":  "/ˌæprəˈhensɪv/",
+                                   "loai":  "adjective",
+                                   "nghia":  "lo sợ, e ngại",
+                                   "vd_en":  "I\u0027m apprehensive about calling my neighbor.",
+                                   "vd_vn":  "Mình ngại gọi cho hàng xóm quá."
+                               },
+                               {
+                                   "tu":  "Sense",
+                                   "ipa":  "/sens/",
+                                   "loai":  "noun",
+                                   "nghia":  "giác quan, cảm giác, ý thức",
+                                   "vd_en":  "Wait. A cat has a strong sense of smell. What was different today?",
+                                   "vd_vn":  "Khoan. Mèo có khứu giác rất nhạy. Hôm nay có gì khác không?"
+                               },
+                               {
+                                   "tu":  "Perfume",
+                                   "ipa":  "/ˈpɜːrfjuːm/",
+                                   "loai":  "noun",
+                                   "nghia":  "nước hoa, mùi thơm",
+                                   "vd_en":  "I wore a new perfume. It\u0027s called Ocean Fish.",
+                                   "vd_vn":  "Mình xịt nước hoa mới. Tên là Cá Đại Dương."
+                               },
+                               {
+                                   "tu":  "Personnel",
+                                   "ipa":  "/ˌpɜːrsənˈel/",
+                                   "loai":  "noun",
+                                   "nghia":  "nhân viên, nhân sự",
+                                   "vd_en":  "Good news! The cat is at my cafe. He is part of my personnel now.",
+                                   "vd_vn":  "Tin vui! Con mèo đang ở quán mình. Giờ nó là nhân viên của quán."
+                               },
+                               {
+                                   "tu":  "Spirit",
+                                   "ipa":  "/ˈspɪrət/",
+                                   "loai":  "noun",
+                                   "nghia":  "tinh thần, linh hồn",
+                                   "vd_en":  "He sings, and customers love his spirit.",
+                                   "vd_vn":  "Nó hát, và khách mê cái tinh thần của nó."
+                               },
+                               {
+                                   "tu":  "Conservative",
+                                   "ipa":  "/kənˈsɜːrvətɪv/",
+                                   "loai":  "adjective",
+                                   "nghia":  "bảo thủ, thận trọng",
+                                   "vd_en":  "Even the conservative man who hates music?",
+                                   "vd_vn":  "Kể cả ông khách bảo thủ ghét âm nhạc?"
+                               },
+                               {
+                                   "tu":  "Vivid",
+                                   "ipa":  "/ˈvɪvɪd/",
+                                   "loai":  "adjective",
+                                   "nghia":  "sống động, sinh động, rực rỡ",
+                                   "vd_en":  "He ordered three coffees! He called it a vivid show.",
+                                   "vd_vn":  "Ông ấy gọi ba ly cà phê! Ông ấy nói đó là một màn diễn sống động."
+                               },
+                               {
+                                   "tu":  "Witty",
+                                   "ipa":  "/ˈwɪti/",
+                                   "loai":  "adjective",
+                                   "nghia":  "dí dỏm, hóm hỉnh",
+                                   "vd_en":  "He says you owe him a fish. He is very witty.",
+                                   "vd_vn":  "Nó nói Đạt còn nợ nó một con cá. Nó dí dỏm lắm."
+                               },
+                               {
+                                   "tu":  "Adult",
+                                   "ipa":  "/əˈdʌlt/",
+                                   "loai":  "noun",
+                                   "nghia":  "người lớn, người trưởng thành",
+                                   "vd_en":  "My neighbor is back. I told him everything, like an adult.",
+                                   "vd_vn":  "Hàng xóm về rồi. Mình kể hết mọi chuyện, như một người lớn."
+                               },
+                               {
+                                   "tu":  "Sensible",
+                                   "ipa":  "/ˈsensəbəl/",
+                                   "loai":  "adjective",
+                                   "nghia":  "khôn ngoan, hợp lý, thực tế",
+                                   "vd_en":  "That was sensible. Was there any anger?",
+                                   "vd_vn":  "Vậy là khôn ngoan đó. Người ta có giận không?"
+                               },
+                               {
+                                   "tu":  "Anger",
+                                   "ipa":  "/ˈæŋɡər/",
+                                   "loai":  "noun",
+                                   "nghia":  "cơn giận, sự tức giận",
+                                   "vd_en":  "That was sensible. Was there any anger?",
+                                   "vd_vn":  "Vậy là khôn ngoan đó. Người ta có giận không?"
+                               },
+                               {
+                                   "tu":  "Wise",
+                                   "ipa":  "/waɪz/",
+                                   "loai":  "adjective",
+                                   "nghia":  "khôn ngoan, sáng suốt",
+                                   "vd_en":  "So the wise one was the cat.",
+                                   "vd_vn":  "Vậy kẻ sáng suốt là con mèo rồi."
+                               },
+                               {
+                                   "tu":  "Wisdom",
+                                   "ipa":  "/ˈwɪzdəm/",
+                                   "loai":  "noun",
+                                   "nghia":  "sự khôn ngoan, trí tuệ",
+                                   "vd_en":  "Yes. And my new wisdom is simple: never smell like fish.",
+                                   "vd_vn":  "Ừ. Và sự khôn ngoan mới của mình rất đơn giản: đừng bao giờ có mùi cá."
                                }
                            ]
                 }
