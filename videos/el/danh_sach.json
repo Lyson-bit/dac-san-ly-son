@@ -1,6 +1,6 @@
 {
-    "cap_nhat":  "2026-12-14T17:20:05",
-    "so_tap":  22,
+    "cap_nhat":  "2026-12-15T12:42:40",
+    "so_tap":  23,
     "tap":  [
                 {
                     "tap":  1,
@@ -4208,6 +4208,210 @@
                                    "nghia":  "biên giới, đường viền",
                                    "vd_en":  "No! He said people will cross the border to stay here.",
                                    "vd_vn":  "Không! Ông ấy nói người ta sẽ vượt biên giới để tới đây ở."
+                               }
+                           ]
+                },
+                {
+                    "tap":  23,
+                    "unit":  "19",
+                    "chu_de":  "Home 2",
+                    "tieu_de":  "Unit 19: 24 từ mới",
+                    "ngay":  "2026-12-15",
+                    "giay":  970,
+                    "video":  "tep_tap_023_362dd9c7w3.mp4",
+                    "bia":  "tep_tap_023_362dd9c7w3.webp",
+                    "tu":  [
+                               {
+                                   "tu":  "Cozy",
+                                   "ipa":  "/ˈkoʊzi/",
+                                   "loai":  "adjective",
+                                   "nghia":  "ấm cúng, thân mật",
+                                   "vd_en":  "I moved last week. My new room is small but cozy.",
+                                   "vd_vn":  "Tuần trước mình dọn nhà. Phòng mới nhỏ nhưng ấm cúng."
+                               },
+                               {
+                                   "tu":  "Landlord",
+                                   "ipa":  "/ˈlændlɔːrd/",
+                                   "loai":  "noun",
+                                   "nghia":  "chủ nhà, chủ đất",
+                                   "vd_en":  "Is the landlord nice?",
+                                   "vd_vn":  "Chủ nhà có dễ chịu không?"
+                               },
+                               {
+                                   "tu":  "Neighbor",
+                                   "ipa":  "/ˈneɪbər/",
+                                   "loai":  "noun",
+                                   "nghia":  "hàng xóm, người láng giềng",
+                                   "vd_en":  "Very nice. And my neighbor has no singing cat.",
+                                   "vd_vn":  "Dễ chịu lắm. Và hàng xóm mình không có con mèo biết hát nào."
+                               },
+                               {
+                                   "tu":  "Receive",
+                                   "ipa":  "/rɪˈsiːv/",
+                                   "loai":  "verb",
+                                   "nghia":  "nhận, tiếp nhận, đón nhận",
+                                   "vd_en":  "But today I received a pink card from house number six.",
+                                   "vd_vn":  "Nhưng hôm nay mình nhận được tấm thiệp hồng từ nhà số sáu."
+                               },
+                               {
+                                   "tu":  "Stranger",
+                                   "ipa":  "/ˈstreɪndʒər/",
+                                   "loai":  "noun",
+                                   "nghia":  "người lạ, người xa lạ",
+                                   "vd_en":  "A stranger. But the card says free cake!",
+                                   "vd_vn":  "Một người lạ. Nhưng thiệp ghi là có bánh miễn phí!"
+                               },
+                               {
+                                   "tu":  "Family",
+                                   "ipa":  "/ˈfæməli/",
+                                   "loai":  "noun",
+                                   "nghia":  "gia đình, họ hàng",
+                                   "vd_en":  "I\u0027m at house number six. A big family is hugging me!",
+                                   "vd_vn":  "Mình đang ở nhà số sáu. Cả một đại gia đình đang ôm mình!"
+                               },
+                               {
+                                   "tu":  "Member",
+                                   "ipa":  "/ˈmembər/",
+                                   "loai":  "noun",
+                                   "nghia":  "thành viên, hội viên",
+                                   "vd_en":  "Do you know any member of that house?",
+                                   "vd_vn":  "Đạt có quen thành viên nào trong nhà đó không?"
+                               },
+                               {
+                                   "tu":  "Groom",
+                                   "ipa":  "/ɡruːm/",
+                                   "loai":  "noun",
+                                   "nghia":  "chú rể",
+                                   "vd_en":  "No. And now they are calling me the groom.",
+                                   "vd_vn":  "Không. Và giờ họ đang gọi mình là chú rể."
+                               },
+                               {
+                                   "tu":  "Engaged",
+                                   "ipa":  "/ɪnˈɡeɪdʒd/",
+                                   "loai":  "adjective",
+                                   "nghia":  "đính hôn, bận, tham gia",
+                                   "vd_en":  "The groom? Dat, are you engaged?",
+                                   "vd_vn":  "Chú rể? Đạt, Đạt đính hôn rồi hả?"
+                               },
+                               {
+                                   "tu":  "Instinct",
+                                   "ipa":  "/ˈɪnstɪŋkt/",
+                                   "loai":  "noun",
+                                   "nghia":  "bản năng, linh cảm",
+                                   "vd_en":  "No! My instinct says run, but my stomach says cake.",
+                                   "vd_vn":  "Chưa! Linh cảm bảo chạy đi, nhưng cái bụng bảo có bánh."
+                               },
+                               {
+                                   "tu":  "Anniversary",
+                                   "ipa":  "/ˌænəˈvɜːrsəri/",
+                                   "loai":  "noun",
+                                   "nghia":  "ngày kỷ niệm, lễ kỷ niệm",
+                                   "vd_en":  "Now I understand. It is a fiftieth anniversary!",
+                                   "vd_vn":  "Giờ mình hiểu rồi. Đây là lễ kỷ niệm năm mươi năm ngày cưới!"
+                               },
+                               {
+                                   "tu":  "Husband",
+                                   "ipa":  "/ˈhʌzbənd/",
+                                   "loai":  "noun",
+                                   "nghia":  "chồng, ông chồng",
+                                   "vd_en":  "They hired an actor to play the young husband.",
+                                   "vd_vn":  "Họ thuê một diễn viên đóng vai người chồng hồi trẻ."
+                               },
+                               {
+                                   "tu":  "Wife",
+                                   "ipa":  "/waɪf/",
+                                   "loai":  "noun",
+                                   "nghia":  "vợ, bà vợ",
+                                   "vd_en":  "Yes! The wife looked at me and cried.",
+                                   "vd_vn":  "Đúng vậy! Bà vợ nhìn mình rồi khóc."
+                               },
+                               {
+                                   "tu":  "Ruin",
+                                   "ipa":  "/ˈruːɪn/",
+                                   "loai":  "verb",
+                                   "nghia":  "phá hoại, làm hỏng, hủy hoại",
+                                   "vd_en":  "Then don\u0027t ruin her day. Just smile.",
+                                   "vd_vn":  "Vậy đừng làm hỏng ngày vui của bà. Cứ cười đi."
+                               },
+                               {
+                                   "tu":  "Compare",
+                                   "ipa":  "/kəmˈper/",
+                                   "loai":  "verb",
+                                   "nghia":  "so sánh, đối chiếu",
+                                   "vd_en":  "I\u0027m trying. They compare my ears with his old photo.",
+                                   "vd_vn":  "Mình đang cố. Họ cứ so tai mình với ảnh cũ của ông."
+                               },
+                               {
+                                   "tu":  "Allow",
+                                   "ipa":  "/əˈlaʊ/",
+                                   "loai":  "verb",
+                                   "nghia":  "cho phép, để cho",
+                                   "vd_en":  "They allowed me one dance, and I stepped on her foot.",
+                                   "vd_vn":  "Họ cho mình nhảy một bài, và mình giẫm lên chân bà."
+                               },
+                               {
+                                   "tu":  "Spouse",
+                                   "ipa":  "/spaʊs/",
+                                   "loai":  "noun",
+                                   "nghia":  "vợ hoặc chồng, bạn đời",
+                                   "vd_en":  "No. She said: my spouse did the same fifty years ago!",
+                                   "vd_vn":  "Không. Bà nói: bạn đời của bà năm mươi năm trước cũng vậy!"
+                               },
+                               {
+                                   "tu":  "Relate",
+                                   "ipa":  "/rɪˈleɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "liên quan, kể lại, thông cảm",
+                                   "vd_en":  "I can relate. You stepped on my foot last year.",
+                                   "vd_vn":  "Mình hiểu cảm giác đó. Năm ngoái Đạt cũng giẫm chân mình."
+                               },
+                               {
+                                   "tu":  "Housekeeper",
+                                   "ipa":  "/ˈhaʊskiːpər/",
+                                   "loai":  "noun",
+                                   "nghia":  "người quản gia, người giúp việc",
+                                   "vd_en":  "Then the real actor came. He is the housekeeper\u0027s son.",
+                                   "vd_vn":  "Rồi diễn viên thật tới. Anh ấy là con trai cô giúp việc."
+                               },
+                               {
+                                   "tu":  "Celebrate",
+                                   "ipa":  "/ˈseləbreɪt/",
+                                   "loai":  "verb",
+                                   "nghia":  "ăn mừng, kỷ niệm, tổ chức lễ",
+                                   "vd_en":  "Now we celebrate with two grooms and one cake.",
+                                   "vd_vn":  "Giờ tụi mình ăn mừng với hai chú rể và một cái bánh."
+                               },
+                               {
+                                   "tu":  "Housewife",
+                                   "ipa":  "/ˈhaʊswaɪf/",
+                                   "loai":  "noun",
+                                   "nghia":  "bà nội trợ, người nội trợ",
+                                   "vd_en":  "She was a housewife. Now she is a cake shop owner.",
+                                   "vd_vn":  "Bà từng là người nội trợ. Giờ bà là chủ tiệm bánh."
+                               },
+                               {
+                                   "tu":  "Owner",
+                                   "ipa":  "/ˈoʊnər/",
+                                   "loai":  "noun",
+                                   "nghia":  "chủ sở hữu, người chủ",
+                                   "vd_en":  "She was a housewife. Now she is a cake shop owner.",
+                                   "vd_vn":  "Bà từng là người nội trợ. Giờ bà là chủ tiệm bánh."
+                               },
+                               {
+                                   "tu":  "Settle",
+                                   "ipa":  "/ˈsetəl/",
+                                   "loai":  "verb",
+                                   "nghia":  "định cư, ổn định, giải quyết",
+                                   "vd_en":  "She told me to settle down and eat more.",
+                                   "vd_vn":  "Bà bảo mình ổn định cuộc sống và ăn nhiều vào."
+                               },
+                               {
+                                   "tu":  "Adopt",
+                                   "ipa":  "/əˈdɑːpt/",
+                                   "loai":  "verb",
+                                   "nghia":  "nhận nuôi, chấp nhận, áp dụng",
+                                   "vd_en":  "And now they want to adopt me!",
+                                   "vd_vn":  "Và giờ họ muốn nhận nuôi mình!"
                                }
                            ]
                 }
