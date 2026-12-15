@@ -194,7 +194,7 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
     var r=document.createElement('div');r.className='xh-sty';r.innerHTML='<span>Phong cách:</span>';st.parentNode.insertBefore(r,st);r.appendChild(st);})();</script>
   <script>/* Nút "Đổi ›": bấm hộ thẻ nhân vật kế tiếp trong hàng #pick (đã ẩn) */
   document.getElementById('doiNv').addEventListener('click',function(){var b=[].slice.call(document.querySelectorAll('#pick button'));if(!b.length)return;var i=b.findIndex(function(x){return x.classList.contains('on')});b[(i+1)%b.length].click();});</script>
-  <footer>Tranh tự vẽ bằng SVG (vector, phóng to không vỡ nét). Phong cách: truyện tranh thủy mặc, thủy mặc chibi, lụa công bút, niên họa, Đông Hồ, rối bóng; nhạc nền và âm thanh tổng hợp bằng Web Audio; phối màu thủy mặc tham khảo bộ 《西游记绘本》 của 狐狸家.</footer>
+  <footer>Tranh tự vẽ bằng SVG (vector, phóng to không vỡ nét). Phong cách: truyện tranh thủy mặc, thủy mặc chibi, lụa công bút, Đông Hồ; nhạc nền và âm thanh tổng hợp bằng Web Audio; phối màu thủy mặc tham khảo bộ 《西游记绘本》 của 狐狸家.</footer>
 </div>
 
 <script>
@@ -222,76 +222,6 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
   const W = (x, y) => `M${x} 34 h22 v-14 h-15 v7 h8`;
   const VARS = {
     dongho: { shift: [2.6, 1.8], wob: 2.6, speck: 2.9, mau: true, map: {} },
-    catgiay: {
-      shift: [0, 0], wob: 1.2, speck: 9, mau: false, sw: 5.2,
-      map: { '#1c1a17': '#f5ecd9', '#1c1a18': '#c1121f', '#b5432c': '#c1121f', '#8e3020': '#c1121f', '#d9a441': '#c1121f', '#2f4f6f': '#c1121f', '#24405a': '#c1121f',
-        '#5d7a3a': '#c1121f', '#c9706b': '#c1121f', '#f3e3c3': '#c1121f', '#f6eedb': '#c1121f', '#7a4a26': '#c1121f', '#8a4b2a': '#c1121f', '#e4e0d4': '#c1121f', '#f3e3c4': '#f5ecd9' },
-      paper: () => `<rect width="600" height="800" fill="#f5ecd9"/><rect width="600" height="800" filter="url(#xo)"/>`,
-      frame: () => {
-        let z = '';
-        for (let x = 26; x < 574; x += 20) z += `M${x} 26 l10 14 l10 -14 Z M${x} 774 l10 -14 l10 14 Z `;
-        for (let y = 26; y < 774; y += 20) z += `M26 ${y} l14 10 l-14 10 Z M574 ${y} l-14 10 l14 10 Z `;
-        return `<rect x="8" y="8" width="584" height="784" fill="none" stroke="#c1121f" stroke-width="18"/><path d="${z}" fill="#c1121f"/>
-          ${[[40, 40], [560, 40], [40, 760], [560, 760]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="16" fill="#c1121f"/><circle cx="${x}" cy="${y}" r="6" fill="#f5ecd9"/>`).join('')}`;
-      }
-    },
-    // theo thẻ style VideoMotion "cat-giay-do": giấy đỏ cắt kéo đặt trên giấy kem
-    catgiaydo: {
-      shift: [0, 0], wob: 0, speck: 9, mau: false, sw: 3, noSeal: true, shadow: 'rgba(92,14,11,.3)',
-      map: { '#1c1a17': '#f4e7cd', '#1c1a18': '#3d1411', '#b5432c': '#c8201e', '#8e3020': '#9a1518', '#d9a441': '#9a1518', '#2f4f6f': '#9a1518', '#24405a': '#9a1518',
-        '#5d7a3a': '#e2775f', '#c9706b': '#e2775f', '#f3e3c3': '#e2775f', '#f6eedb': '#e2775f', '#7a4a26': '#9a1518', '#8a4b2a': '#c8201e', '#e4e0d4': '#e2775f' },
-      paper: () => `<rect width="600" height="800" fill="#f4e7cd"/>
-        <path d="M300 0 V800 M0 400 H600" stroke="rgba(140,80,50,.09)" stroke-width="2"/>
-        <rect width="600" height="800" filter="url(#xo)" opacity=".7"/>`,
-      frame: () => {
-        const band = (top) => {
-          let d = top ? 'M0 0 H600 V40 ' : 'M0 800 H600 V760 ';
-          for (let x = 600; x > 0; x -= 20) d += top ? `L${x - 10} 52 L${x - 20} 40 ` : `L${x - 10} 748 L${x - 20} 760 `;
-          d += 'Z';
-          let holes = '';
-          const y = top ? 20 : 780;
-          for (let x = 20; x < 590; x += 40) holes += `<circle cx="${x}" cy="${y}" r="5.5" fill="#f4e7cd"/><path d="M${x + 20} ${y - 8} l8 8 l-8 8 l-8 -8 Z" fill="#f4e7cd"/>`;
-          return `<path d="${d}" fill="rgba(92,14,11,.3)" transform="translate(2 3)"/><path d="${d}" fill="#9a1518"/>${holes}`;
-        };
-        // một bông mai vàng (điểm nhấn duy nhất)
-        let mai = '';
-        for (let i = 0; i < 5; i++) {
-          const t = (i * 72 - 90) * Math.PI / 180;
-          mai += `<circle cx="${(13 * Math.cos(t)).toFixed(1)}" cy="${(13 * Math.sin(t)).toFixed(1)}" r="11" fill="#d9a534"/>`;
-        }
-        return band(true) + band(false) +
-          `<g transform="translate(548 712)"><g transform="translate(2 3)" opacity=".3">${mai.replace(/#d9a534/g, '#5c0e0b')}</g>${mai}<circle r="6" fill="#f4e7cd"/>
-           ${[0, 72, 144, 216, 288].map(a => `<circle cx="${(7 * Math.cos(a * Math.PI / 180)).toFixed(1)}" cy="${(7 * Math.sin(a * Math.PI / 180)).toFixed(1)}" r="1.6" fill="#d9a534"/>`).join('')}</g>`;
-      }
-    },
-    thanhhoa: {
-      shift: [1, .6], wob: 1.6, speck: 3.6, mau: false, sw: 4,
-      map: { '#1c1a17': '#1d3c8f', '#1c1a18': '#1d3c8f', '#b5432c': '#7f9fd6', '#8e3020': '#4a6cb8', '#d9a441': '#c3d2ee', '#2f4f6f': '#3a5fb0', '#24405a': '#2c4c99',
-        '#5d7a3a': '#6f8fcc', '#c9706b': '#a9bde4', '#f3e3c3': '#fbfcfd', '#f6eedb': '#f2f6fb', '#7a4a26': '#4f71bb', '#8a4b2a': '#5b7cc0', '#e4e0d4': '#e3eaf5' },
-      paper: () => `<defs><radialGradient id="men" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f1f4f2"/><stop offset="1" stop-color="#dfe5e6"/></radialGradient></defs>
-        <rect width="600" height="800" fill="url(#men)"/><ellipse cx="190" cy="150" rx="150" ry="60" fill="#fff" opacity=".6"/>`,
-      frame: () => {
-        let f = '';
-        for (let x = 30; x < 570; x += 30) f += W(x) + ' ' + `M${x} 766 h22 v14 h-15 v-7 h8 `;
-        return `<rect x="10" y="10" width="580" height="780" fill="none" stroke="#1d3c8f" stroke-width="5"/><rect x="20" y="44" width="560" height="712" fill="none" stroke="#1d3c8f" stroke-width="2"/>
-          <path d="${f}" fill="none" stroke="#1d3c8f" stroke-width="2.4"/>
-          <path d="M20 44 H580 M20 756 H580" stroke="#1d3c8f" stroke-width="2"/>`;
-      }
-    },
-    roibong: {
-      shift: [0, 0], wob: 1.4, speck: 9, mau: false, fillOp: .86, sw: 3.6, textDy: 42,
-      map: { '#1c1a17': '#3b1d0c', '#1c1a18': '#3b1d0c', '#b5432c': '#d92b1f', '#8e3020': '#9c1c12', '#d9a441': '#f2b01e', '#2f4f6f': '#127a6a', '#24405a': '#0d5c50',
-        '#5d7a3a': '#3a9a3a', '#c9706b': '#e8664f', '#f3e3c3': '#f7d79a', '#f6eedb': '#fbe8c0', '#7a4a26': '#6b3a1a', '#8a4b2a': '#7a3a14', '#e4e0d4': '#f0e2c0' },
-      paper: () => `<defs><radialGradient id="den" cx=".5" cy=".42" r=".78"><stop offset="0" stop-color="#fff0c2"/><stop offset=".55" stop-color="#f3b558"/><stop offset="1" stop-color="#7a3410"/></radialGradient></defs>
-        <rect width="600" height="800" fill="url(#den)"/><rect width="600" height="800" filter="url(#xo)"/>`,
-      frame: () => {
-        let v = '';
-        for (let x = 0; x < 600; x += 50) v += `M${x} 52 q25 34 50 0 `;
-        return `<rect x="11" y="11" width="578" height="778" fill="none" stroke="#4a210a" stroke-width="22"/><rect x="24" y="24" width="552" height="752" fill="none" stroke="#c98a2a" stroke-width="3"/>
-          <path d="M22 22 H578 V52 ${Array.from({ length: 12 }, (_, i) => `Q${578 - i * 46.3 - 23} 86 ${578 - (i + 1) * 46.3} 52`).join(' ')} Z" fill="#5a2a0c"/>
-          <path d="M22 52 ${Array.from({ length: 12 }, (_, i) => `Q${22 + i * 46.3 + 23} 86 ${22 + (i + 1) * 46.3} 52`).join(' ')}" fill="none" stroke="#c98a2a" stroke-width="2.5"/>`;
-      }
-    }
   };
   let V = VARS.dongho;
   const SHIFT_ = () => (V.shift[0] || V.shift[1]) ? ` transform="translate(${V.shift[0]} ${V.shift[1]})"` : '';
@@ -1086,26 +1016,6 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
         <rect x="3" y="42" width="594" height="716" fill="none" stroke="#7a5a2e" stroke-width="6"/>
         ${vcol(46, 96, ['西', '遊', '記'].concat(['·'], HAN[CUR]), 30, '#24170f')}`
     },
-    nienhoa: {
-      name: 'Tranh Tết niên họa', note: 'Tranh in dân gian: viền đen dày, màu đỏ vàng xanh rực, khung mây',
-      sw: 6, wobble: 0, inkScale: 0, inkBlur: 0, washScale: 0, washBlur: 0, mist: 4, grain: .04,
-      map: {
-        '#4a3328': '#1a1210', '#ede6d8': '#fff3d6', '#dfe3e4': '#bfe6df', '#e7dfcf': '#ffe6b0', '#e3dfdb': '#ffdcc0', '#dde2e3': '#bfe6df', '#dde3e4': '#bfe6df',
-        '#7b7a7e': '#4fae7a', '#4f4e52': '#1f7a4d', '#3e3d40': '#155c39', '#8d8a8c': '#1a1210',
-        '#d9473f': '#e0262d', '#ed4f4d': '#e0262d', '#c63c3a': '#a5151b', '#e5745e': '#f05a3a', '#b63e3a': '#d81f26', '#933029': '#9c1218', '#c94a40': '#e0262d',
-        '#ecb56f': '#f6b80b', '#d6974d': '#d98d00', '#e0a14a': '#f6a800', '#d8ae55': '#f2c12e', '#c29a4d': '#f0b400',
-        '#6c4b36': '#7a3f1d', '#533729': '#4d230e', '#382625': '#1d3f8a', '#5a4549': '#3a6fc4', '#907265': '#e0262d',
-        '#978aab': '#2f8f6b', '#7d6f93': '#1f6b4f', '#a0623e': '#e0262d', '#9fb3b8': '#6cc4d6', '#5f7d86': '#1f8aa6',
-        '#f09a96': '#ff6f86', '#f3e2b8': '#ffe08a', '#8fa58a': '#2e9e5b', '#f2b3bf': '#ff8fb1', '#f7cdd4': '#ffc2d4'
-      },
-      bgExtra: () => `<rect width="600" height="800" fill="url(#vanmay)"/>`,
-      frame: () => `
-        <rect x="13" y="13" width="574" height="774" fill="none" stroke="#e0262d" stroke-width="26"/>
-        <rect x="31" y="31" width="538" height="738" fill="none" stroke="#f2c12e" stroke-width="5"/>
-        ${[[31, 31], [569, 31], [31, 769], [569, 769]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="14" fill="#f2c12e" stroke="#1a1210" stroke-width="3"/><circle cx="${x}" cy="${y}" r="5" fill="#e0262d"/>`).join('')}
-        <rect x="236" y="4" width="128" height="40" rx="6" fill="#e0262d" stroke="#f2c12e" stroke-width="3"/>
-        <text x="300" y="34" text-anchor="middle" font-family="'KaiTi','STKaiti','Noto Serif SC',serif" font-size="26" fill="#f2c12e">${HAN[CUR].join('')}</text>`
-    },
     dongho: {
       name: 'Đông Hồ mộc bản', note: 'Vẽ riêng lối in mộc bản: bản màu phẳng lệch bản, bản nét đen khắc gỗ, giấy điệp, chữ Hán dọc',
       sw: 5.5, wobble: .6, inkScale: 5, inkBlur: 0, washScale: 3, washBlur: 0, mist: 6, grain: .2,
@@ -1124,9 +1034,6 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
         <rect x="22" y="22" width="556" height="756" fill="none" stroke="#1c1a17" stroke-width="2.5"/>
         ${vcol(556, 72, HAN[CUR], 30, '#1c1a17', .92)}`
     },
-    // phong cách dưới đây dùng nét vẽ Đông Hồ (tranh_dong_ho.js), đổi chất liệu
-    // (đã bỏ "Cắt giấy đỏ" theo yêu cầu 14/11/2026; bản còn kiểu này: game_xep_hinh_4_nhan_vat_v5_7_phong_cach.html)
-    roibong: { name: 'Rối bóng 皮影', note: 'Da thuộc màu trong suốt, đèn hắt sau màn, khung sân khấu gỗ', map: {} }
   };
 
   // đổi màu một lượt (không đổi chồng)
@@ -1371,15 +1278,9 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
     gongbi: { w: 36, h: 36, b: .45, f: .1, m: `<path d="M18 2 L34 18 L18 34 L2 18 Z" fill="none" stroke="#b8913f" stroke-width="1.6"/>
       <path d="M18 11 q4 7 0 14 q-4 -7 0 -14 M11 18 q7 4 14 0 q-7 -4 -14 0" fill="#c8573c" stroke="#8a5a2e" stroke-width=".8"/><circle cx="18" cy="18" r="2" fill="#caa24a"/>
       ${[[0, 0], [36, 0], [0, 36], [36, 36]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="#2f5d6b"/>`).join('')}` },
-    // hồi văn đỏ, chấm vàng
-    nienhoa: { w: 34, h: 34, b: .4, f: .08, m: `<path d="M5 5 h24 v24 h-18 v-12 h10 v6" fill="none" stroke="#e0262d" stroke-width="2.6" stroke-linecap="square"/><circle cx="29" cy="5" r="2.2" fill="#f2c12e"/>` },
     // đồng tiền xâu chuỗi, mực nâu khắc gỗ
     dongho: { w: 40, h: 40, b: .45, f: .1, m: [[0, 0], [40, 0], [0, 40], [40, 40], [20, 20]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="20" fill="none" stroke="#6e4a2a" stroke-width="1.6"/>`).join('') +
       `<rect x="17" y="17" width="6" height="6" fill="#b5432c" transform="rotate(45 20 20)"/><rect x="-3" y="-3" width="6" height="6" fill="#b5432c" transform="rotate(45 0 0)"/>` },
-    // lỗ chạm da thuộc
-    roibong: { w: 30, h: 30, b: .35, f: .1, m: `<circle cx="8" cy="8" r="3.2" fill="#4a210a"/><path d="M22 4 l5 9 h-10 Z" fill="#4a210a"/>
-      <path d="M9 22 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0" fill="none" stroke="#4a210a" stroke-width="1.6"/><circle cx="15" cy="22" r="1.6" fill="#d92b1f"/>
-      <path d="M2 26 l4 -4 M26 20 l3 3" stroke="#4a210a" stroke-width="1.4"/>` }
   };
   function hoaTiet(out, style) {
     const H = HX[style]; if (!H) return out;

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- (trang web Lý Sơn) v1.92: Học tiếng Anh cùng Đạt (v1.93 đổi tên từ "cùng Tép") – danh sách tập đọc từ videos/el/danh_sach.json (skill /el tự cập nhật mỗi tập mới, không phải sửa trang này).
      CSP: chỉ chạy mã của chính trang, phông Google; video, ảnh, dữ liệu cùng nguồn. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev https://script.google.com https://script.googleusercontent.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev https://script.google.com https://script.googleusercontent.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Học tiếng Anh cùng Đạt – Đặc Sản Lý Sơn</title>
 <meta name="description" content="Mỗi ngày một tập phim ngắn: Minh và Lan ở quán cà phê, chêm từ tiếng Anh mới, Tép ôn lại có phiên âm. Trên trang Đặc Sản Lý Sơn Quê Tôi.">
 <meta name="theme-color" content="#1E1E20">
@@ -205,6 +205,129 @@ h1,h2,h3{letter-spacing:-.02em}
 #lotrinh .lt-step b{display:block;font:700 .68rem var(--m);letter-spacing:.1em;color:var(--c);margin-bottom:3px}
 #lotrinh .lt-note{font-size:.78rem;color:var(--muted);margin-top:10px}
 @media (max-width:420px){#lotrinh .lt-road{grid-template-columns:repeat(2,1fr)}}
+/* ---------- TỪ ĐIỂN (sinh bởi nhap/tu_dien/dung_tu_dien.js) ---------- */
+.td{--bg:#1E1E20;--pan:#28292C;--pan2:#2F3034;--bd:#38393E;--tx:#EDEDEF;--mu:#9A9BA3;--red:#A9474F;--red2:#7E343B;--red3:#C97A80;--tea:#3F7E78;--tea2:#2F5F5B;--tea3:#88AAA6;--cy:#3EC7D4;--or:#F08C4B;--gr:#4CAF6A;--pu:#9C7CD0;--f:"Be Vietnam Pro","Segoe UI",system-ui,"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;--m:"JetBrains Mono",Consolas,"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",monospace;color-scheme:dark;color:var(--tx);background:var(--pan);border:1px solid var(--bd);border-radius:22px;padding:18px;margin:18px 0 0;color-scheme:dark}
+.td *{box-sizing:border-box}.td button,.td input{font-family:inherit;color:var(--tx)}.td button{cursor:pointer}.td p{margin:0}.td mark{background:var(--tea2);color:#fff;border-radius:5px;padding:0 4px}
+.td:empty{display:none}
+.td .lb{font:700 .72rem/1.2 var(--m);letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
+.td .pills{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.td .btn{height:44px;padding:0 20px;border-radius:22px;border:1px solid var(--bd);background:var(--pan2);font-weight:700}
+.td .btn:hover:not(:disabled){border-color:var(--cy);color:var(--cy)}
+.td .btn.pri{background:var(--cy);border-color:var(--cy);color:#111113}
+.td .btn.pri:hover:not(:disabled){filter:brightness(1.08);color:#111113}
+.td .btn:disabled{opacity:.4;cursor:default}
+.td .btn.sm{height:36px;padding:0 14px;font-size:.88rem}
+.td .say{width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);background:#151517;display:inline-grid;place-items:center;font-size:1rem;flex:none}
+.td .say:hover{border-color:var(--cy)}
+.td .ipa{font-family:"Segoe UI","Noto Sans","Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;color:var(--cy)}
+.td .c{text-align:center}
+.td .mut{color:var(--mu)}
+.td .sm{font-size:.86rem}
+.td .box{background:var(--pan2);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;margin-top:10px}
+.td .box>.lb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.td .box .chip{display:inline-block;background:#151517;border-radius:8px;padding:3px 10px;font-weight:700;margin:6px 0 4px}
+.td .ko{color:var(--red3)}
+.td .btn{white-space:nowrap}
+.td .ln-cau{font:700 clamp(1.35rem,5.2vw,1.7rem)/1.4 var(--f);margin:8px 0 2px;text-align:center;text-wrap:balance}
+.td .ln-cau button{border:0;background:none;padding:0 2px;margin:0 2px;font:inherit;border-bottom:3px solid transparent;border-radius:3px}
+.td .ln-cau button.ok{color:var(--tx);border-color:var(--gr)}
+.td .ln-cau button.ko{color:var(--red3);border-color:var(--red3)}
+.td .ln-cau button.chon{background:var(--pan2)}
+.td .ln-cau.che button{color:var(--mu);letter-spacing:.06em}
+.td .ln-phu{text-align:center;margin:0 0 4px}
+.td .ln-dk{display:flex;align-items:center;justify-content:center;gap:18px;margin:14px 0 10px}
+.td .ln-dk .btn{min-width:104px}
+.td .ln-mic{width:68px;height:68px;border-radius:50%;border:0;background:var(--cy);color:#111113;display:grid;place-items:center;flex:none;box-shadow:0 0 0 8px rgba(62,199,212,.14);transition:box-shadow .08s linear}
+.td .ln-mic svg{width:28px;height:28px}
+.td .ln-mic.nghe{background:#E0644F;color:#fff}
+.td .ln-mic:disabled{opacity:.5}
+.td .ln-tb{text-align:center;margin:0}
+.td .ln-tb:empty{display:none}
+.td .ln-d3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.td .ln-d3>div{background:var(--pan2);border:1px solid var(--bd);border-radius:14px;padding:7px 10px 9px;text-align:center;min-width:0}
+.td .ln-d3 .lb{display:block}
+.td .ln-d3 b{font:700 1.6rem/1.2 var(--m);font-variant-numeric:tabular-nums}
+.td .ln-d3 small{margin-left:8px;font-size:.78rem;color:var(--mu);white-space:nowrap}
+.td .ln-d3 .lb{letter-spacing:.08em}
+.td .ln-vach{position:relative;height:4px;border-radius:2px;background:#3B3C42;margin-top:5px}
+.td .ln-vach i{display:block;height:100%;border-radius:2px}
+.td .ln-vach u{position:absolute;top:-2px;width:2px;height:8px;margin-left:-1px;background:#fff;border-radius:1px}
+.td .ln-sua{display:flex;align-items:center;gap:12px;background:var(--pan2);border:1px solid var(--or);border-radius:14px;padding:8px 12px;margin-top:8px;line-height:1.42}
+.td .ln-sua .s{flex:1;min-width:0}
+.td .ln-sua.tot{border-color:var(--gr)}
+.td .ln-lan{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:6px;font:700 .8rem var(--m);font-variant-numeric:tabular-nums}
+.td .ln-lan span{color:var(--mu)}
+.td .ln-bac{display:inline-flex;border:1px solid var(--bd);border-radius:18px;overflow:hidden}
+.td .ln-bac button{border:0;background:none;height:34px;padding:0 14px;font-weight:700;font-size:.86rem;color:var(--mu)}
+.td .ln-bac button.on{background:#fff;color:#111}
+.td .ln-dau{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.td .ln-cham{display:flex;gap:6px}
+.td .ln-cham button{min-width:40px;height:34px;border-radius:10px;border:1px solid var(--bd);background:var(--pan2);font:700 .8rem var(--m);font-variant-numeric:tabular-nums}
+.td .ln-cham button.on{border-color:#fff}
+.td .ln-nut{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:8px}
+.td .ln-nut .btn{height:38px}
+.td .ln-ve{margin-top:10px}
+.td .ln-ve svg{display:block;width:100%}
+.td .ln-ve text{font:500 11.5px var(--m);fill:var(--mu)}
+.td .ln-tb.mot{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.td .ln-luyen[hidden]{display:none}
+.td .ln-gop{grid-column:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:1px solid var(--cy);border-radius:14px;background:none;padding:6px;min-width:0}
+.td .ln-d3 .ln-gop b{font:700 .95rem/1.3 var(--f);margin:0}
+@media (max-width:640px){.td .ln-cau{font-size:1.28rem;line-height:1.42;margin:6px 0 1px}
+.td .ln-dk{gap:20px;margin:12px 0 8px}
+.td .ln-dk .btn{min-width:0;flex:1 1 0;padding:0 8px;font-size:.88rem;height:42px}
+.td .ln-mic{width:60px;height:60px}
+.td .ln-mic svg{width:26px;height:26px}
+.td .ln-d3{gap:6px}
+.td .ln-d3>div{padding:6px 6px 8px}
+.td .ln-d3 b{font-size:1.3rem;line-height:1.2}
+.td .ln-d3 .lb{font-size:.6rem;letter-spacing:.04em}
+.td .ln-d3 small{display:block;margin:0;font-size:.68rem;line-height:1.3;min-height:1.3em}
+.td .ln-sua{padding:7px 10px;gap:10px;line-height:1.36}
+.td .ln-nut{flex-wrap:nowrap}
+.td .ln-nut .btn{flex:1 1 0;padding:0 8px;height:40px}}
+.td .ln-nhac{text-align:center;font-weight:700;font-size:1.12rem;min-height:1.6em;margin-top:8px}
+.td .ln-nhac.len{color:var(--gr)}
+.td .ln-nhac.ha{color:var(--cy)}
+.td .ln-nhac.phang{color:var(--or)}
+.td .ln-ve canvas{display:block;width:100%}
+.td .ln-luyen{display:flex;justify-content:center;margin-top:8px}
+@media (max-width:380px){.td .ln-dk{gap:15px}
+.td .ln-dk .btn{padding:0 4px;font-size:.84rem}}
+@media (prefers-reduced-motion:reduce){.td .ln-mic{transition:none}}
+.td .giu{text-align:center;margin:10px 0 0}
+.td-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.td .td-h h2{margin:0;font:700 1.3rem/1.3 var(--f);color:var(--tx)}
+.td-o{margin-top:12px}.td .td-i{width:100%;height:52px;border-radius:16px;border:1px solid var(--bd);background:var(--bg);padding:0 16px;font-size:1.06rem}.td .td-i::placeholder{color:var(--mu);opacity:1}.td .td-i:focus{outline:2px solid var(--cy);outline-offset:1px;border-color:transparent}
+.td-o{display:flex;gap:8px;flex-wrap:wrap}.td-o .td-i{flex:1 1 190px;min-width:0}.td-m{display:flex;gap:8px;flex:none}.td .td-mb{display:flex;align-items:center;justify-content:center;gap:5px;padding:0 12px;height:52px;border-radius:16px;font-size:.92rem}.td-mb svg{width:18px;height:18px;flex:none}.td .td-mb.nghe{background:#E0644F;border-color:#E0644F;color:#fff}
+.td .td-tb{margin-top:10px;min-height:1.3em}.td .td-tb:empty{display:none}
+.td .td-l{margin:16px 0 8px}
+.td .td-c{height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--bd);background:var(--pan2);font-weight:600}
+.td .td-r{display:grid;gap:2px;width:100%;text-align:left;padding:11px 4px;border:0;border-top:1px solid var(--bd);background:none;font-size:1rem}.td .td-r:hover b,.td .td-r:focus-visible b{color:var(--cy)}
+.td-ra{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.td-ra b{font-size:1.08rem}.td-rn{color:var(--tx)}
+.td-kq{margin-top:10px}.td-t{margin-top:14px}
+.td-th{display:flex;justify-content:space-between;align-items:center;gap:12px}.td .td-w{margin:0;font:800 clamp(1.8rem,7.5vw,2.4rem)/1.15 var(--f);color:var(--tx);overflow-wrap:anywhere}.td-p{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.td .say{width:48px;height:48px}
+.td .td-n{font-size:1.12rem;margin-top:8px}.td-v{border-left:3px solid var(--tea);padding:2px 0 2px 12px;margin-top:12px;line-height:1.5}
+.td .td-a{display:inline-flex;align-items:center;text-decoration:none;color:var(--tx)}
+.td .td-luyen{margin-top:4px}.td .ln-cau{font-size:1.28rem}
+.td-az{margin-top:16px;border-top:1px solid var(--bd);padding-top:12px}.td-az summary{cursor:pointer;font-weight:600}.td-azl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 14px;margin-top:8px;max-height:420px;overflow:auto}.td .td-azl button{text-align:left;border:0;border-bottom:1px solid var(--bd);background:none;padding:8px 2px;font-weight:600}.td .td-azl small{display:block;font-weight:400;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+[data-theme=light] .td{--bg:#F4F6F2;--pan:#FFFFFF;--pan2:#EDF1EC;--bd:#D5DCD6;--tx:#1B2426;--mu:#56636A;--cy:#0D6B72;--or:#A84E14;--gr:#2B7A43;--red3:#A8434B;--tea2:#2F5F5B;color-scheme:light}[data-theme=light] .td .btn.pri,[data-theme=light] .td .ln-mic{color:#fff}[data-theme=light] .td .ln-bac .on,[data-theme=light] .td .pill.w{background:#1B2426;color:#fff}
+.mang{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;z-index:60;max-width:calc(100vw - 32px);background:#111113;color:#EDEDEF;border:1px solid #38393E;border-radius:18px;padding:8px 16px;font-size:.92rem;font-weight:600;text-align:center;pointer-events:none}.mang[hidden]{display:none}
+.mo-td{text-decoration:none}.mo-td small{display:block;font-weight:400;color:var(--muted);font-size:.88rem;margin-top:2px}.tu-tap{margin-top:14px}.tu-tap summary{cursor:pointer;font-weight:700;padding:10px 0}
+#chips{display:none}.find[hidden]{display:none}.nav-ep{flex-wrap:wrap;align-items:center}.btn.hoc-tt{background:transparent;color:var(--sea);border-color:var(--sea)}.like{border-color:transparent;padding-left:6px}.tu-tap{border-top:1px solid var(--line);margin-top:10px}.tu-tap+.tu-tap{margin-top:0}.tu-tap .gy{margin-top:4px}
+@media (max-width:640px){.lt-steps{display:grid!important;grid-template-columns:1fr 1fr;overflow:visible}}
+.hn{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:18px;margin:14px 0 0}.hn:empty{min-height:300px}
+.hn-tb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.hn-t{border:0;border-top:4px solid var(--line);background:none;color:var(--muted);font:500 .95rem var(--f-body);text-align:left;padding:9px 0 6px;cursor:pointer}.hn-t.xong{border-color:var(--sea)}.hn-t[aria-selected=true]{color:var(--fg);font-weight:700}.hn-t[aria-selected=true]:not(.xong){border-image:linear-gradient(90deg,var(--sea) 45%,var(--line) 45%) 1}
+.hn-than{min-height:326px;display:flex;flex-direction:column;padding-top:22px}.hn-than p{margin:0}.hn-q{color:var(--muted);font-size:1rem}.hn-v{font-weight:800;font-size:clamp(2rem,9.4vw,3.1rem);line-height:1.18;letter-spacing:-.015em;text-wrap:balance;margin-top:8px!important}.hn-v.dai{font-size:clamp(1.5rem,6.6vw,2.2rem);line-height:1.28}
+.hn-e{font:800 clamp(1.8rem,8.2vw,2.8rem)/1.32 var(--se);color:var(--sea);margin-top:10px!important;overflow-wrap:anywhere}button.hn-e{border:0;background:none;padding:0;text-align:left;cursor:pointer}.hn-e mark{background:none;color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}.hn-c .cc-t{white-space:nowrap}.hn-c i{font-style:normal;transition:color .18s calc(var(--n)*45ms),box-shadow .18s calc(var(--n)*45ms)}.hn-c.che i{color:transparent;box-shadow:inset 0 -3px 0 -1px var(--muted);margin:0 1px}p.hn-c{font-size:clamp(1.4rem,6vw,2rem)}
+.hn-g{color:var(--muted);margin-top:10px!important}.hn-mo{align-self:flex-start;margin-top:14px;min-height:46px;padding:8px 18px;border-radius:23px;border:1.5px dashed var(--muted);background:none;color:var(--muted);font:500 1rem var(--f-body);cursor:pointer}.hn-mo.ro{border-style:solid;border-color:transparent;padding-left:0;color:var(--fg);font:800 1.5rem var(--f-body)}
+.hn-than>.hn-go{flex:none}.hn-g+.hn-go{margin-top:auto}.hn-g:last-of-type{margin-bottom:16px!important}.hn-go{display:flex;align-items:baseline;justify-content:center;gap:10px;width:100%;min-height:56px;margin-top:auto;padding:15px 18px;border:0;border-radius:16px;background:var(--sea);color:#111;font:700 1.15rem/1.3 var(--f-body);text-decoration:none;cursor:pointer}.hn-go small{font-weight:500;font-size:.92rem;opacity:.75}.hn-go:hover{filter:brightness(1.07)}[data-theme=light] .hn-go{color:#fff}
+.hn-phu{color:var(--sea);font-weight:600;text-decoration:none;display:inline-block;padding:10px 0}.hn-f{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 14px;margin-top:16px}.hn-th{grid-column:1/-1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}.hn-th i{display:block;height:100%;background:var(--sea)}.hn-so{color:var(--muted);font-size:.92rem}
+.hn.dn .hn-than{display:none}.td-noi{border:0!important;padding:14px 0 0!important;margin:0!important;background:none!important}.td-noi[hidden]{display:none}.td-noi:not(:has(.ln-d3)) details,.td-noi:not(:has(.ln-d3)) .ln-luyen,.td-noi>.pan-h{display:none}
+.hn .vao{animation:hnv .28s ease-out}@keyframes hnv{from{opacity:0;transform:translateY(10px)}}
+:root{--se:var(--f-body)}/* anh chọn giữ kiểu chữ cũ, 15/12/2026 *//* kiểu chữ có chân chỉ dùng ở màn Hôm nay, cuối buổi và nói câu (anh dặn 15/12) */.td-noi .ln-cau,.td-noi .ln-cau button{font-family:var(--se)}
+.mg{border-top:1px solid var(--line)}.mg:last-of-type{border-bottom:1px solid var(--line)}.mg>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:60px;font-weight:600;font-size:1.05rem}.mg>summary::-webkit-details-marker{display:none}.mg>summary:after{content:"";width:9px;height:9px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 6px 4px 12px;transition:transform .18s}.mg[open]>summary:after{transform:rotate(225deg)}#dTap .list-head h2{display:none}
+#homnay,#tudien{scroll-margin-top:74px}
+.mo-td{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:14px 0 18px;padding:14px;border-radius:var(--r);border:1px solid var(--line);background:var(--surface);color:var(--fg);font:700 1rem var(--f-body);cursor:pointer;text-align:left}
 </style>
 </head>
 <body>
@@ -217,13 +340,18 @@ h1,h2,h3{letter-spacing:-.02em}
 <main class="wrap">
   <section class="intro">
     <h1>Học tiếng Anh <span style="display:inline;white-space:nowrap">cùng Đạt <b class="emo">🧄</b></span></h1>
-    <p>Mỗi ngày một tập phim ngắn: Minh, chàng trai quê Lý Sơn, và Lan ở quán cà phê. Câu chuyện chêm từ tiếng Anh mới, mỗi từ đọc hai lần có phiên âm, rồi ôn lại từng từ và tóm tắt cuối bài. Xem xong, bạn góp ý ngay dưới mỗi tập nhé!</p>
+    <p>Mỗi ngày khoảng 15 phút cùng Minh và Lan trên đảo Lý Sơn.</p>
     <div class="chips" id="chips"></div>
   </section>
+  <section id="homnay" class="hn" aria-label="Hôm nay học gì"></section>
+  <section id="tudien" class="td" aria-label="Từ điển của bạn"></section>
+  <a class="mo-td" href="phien_dich.html"><span>Phiên dịch và luyện nói<small>Nói tiếng Việt, máy đọc tiếng Anh cho người nghe. Câu nào cần, luyện nói ngay câu đó</small></span><span>›</span></a>
+  <div id="app"><p class="load">Đang tải danh sách tập…</p></div>
+  <details class="mg"><summary>Phương pháp và lộ trình</summary>
   <section id="lotrinh" aria-label="Phương pháp, lộ trình và tiến bộ">
  <div class="lt-lb">PHƯƠNG PHÁP · LỘ TRÌNH · TIẾN BỘ</div>
  <h2 class="lt-h2">Học như bộ não ghi nhớ</h2>
- <p class="lt-sub">Mỗi tập 15 phút đi qua 6 bước. Bộ não nhớ lâu khi được đoán, được nói, được thử và được ôn đúng lúc sắp quên.</p>
+ <p class="lt-sub">Mỗi tập đi qua 6 bước, chia thành các buổi khoảng 10 từ. Bộ não nhớ lâu khi được đoán, được nói, được thử và được ôn đúng lúc sắp quên.</p>
 
  <div class="lt-card lt-map">
   <svg id="lt-mm" viewBox="0 0 440 424" role="img" aria-label="Sơ đồ tư duy 6 bước học một tập"></svg>
@@ -232,9 +360,9 @@ h1,h2,h3{letter-spacing:-.02em}
 
  <div class="lt-lb" style="margin-top:20px">LỘ TRÌNH 1500 TỪ</div>
  <div class="lt-steps">
-  <div class="lt-step" style="--c:var(--sea)"><b>MỖI NGÀY</b>1 tập mới (T2–T7) · 15 phút</div>
-  <div class="lt-step" style="--c:var(--gold)"><b>MỖI SÁNG</b>Ôn các từ đến hạn · 3 phút</div>
-  <div class="lt-step" style="--c:var(--vio)"><b>5 TẬP</b>1 video tổng ôn · trộn từ cũ</div>
+  <div class="lt-step" style="--c:var(--sea)"><b>MỖI NGÀY</b>Ôn trước, rồi khoảng 10 từ mới và nói 3 câu</div>
+  <div class="lt-step" style="--c:var(--gold)"><b>KHI DỒN TỪ</b>Hơn 40 từ đến hạn thì chỉ ôn, chưa học từ mới</div>
+  <div class="lt-step" style="--c:var(--vio)"><b>CHỦ NHẬT</b>Xem trọn phim của tập đã học hết từ</div>
   <div class="lt-step" style="--c:var(--gr)"><b>ĐÍCH</b>≈ 50 unit · 1500 từ dùng được</div>
  </div>
  <div class="lt-card" style="margin-top:10px">
@@ -255,12 +383,12 @@ h1,h2,h3{letter-spacing:-.02em}
   <div class="lt-note">"Nhớ bền" = lịch ôn FSRS dự báo bạn còn nhớ từ đó sau 21 ngày trở lên. Dữ liệu chỉ nằm trên máy bạn.</div>
  </div>
 </section>
-  <div id="app"><p class="load">Đang tải danh sách tập…</p></div>
+</details>
   <p class="note">Phim hoạt hình, câu ví dụ và mẹo nhớ do kênh tự soạn. Tập mới được thêm tự động mỗi ngày (thứ Hai – thứ Bảy).</p>
 </main>
 <script>
 (function(){
-  var app=document.getElementById('app'),chips=document.getElementById('chips'),D=[],cur=-1,vid;
+  window._tdHash=location.hash;var app=document.getElementById('app'),chips=document.getElementById('chips'),D=[],cur=-1,vid;
   var LOAI={verb:'động từ',noun:'danh từ',adjective:'tính từ',adverb:'trạng từ',preposition:'giới từ',conjunction:'liên từ',pronoun:'đại từ'};
   var canSay='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
   function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e;}
@@ -288,6 +416,8 @@ h1,h2,h3{letter-spacing:-.02em}
   function vaoToan(v){if(document.fullscreenElement||document.webkitFullscreenElement)return;var n=Date.now();if(v._fs&&n-v._fs<1500)return;v._fs=n;
     try{if(v.requestFullscreen){var f=v.requestFullscreen({navigationUI:'hide'});if(f&&f.then)f.then(function(){try{if(screen.orientation&&screen.orientation.lock)screen.orientation.lock('portrait').catch(function(){});}catch(e){}}).catch(function(){});}
       else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();}catch(e){}}
+  /* phần phụ gập lại một dòng, bấm mới mở */
+  function gap(id,ten,x){var d=document.createElement('details');d.className='mg';d.id=id;d.appendChild(el('summary',null,ten));d.appendChild(x);return d;}
   function render(){
     app.innerHTML='';
     var tongTu=D.reduce(function(a,t){return a+t.tu.length;},0);
@@ -296,7 +426,7 @@ h1,h2,h3{letter-spacing:-.02em}
     if(!D.length){app.appendChild(el('p','load','Tập đầu tiên sắp lên sóng, bạn quay lại sau nhé!'));return;}
     /* khu xem */
     var st=el('section','stage');st.setAttribute('aria-label','Xem tập');
-    var pl=el('div','player');vid=document.createElement('video');vid.controls=true;vid.playsInline=true;vid.setAttribute('playsinline','');vid.preload='metadata';
+    var pl=el('div','player');vid=document.createElement('video');vid.controls=true;vid.playsInline=true;vid.setAttribute('playsinline','');vid.preload='none';
     /* v1.93.1 (anh yêu cầu 29/11): chặn tải video kiểu thông thường – ẩn nút Tải xuống của trình phát, tắt hình trong hình / phát lên TV,
        chặn menu chuột phải và giữ lâu (Android hiện "Tải video"), chặn kéo thả video. Không chặn được người rành kỹ thuật (web + repo công khai). */
     vid.setAttribute('controlsList','nodownload noremoteplayback');vid.disablePictureInPicture=true;vid.setAttribute('disablePictureInPicture','');vid.disableRemotePlayback=true;vid.draggable=false;
@@ -307,8 +437,8 @@ h1,h2,h3{letter-spacing:-.02em}
        khóa dọc nếu được; iPhone: bỏ playsinline để Safari tự phát toàn màn hình. */
     if(laDT()){vid.playsInline=false;vid.removeAttribute('playsinline');}
     vid.addEventListener('play',function(){if(laDT())vaoToan(vid);});
-    vid.addEventListener('ended',function(){var g=document.getElementById('gopy');if(!g)return;g.scrollIntoView({block:'center',behavior:'smooth'});g.classList.remove('nhay');void g.offsetWidth;g.classList.add('nhay');});
-    var info=el('div','ep');info.id='ep';var wk=el('div','ep-w');wk.id='epw';st.appendChild(pl);st.appendChild(info);st.appendChild(wk);app.appendChild(st);
+    vid.addEventListener('ended',function(){var g=document.getElementById('gopy');if(!g)return;var gd=g.closest('details');if(gd)gd.open=true;g.scrollIntoView({block:'center',behavior:'smooth'});g.classList.remove('nhay');void g.offsetWidth;g.classList.add('nhay');});
+    var info=el('div','ep');info.id='ep';var wk=el('div','ep-w');wk.id='epw';st.appendChild(pl);st.appendChild(info);st.appendChild(wk);app.appendChild(gap('dPhim','Phim',st));
     /* danh sách tập */
     var ls=el('section','list');ls.setAttribute('aria-label','Danh sách tập');
     var hd=el('div','list-head');hd.appendChild(el('h2',null,'Lộ trình học · '+D.length+' tập'));
@@ -317,11 +447,9 @@ h1,h2,h3{letter-spacing:-.02em}
     /* nhóm các tập liền nhau cùng Unit (tập ôn tổng là 1 nhóm riêng) */
     function laOn(t){return t.chu_de==='Ôn tổng';}
     var NH=[];D.forEach(function(t,i){var k=(laOn(t)?'on:':'u:')+t.unit,g=NH[NH.length-1];if(!g||g.k!==k){g={k:k,on:laOn(t),unit:t.unit,chu_de:t.chu_de,ds:[]};NH.push(g);}g.ds.push(i);});
-    /* sổ từ */
-    var so=document.createElement('details');so.className='so';so.appendChild(el('summary',null,'📖 Sổ từ đã học ('+tongTu+' từ, xếp A → Z)'));
-    var sl=el('ul','so-l');var all=[];D.forEach(function(t,i){t.tu.forEach(function(w){all.push({w:w,i:i});});});
-    all.sort(function(a,b){return a.w.tu.localeCompare(b.w.tu);}).forEach(function(x){var li=el('li');var b=el('button',null,x.w.tu);b.type='button';b.title='Xem tập '+pad(D[x.i].tap);b.addEventListener('click',function(){mo(x.i,true);});li.appendChild(b);if(x.w.ipa)li.appendChild(el('span','ipa',' '+x.w.ipa));li.appendChild(document.createTextNode(' – '+x.w.nghia+' · tập '+pad(D[x.i].tap)));sl.appendChild(li);});
-    so.appendChild(sl);ls.appendChild(so);app.appendChild(ls);
+    /* từ điển (đầu trang) thay cho sổ từ, 15/12/2026 */
+    app.appendChild(gap('dTap','Tất cả '+D.length+' tập',ls));
+    window._td=[document.getElementById('tudien'),D,function(i,nhe){mo(i,!nhe);}];if(window._tdChay)window._tdChay();
     function veList(q){
       ul.innerHTML='';q=(q||'').trim().toLowerCase();var n=0,thich=daThich();
       function khop(w){return w.tu.toLowerCase().indexOf(q)>=0||w.nghia.toLowerCase().indexOf(q)>=0;}
@@ -351,7 +479,7 @@ h1,h2,h3{letter-spacing:-.02em}
     window._veList=function(){veList(f.value);};
     var m=/^#tap-(\d+)$/.exec(location.hash),start=D.length-1;
     if(m){for(var k=0;k<D.length;k++)if(D[k].tap===+m[1])start=k;}
-    mo(start,false);
+    mo(start,false);if(m)document.getElementById('dPhim').open=true;
   }
   function mo(i,cuon){
     if(i<0||i>=D.length)return;cur=i;var t=D[i];
@@ -360,8 +488,8 @@ h1,h2,h3{letter-spacing:-.02em}
     var h=el('div','ep-head');h.appendChild(el('h2',null,'Tập '+pad(t.tap)+': '+t.tieu_de));
     h.appendChild(el('div','meta','Unit '+t.unit+' · '+t.chu_de+' · '+mmss(t.giay)+' · '+t.tu.length+' từ mới'));
     var nv=el('div','nav-ep');
-    var pv=el('button','btn','‹ Tập trước');pv.type='button';pv.disabled=i===0;pv.addEventListener('click',function(){mo(i-1,true);});
-    var nx=el('button','btn','Tập sau ›');nx.type='button';nx.disabled=i===D.length-1;nx.addEventListener('click',function(){mo(i+1,true);});
+    var pv=el('button','btn','‹ Trước');pv.type='button';pv.disabled=i===0;pv.addEventListener('click',function(){mo(i-1,true);});
+    var nx=el('button','btn','Sau ›');nx.type='button';nx.disabled=i===D.length-1;nx.addEventListener('click',function(){mo(i+1,true);});
     var pl=el('button','btn solid','▶ Xem tập này');pl.type='button';pl.addEventListener('click',function(){
       /* v2.4: điện thoại → toàn màn hình ngay (gọi trong lúc bấm nút, trình duyệt mới cho phép); iPhone dùng webkitEnterFullscreen */
       var dt=laDT();if(dt)vaoToan(vid);
@@ -371,7 +499,7 @@ h1,h2,h3{letter-spacing:-.02em}
     var ht=el('a','btn solid hoc-tt','🎓 Học trực tiếp');ht.href='hoc_truc_tiep.html?tap='+t.tap;ht.hidden=true;var hw=el('div','nav-ep');hw.appendChild(ht);h.appendChild(hw);
     (window._baiIx||(window._baiIx=fetch('videos/el/bai/index.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():{tap:[]};}).catch(function(){return {tap:[]};}))).then(function(j){if((j.tap||[]).indexOf(t.tap)>=0)ht.hidden=false;});
     var lk=el('button','like');lk.type='button';lk.innerHTML='<span class="tim" aria-hidden="true"></span><span class="chu"></span><span class="so"></span>';
-    var lw=el('div','nav-ep');lw.appendChild(lk);h.appendChild(lw);info.appendChild(h);
+    hw.appendChild(lk);info.appendChild(h);
     thich(t.tap,lk);
     var ws=el('div','words');
     t.tu.forEach(function(w){var c=el('div','w');var top=el('div');top.appendChild(el('b',null,w.tu));top.appendChild(el('span','ipa',w.ipa));top.appendChild(el('span','loai',LOAI[w.loai]||w.loai));c.appendChild(top);
@@ -379,10 +507,10 @@ h1,h2,h3{letter-spacing:-.02em}
       c.appendChild(el('div','nghia',w.nghia));
       if(w.vd_en){var v=el('div','vd');var it=el('i',null,w.vd_en);v.appendChild(it);v.appendChild(document.createTextNode(' – '+w.vd_vn));c.appendChild(v);}
       ws.appendChild(c);});
-    var wk=document.getElementById('epw');wk.innerHTML='';wk.appendChild(ws);wk.appendChild(gopY(t.tap));
+    var wk=document.getElementById('epw');wk.innerHTML='';if(t.tu.length){var dt=document.createElement('details');dt.className='tu-tap';dt.appendChild(el('summary',null,t.tu.length+' từ của tập này'));dt.appendChild(ws);wk.appendChild(dt);}var dg=document.createElement('details');dg.className='tu-tap';dg.appendChild(el('summary',null,'Góp ý cho tập này'));dg.appendChild(gopY(t.tap));wk.appendChild(dg);
     if(history.replaceState)history.replaceState(null,'','#tap-'+t.tap);
     if(window._veList)window._veList();
-    if(cuon)document.querySelector('.stage').scrollIntoView({block:'start',behavior:'smooth'});
+    document.querySelector('#dPhim>summary').textContent='Phim tập '+t.tap+', '+Math.round((t.giay||0)/60)+' phút';if(cuon)document.getElementById('dPhim').open=true;if(cuon)document.querySelector('.stage').scrollIntoView({block:'start',behavior:'smooth'});
   }
   /* Nút thích: khóa Abacus "el-tap-NNN" (namespace chung của trang). Chỉ đếm trên web thật; mỗi máy 1 lượt / tập (nhớ ở localStorage).
      Chỉ đọc số của tập đang xem (1 lần đọc / lượt mở tập) – Abacus giới hạn 30 lần đọc / 10 giây. Không thu thông tin khách. */
@@ -520,5 +648,6 @@ fetch('videos/el/danh_sach.json',{cache:'no-store'}).then(function(r){return r.j
 }).catch(function(){set('lt-kenh','–');});
 })();
 </script>
+<script src="tu_dien_v1.js" defer></script>
 </body>
 </html>
