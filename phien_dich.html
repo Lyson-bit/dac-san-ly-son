@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Phiên dịch Việt Anh – Học tiếng Anh cùng Đạt</title>
+<meta name="description" content="Nói tiếng Việt, máy đọc tiếng Anh. Nói tiếng Anh, máy đọc tiếng Việt. Miễn phí.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://api.mymemory.translated.net; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#1E1E20"><link rel="icon" href="icons/logo-v3-32.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<!-- PHIÊN DỊCH GIỌNG NÓI v2 (anh yêu cầu 15/12/2026: miễn phí, khoa học, trình bày chuyên nghiệp).
+     Nghe: trình duyệt nhận giọng → thêm dấu hỏi, từ riêng của đảo → dịch → kiểm (dịch ngược, đối chiếu con số) → đọc to.
+     Bộ dịch, theo thứ tự: câu có sẵn → Translator API trong máy (Chrome máy tính 138+, Chrome Android 161+, Edge 148+) → MyMemory (dịch vụ công khai, không cần khóa).
+     Không dùng khóa API, không có máy chủ riêng. Hội thoại chỉ nằm trong bộ nhớ trang, đóng là mất. -->
+<style>
+:root{--bg:#1E1E20;--pan:#28292C;--pan2:#303136;--bd:#3E3F45;--tx:#F1F1F3;--mu:#A9AAB2;--vi:#3EC7D4;--en:#BBA4E8;--red:#E0644F;--or:#F2A15F;--f:"Be Vietnam Pro","Segoe UI","Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--tx);font:400 1rem/1.5 var(--f);display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--vi);outline-offset:2px}
+p,h1,h2{margin:0}svg{display:block;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}[hidden]{display:none!important}
+.k{width:100%;max-width:720px;margin:0 auto}
+header{padding:calc(6px + env(safe-area-inset-top)) 16px 10px;border-bottom:1px solid var(--bd)}
+.h1{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;min-height:44px}.h1 h1{font-size:1.08rem;font-weight:600;text-align:center}.ico{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--tx)}.ico svg{width:22px;height:22px}.ico:hover{background:var(--pan)}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);background:var(--pan);border-radius:12px;padding:3px;margin-top:4px}.seg button{height:38px;border-radius:9px;color:var(--mu);font-weight:500;font-size:.92rem;white-space:nowrap}.seg [aria-selected=true]{background:#F1F1F3;color:#161618;font-weight:600}
+main{flex:1;min-height:0;display:flex;flex-direction:column}.cuon{flex:1;overflow:auto;padding:16px;overscroll-behavior:contain}
+/* mở đầu */
+.mo{min-height:100%;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:8px 4px}.mo h2{font-size:1.65rem;line-height:1.3;font-weight:700;text-wrap:balance}.mo p{color:var(--mu);margin-top:8px;max-width:44ch}
+.vd{border-top:1px solid var(--bd)}.vd .hc{display:grid;grid-template-columns:1fr auto;gap:2px 12px;width:100%;text-align:left;padding:13px 0;border-bottom:1px solid var(--bd);align-items:center}.hc b{font-weight:500}.hc small{grid-column:1;color:var(--mu);font-size:.92rem}.hc svg{grid-column:2;grid-row:1/3;width:20px;height:20px;color:var(--mu)}.vd .hc:hover b{color:var(--vi)}
+/* lượt nói */
+.lu{padding:16px 0;border-bottom:1px solid var(--bd)}.lu:last-child{border-bottom:0}
+.huong{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--mu)}.huong i{width:8px;height:8px;border-radius:50%}.vi>.huong i{background:var(--vi)}.en>.huong i{background:var(--en)}
+.goc{display:flex;align-items:flex-start;gap:4px;margin-top:4px;color:var(--mu)}.goc p{flex:1;padding:6px 0;overflow-wrap:anywhere}.goc .ico{margin:-3px -10px 0 0;color:var(--mu)}.goc .ico svg{width:18px;height:18px}
+.kq{font-weight:600;font-size:1.12rem;line-height:1.45;overflow-wrap:anywhere}.lu.moi .kq{font-size:clamp(1.5rem,6.2vw,1.95rem);line-height:1.32;font-weight:700}.lu .kq.cho{color:var(--mu);font-weight:400;font-size:1.1rem}
+.kiem{margin-top:10px;font-size:.92rem;color:var(--mu)}.kiem b{font-weight:500;color:var(--tx)}.canh{margin-top:10px;padding:9px 12px;border-radius:10px;background:rgba(242,161,95,.13);color:var(--or);font-size:.92rem}
+.nut{display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap}.lu:not(.moi) .nut,.lu:not(.moi) .kiem,.lu:not(.moi) .goc .ico{display:none}.lu:not(.moi){cursor:pointer}
+.b{height:42px;padding:0 15px;border-radius:21px;background:var(--pan2);font-weight:500;font-size:.93rem;display:inline-flex;align-items:center;gap:8px;color:var(--tx);text-decoration:none;white-space:nowrap}.b svg{width:18px;height:18px}.b:hover{background:#3A3B41}.b.c{background:#F1F1F3;color:#161618}.nguon{margin-left:auto;color:var(--mu);font-size:.82rem}
+.sua{margin-top:8px}.sua textarea{width:100%;min-height:74px;resize:vertical;border-radius:12px;border:1px solid var(--vi);background:var(--pan);padding:10px 12px}
+/* đang nghe */
+.song{padding:18px 0}.song .kq{font-size:clamp(1.3rem,5.4vw,1.6rem);line-height:1.35}.song .tam{color:var(--mu);font-size:1.08rem;margin-top:8px}
+/* chân: micro */
+footer{border-top:1px solid var(--bd);padding:10px 16px calc(12px + env(safe-area-inset-bottom))}
+.tt{min-height:1.5em;text-align:center;color:var(--mu);font-size:.92rem}.mics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.mi{display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;border-radius:18px;font-weight:600;font-size:1.06rem;color:#161618;transition:background .15s}.mi svg{width:24px;height:24px}.mi.vi{background:var(--vi)}.mi.en{background:var(--en)}.mi.nghe{background:var(--red)!important;color:#fff}.mi.mo-di{opacity:.35}
+.hang{display:flex;gap:8px;margin-top:10px;align-items:center}.o{flex:1;min-width:0;display:flex;background:var(--pan);border-radius:14px;align-items:center}.o input{flex:1;min-width:0;height:46px;border:0;background:none;padding:0 4px 0 14px;outline-offset:-2px}.o input::placeholder{color:var(--mu);opacity:1}.o .ico{color:var(--vi)}
+.cong{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--mu);height:46px;padding:0 2px;white-space:nowrap}.cong i{width:38px;height:22px;border-radius:11px;background:var(--bd);position:relative;transition:background .15s}.cong i:after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#F1F1F3;transition:transform .15s}.cong[aria-checked=true]{color:var(--tx)}.cong[aria-checked=true] i{background:var(--vi)}.cong[aria-checked=true] i:after{transform:translateX(16px)}
+/* đối mặt */
+.dm{flex:1;display:grid;grid-template-rows:1fr 1fr;min-height:0}.dm section{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;padding:20px 18px;min-height:0}.dm .tren{transform:rotate(180deg);background:var(--pan)}.dm div{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;justify-content:center;gap:10px;text-align:center;overflow:auto}.dm .to{font-weight:700;font-size:clamp(1.45rem,6.6vw,2.7rem);line-height:1.28;text-wrap:balance;overflow-wrap:anywhere}.dm .nho{color:var(--en);font-weight:500;font-size:clamp(1.05rem,4.4vw,1.5rem);line-height:1.35;text-wrap:balance;overflow-wrap:anywhere}.dm .nho:empty{display:none}.dm .mi{width:100%;max-width:340px;flex:none}
+/* câu có sẵn */
+.nhom{display:flex;gap:8px;overflow:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 4px}.nhom button{flex:none;height:40px;padding:0 15px;border-radius:20px;background:var(--pan);color:var(--mu);font-weight:500}.nhom [aria-pressed=true]{background:#F1F1F3;color:#161618;font-weight:600}.san .vd{border-top:0;margin-top:6px}
+.hm{display:grid;grid-template-columns:1fr 46px;align-items:center;border-bottom:1px solid var(--bd)}.hm>.hc{border:0}.hm-m{width:46px;height:46px;color:var(--vi)}.hm-m:hover{background:var(--pan)}.hm.mo-lg{border-color:transparent}.hm.mo-lg .hm-m{background:var(--pan2)}.hm .lg{grid-column:1/-1;margin:2px 0 18px}.lg .ln-ve svg{fill:initial;stroke:initial;stroke-width:initial;stroke-linecap:initial;stroke-linejoin:initial}
+/* ---------- TỪ ĐIỂN (sinh bởi nhap/tu_dien/dung_tu_dien.js) ---------- */
+.td{--bg:#1E1E20;--pan:#28292C;--pan2:#2F3034;--bd:#38393E;--tx:#EDEDEF;--mu:#9A9BA3;--red:#A9474F;--red2:#7E343B;--red3:#C97A80;--tea:#3F7E78;--tea2:#2F5F5B;--tea3:#88AAA6;--cy:#3EC7D4;--or:#F08C4B;--gr:#4CAF6A;--pu:#9C7CD0;--f:"Be Vietnam Pro","Segoe UI",system-ui,"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;--m:"JetBrains Mono",Consolas,"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",monospace;color-scheme:dark;color:var(--tx);background:var(--pan);border:1px solid var(--bd);border-radius:22px;padding:18px;margin:18px 0 0;color-scheme:dark}
+.td *{box-sizing:border-box}.td button,.td input{font-family:inherit;color:var(--tx)}.td button{cursor:pointer}.td p{margin:0}.td mark{background:var(--tea2);color:#fff;border-radius:5px;padding:0 4px}
+.td:empty{display:none}
+.td .lb{font:700 .72rem/1.2 var(--m);letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
+.td .pills{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.td .btn{height:44px;padding:0 20px;border-radius:22px;border:1px solid var(--bd);background:var(--pan2);font-weight:700}
+.td .btn:hover:not(:disabled){border-color:var(--cy);color:var(--cy)}
+.td .btn.pri{background:var(--cy);border-color:var(--cy);color:#111113}
+.td .btn.pri:hover:not(:disabled){filter:brightness(1.08);color:#111113}
+.td .btn:disabled{opacity:.4;cursor:default}
+.td .btn.sm{height:36px;padding:0 14px;font-size:.88rem}
+.td .say{width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);background:#151517;display:inline-grid;place-items:center;font-size:1rem;flex:none}
+.td .say:hover{border-color:var(--cy)}
+.td .ipa{font-family:"Segoe UI","Noto Sans","Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;color:var(--cy)}
+.td .c{text-align:center}
+.td .mut{color:var(--mu)}
+.td .sm{font-size:.86rem}
+.td .box{background:var(--pan2);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;margin-top:10px}
+.td .box>.lb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.td .box .chip{display:inline-block;background:#151517;border-radius:8px;padding:3px 10px;font-weight:700;margin:6px 0 4px}
+.td .ko{color:var(--red3)}
+.td .btn{white-space:nowrap}
+.td .ln-cau{font:700 clamp(1.35rem,5.2vw,1.7rem)/1.4 var(--f);margin:8px 0 2px;text-align:center;text-wrap:balance}
+.td .ln-cau button{border:0;background:none;padding:0 2px;margin:0 2px;font:inherit;border-bottom:3px solid transparent;border-radius:3px}
+.td .ln-cau button.ok{color:var(--tx);border-color:var(--gr)}
+.td .ln-cau button.ko{color:var(--red3);border-color:var(--red3)}
+.td .ln-cau button.chon{background:var(--pan2)}
+.td .ln-cau.che button{color:var(--mu);letter-spacing:.06em}
+.td .ln-phu{text-align:center;margin:0 0 4px}
+.td .ln-dk{display:flex;align-items:center;justify-content:center;gap:18px;margin:14px 0 10px}
+.td .ln-dk .btn{min-width:104px}
+.td .ln-mic{width:68px;height:68px;border-radius:50%;border:0;background:var(--cy);color:#111113;display:grid;place-items:center;flex:none;box-shadow:0 0 0 8px rgba(62,199,212,.14);transition:box-shadow .08s linear}
+.td .ln-mic svg{width:28px;height:28px}
+.td .ln-mic.nghe{background:#E0644F;color:#fff}
+.td .ln-mic:disabled{opacity:.5}
+.td .ln-tb{text-align:center;margin:0}
+.td .ln-tb:empty{display:none}
+.td .ln-d3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.td .ln-d3>div{background:var(--pan2);border:1px solid var(--bd);border-radius:14px;padding:7px 10px 9px;text-align:center;min-width:0}
+.td .ln-d3 .lb{display:block}
+.td .ln-d3 b{font:700 1.6rem/1.2 var(--m);font-variant-numeric:tabular-nums}
+.td .ln-d3 small{margin-left:8px;font-size:.78rem;color:var(--mu);white-space:nowrap}
+.td .ln-d3 .lb{letter-spacing:.08em}
+.td .ln-vach{position:relative;height:4px;border-radius:2px;background:#3B3C42;margin-top:5px}
+.td .ln-vach i{display:block;height:100%;border-radius:2px}
+.td .ln-vach u{position:absolute;top:-2px;width:2px;height:8px;margin-left:-1px;background:#fff;border-radius:1px}
+.td .ln-sua{display:flex;align-items:center;gap:12px;background:var(--pan2);border:1px solid var(--or);border-radius:14px;padding:8px 12px;margin-top:8px;line-height:1.42}
+.td .ln-sua .s{flex:1;min-width:0}
+.td .ln-sua.tot{border-color:var(--gr)}
+.td .ln-lan{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:6px;font:700 .8rem var(--m);font-variant-numeric:tabular-nums}
+.td .ln-lan span{color:var(--mu)}
+.td .ln-bac{display:inline-flex;border:1px solid var(--bd);border-radius:18px;overflow:hidden}
+.td .ln-bac button{border:0;background:none;height:34px;padding:0 14px;font-weight:700;font-size:.86rem;color:var(--mu)}
+.td .ln-bac button.on{background:#fff;color:#111}
+.td .ln-dau{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.td .ln-cham{display:flex;gap:6px}
+.td .ln-cham button{min-width:40px;height:34px;border-radius:10px;border:1px solid var(--bd);background:var(--pan2);font:700 .8rem var(--m);font-variant-numeric:tabular-nums}
+.td .ln-cham button.on{border-color:#fff}
+.td .ln-nut{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:8px}
+.td .ln-nut .btn{height:38px}
+.td .ln-ve{margin-top:10px}
+.td .ln-ve svg{display:block;width:100%}
+.td .ln-ve text{font:500 11.5px var(--m);fill:var(--mu)}
+.td .ln-tb.mot{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.td .ln-luyen[hidden]{display:none}
+.td .ln-gop{grid-column:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:1px solid var(--cy);border-radius:14px;background:none;padding:6px;min-width:0}
+.td .ln-d3 .ln-gop b{font:700 .95rem/1.3 var(--f);margin:0}
+@media (max-width:640px){.td .ln-cau{font-size:1.28rem;line-height:1.42;margin:6px 0 1px}
+.td .ln-dk{gap:20px;margin:12px 0 8px}
+.td .ln-dk .btn{min-width:0;flex:1 1 0;padding:0 8px;font-size:.88rem;height:42px}
+.td .ln-mic{width:60px;height:60px}
+.td .ln-mic svg{width:26px;height:26px}
+.td .ln-d3{gap:6px}
+.td .ln-d3>div{padding:6px 6px 8px}
+.td .ln-d3 b{font-size:1.3rem;line-height:1.2}
+.td .ln-d3 .lb{font-size:.6rem;letter-spacing:.04em}
+.td .ln-d3 small{display:block;margin:0;font-size:.68rem;line-height:1.3;min-height:1.3em}
+.td .ln-sua{padding:7px 10px;gap:10px;line-height:1.36}
+.td .ln-nut{flex-wrap:nowrap}
+.td .ln-nut .btn{flex:1 1 0;padding:0 8px;height:40px}}
+.td .ln-nhac{text-align:center;font-weight:700;font-size:1.12rem;min-height:1.6em;margin-top:8px}
+.td .ln-nhac.len{color:var(--gr)}
+.td .ln-nhac.ha{color:var(--cy)}
+.td .ln-nhac.phang{color:var(--or)}
+.td .ln-ve canvas{display:block;width:100%}
+.td .ln-luyen{display:flex;justify-content:center;margin-top:8px}
+@media (max-width:380px){.td .ln-dk{gap:15px}
+.td .ln-dk .btn{padding:0 4px;font-size:.84rem}}
+@media (prefers-reduced-motion:reduce){.td .ln-mic{transition:none}}
+.td .giu{text-align:center;margin:10px 0 0}
+.lg>.pan-h,.lg .ln-bar-an{display:none}
+/* luyện nói */
+.lh{font-size:1.45rem;line-height:1.3;font-weight:700;text-wrap:balance}.lp{color:var(--mu);margin-top:6px}.lm{width:100%;margin-top:16px}.muc{margin:26px 0 2px;font-weight:600}.muc span{color:var(--mu);font-weight:400}
+.buoc{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-size:.8rem;color:var(--mu)}.buoc li{list-style:none;border-top:3px solid var(--bd);padding-top:6px}.buoc{padding:0;margin:0}.buoc .qua{border-color:var(--vi)}.buoc .nay{border-color:var(--vi);color:var(--tx);font-weight:600}
+.y{font-size:1.1rem;color:var(--mu);margin-top:20px}.de{font-size:clamp(1.5rem,6.4vw,2rem);line-height:1.35;font-weight:700;margin-top:6px;overflow-wrap:anywhere}.de .th{color:var(--or)}.de .ok{color:#7FD49A}.de .sa{color:var(--or);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.kh{border-top:1px solid var(--bd);margin-top:16px;padding-top:14px}.kh small{display:block;color:var(--mu);font-size:.88rem}.kh p{margin-top:2px;font-size:1.08rem;overflow-wrap:anywhere}.noi-tt{min-height:1.6em;color:var(--mu);margin-top:12px}
+/* chữ lớn cho người đối diện xem */
+.lon{position:fixed;inset:0;z-index:9;background:#F6F5F1;color:#161618;display:flex;align-items:center;justify-content:center;padding:28px;font-weight:700;font-size:clamp(2.1rem,10vw,5rem);line-height:1.25;text-align:center;text-wrap:balance;overflow:auto;width:100%}
+@media (max-height:560px){header{display:flex;gap:12px;align-items:center;padding-top:4px;padding-bottom:4px}.h1{flex:1}.seg{flex:1;margin:0}.mi{min-height:50px}.mo p{display:none}footer{padding-top:4px}.hang{margin-top:6px}.dm{grid-template-rows:none;grid-template-columns:1fr 1fr}.dm .tren{transform:none;order:2}}
+@media (prefers-reduced-motion:no-preference){.mi.nghe svg{animation:nh 1.1s ease-in-out infinite}@keyframes nh{50%{transform:scale(1.22)}}}
+</style>
+</head>
+<body>
+<header><div class="k"><div class="h1"><a class="ico" href="hoc_tieng_anh.html" aria-label="Về trang Học tiếng Anh" id="ve"></a><h1>Phiên dịch Việt – Anh</h1><button class="ico" id="bMoi" type="button" aria-label="Xóa hội thoại, bắt đầu cuộc mới" title="Cuộc mới" hidden></button></div></div>
+<div class="k seg" role="tablist" aria-label="Kiểu phiên dịch"><button type="button" role="tab" data-v="ht" aria-selected="true">Hội thoại</button><button type="button" role="tab" data-v="dm" aria-selected="false">Đối mặt</button><button type="button" role="tab" data-v="lt" aria-selected="false">Luyện nói</button><button type="button" role="tab" data-v="san" aria-selected="false">Câu mẫu</button></div></header>
+<main>
+<div class="cuon" id="cuon"><div class="k" id="hoi" style="min-height:100%"></div></div>
+<div class="cuon" id="lt" hidden><div class="k" id="ltk"></div></div>
+<div class="cuon san" id="san" hidden><div class="k"><div class="nhom" id="nhom"></div><div class="vd" id="dsSan"></div></div></div>
+<div class="dm" id="dm" hidden><section class="tren" lang="en"><div><p class="to" id="dmE">Tap the button and speak</p></div><button class="mi en" type="button" data-l="en"></button></section><section><div><p class="to" id="dmV">Chạm nút rồi nói</p><p class="nho" id="dmV2" lang="en"></p></div><button class="mi vi" type="button" data-l="vi"></button></section></div>
+</main>
+<footer id="chan"><div class="k"><p class="tt" id="tt" role="status"></p><div class="mics"><button class="mi vi" type="button" data-l="vi"></button><button class="mi en" type="button" data-l="en"></button></div>
+<div class="hang"><form class="o" id="go"><input id="o" type="text" maxlength="400" placeholder="Gõ câu cần dịch" aria-label="Gõ câu cần dịch, tiếng Việt hoặc tiếng Anh" autocomplete="off" enterkeyhint="send"><button class="ico" type="submit" aria-label="Dịch" id="bGo"></button></form><button class="cong" id="bLuot" type="button" role="switch" aria-checked="false">Tự đổi lượt<i></i></button></div></div></footer>
+<button class="lon" id="lon" type="button" hidden></button>
+<script>
+(function(){'use strict';
+var $=function(i){return document.getElementById(i);},hoi=$('hoi'),tt=$('tt'),NG={vi:{l:'vi-VN',t:'Tiếng Việt',n:'Nói tiếng Việt',x:'Đang nghe, chạm để dừng'},en:{l:'en-US',t:'Tiếng Anh',n:'Speak English',x:'Listening, tap to stop'}};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function hinh(d){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';}
+var H={mic:hinh('<rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>'),loa:hinh('<path d="M4 9.5v5h3.5L12 18.500V5.500L7.500 9.500z" fill="currentColor"/><path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>'),sua:hinh('<path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/>'),chep:hinh('<rect x="8" y="8" width="11" height="12" rx="2"/><path d="M15 8V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/>'),to:hinh('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>'),gui:hinh('<path d="M5 12h14M13 6l6 6-6 6"/>'),lui:hinh('<path d="M15 5l-7 7 7 7"/>'),xoa:hinh('<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/>'),cham:hinh('<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>')};
+$('ve').innerHTML=H.lui;$('bMoi').innerHTML=H.xoa;$('bGo').innerHTML=H.gui;
+
+/* ---------- câu có sẵn: dịch tay, mất mạng vẫn chạy ---------- */
+var SAN=[['Chào hỏi',[['Xin chào! Rất vui được gặp bạn.','Hello! Nice to meet you.'],['Bạn đến từ đâu?','Where are you from?'],['Chào mừng bạn đến đảo Lý Sơn.','Welcome to Ly Son Island.'],['Bạn cần tôi giúp gì không?','Can I help you with anything?'],['Xin nói chậm lại một chút.','Please speak a little slower.'],['Tôi không hiểu. Bạn nói lại được không?','I don\'t understand. Could you say that again?'],['Cảm ơn bạn rất nhiều.','Thank you very much.'],['Hẹn gặp lại bạn.','See you again.']]],
+['Mua bán',[['Cái này bao nhiêu tiền?','How much is this?'],['Đây là tỏi trồng trên đảo.','This garlic is grown on the island.'],['Bạn muốn mua mấy ký?','How many kilos would you like?'],['Bạn trả tiền mặt hay chuyển khoản?','Would you like to pay by cash or bank transfer?'],['Bạn ăn thử trước nhé.','Please try some first.'],['Tôi gói lại cho bạn nhé.','I\'ll wrap it up for you.']]],
+['Ăn uống',[['Cho tôi xem thực đơn.','May I see the menu, please?'],['Món này có cay không?','Is this dish spicy?'],['Tôi bị dị ứng hải sản.','I\'m allergic to seafood.'],['Bạn có ăn chay không?','Are you vegetarian?'],['Cho tôi một chai nước.','A bottle of water, please.'],['Tính tiền giúp tôi.','Could I have the bill, please?']]],
+['Đi lại',[['Mấy giờ tàu chạy?','What time does the boat leave?'],['Từ đây đến cảng bao xa?','How far is it from here to the port?'],['Nhà vệ sinh ở đâu?','Where is the restroom?'],['Tôi muốn thuê một chiếc xe máy.','I\'d like to rent a motorbike.'],['Bạn chụp giúp tôi một tấm ảnh được không?','Could you take a photo of me, please?'],['Đi thẳng rồi rẽ trái.','Go straight, then turn left.']]],
+['Khẩn cấp',[['Tôi cần bác sĩ.','I need a doctor.'],['Làm ơn gọi xe cấp cứu.','Please call an ambulance.'],['Tôi bị lạc đường.','I\'m lost.'],['Tôi bị mất hộ chiếu.','I\'ve lost my passport.'],['Xin hãy giúp tôi!','Please help me!'],['Trạm y tế gần nhất ở đâu?','Where is the nearest medical station?']]]];
+function chuan(s){return String(s).toLowerCase().normalize('NFC').replace(/[.,!?…]+/g,'').replace(/\s+/g,' ').trim();}
+var NHO={};SAN.forEach(function(g){g[1].forEach(function(x){NHO['vi|'+chuan(x[0])]={t:x[1],n:'Có sẵn',k:x[0]};NHO['en|'+chuan(x[1])]={t:x[0],n:'Có sẵn',k:x[1]};});});
+
+/* ---------- chuẩn bị câu: máy nhận giọng không ghi dấu hỏi, mà thiếu dấu hỏi thì câu hỏi bị dịch thành câu kể ---------- */
+function themDau(q,l){q=q.trim();q=q.charAt(0).toUpperCase()+q.slice(1);if(/[.!?…]$/.test(q))return q;var s=' '+q.toLowerCase().normalize('NFC')+' ';
+  var hoiVi=/ (không|chưa|à|hả|nhỉ|gì|đâu|nào|sao|mấy|ai|bao lâu|bao xa|bao nhiêu|phải không|được không)( vậy| thế| ạ| anh| chị| em| bạn)* $/.test(s)||/ (bao nhiêu|mấy giờ|ở đâu|tại sao|vì sao|thế nào|như thế nào|khi nào|bao giờ|bao lâu|bao xa) /.test(s)&&!/ (biết|nhớ|hỏi|xem) .*(bao nhiêu|mấy giờ|ở đâu|tại sao|vì sao|thế nào|khi nào|bao giờ|bao lâu|bao xa) /.test(s);
+  var hoiEn=/^ (what|where|when|who|whose|why|how|which|is|are|am|was|were|do|does|did|can|could|will|would|should|may|have|has) (?!a |the )/.test(s)||/^ (what|where|when|who|why|how|which) /.test(s);
+  if(/ (không|chưa|chẳng) (biết|nhớ|rõ|hiểu) /.test(s)&&!/ (không|chưa|à|hả)( vậy| ạ| anh| chị| em)* $/.test(s))hoiVi=false;
+  return q+((l==='vi'?hoiVi:hoiEn)?'?':'.');}
+/* từ riêng của đảo mà máy hay dịch sai: đổi sẵn sang tiếng Anh trước khi dịch */
+var RIENG=[['tỏi cô đơn','single-clove garlic'],['tỏi lý sơn','Ly Son garlic'],['cổng tò vò','To Vo Gate'],['đảo bé','Little Island'],['đảo lớn','Big Island'],['chùa hang','Hang Pagoda'],['gỏi rong biển','seaweed salad'],['hành tím','shallots']];
+function tuRieng(q){RIENG.forEach(function(x){q=q.normalize('NFC').replace(new RegExp(x[0],'gi'),x[1]);});return q;}
+/* con số trong câu gốc phải còn đủ ở bản dịch (giá tiền, giờ tàu) */
+function so(s){var m=String(s).match(/\d[\d.,:]*/g)||[];return m.map(function(x){return x.replace(/\D/g,'');}).filter(Boolean).sort().join(' ');}
+function lechSo(a,b){var x=so(a),y=so(b);if(!x||x===y)return false;return !x.split(' ').every(function(n){return y.split(' ').some(function(m){return m===n||m+'000'===n||m===n+'000';});});}
+
+/* ---------- dịch ---------- */
+var MAY={},XIN={},CHO={};
+function hen(p,ms){return Promise.race([p,new Promise(function(_,ko){setTimeout(function(){ko(new Error('het-gio'));},ms);})]);}
+/* bộ dịch trong trình duyệt: lần đầu cần một cú chạm để được tải gói ngôn ngữ, nên gọi ngay lúc bấm micro; tải xong thì không cần mạng */
+function moMay(a,b){var k=a+b;if(MAY[k]||XIN[k]||!('Translator' in self))return;XIN[k]=1;var c={sourceLanguage:a,targetLanguage:b};
+  CHO[k]=Promise.resolve().then(function(){return self.Translator.availability(c);}).then(function(s){if(s==='unavailable')return;c.monitor=function(m){m.addEventListener('downloadprogress',function(e){if(e.loaded<1&&!rec)bao('Đang tải bộ dịch vào máy, '+Math.round(100*e.loaded)+'%. Chỉ tải một lần.');else if(e.loaded>=1&&!rec)bao('');});};return self.Translator.create(c).then(function(t){MAY[k]=t;});}).catch(function(){}).then(function(){if(!MAY[k])delete XIN[k];});}
+/* MyMemory trộn bản dịch máy với kho phụ đề phim; câu trùng khớp 100% trong kho phụ đề có khi sai hẳn nghĩa
+   ("How long does it take to get to the island?" → "Những cái thuyền đó là sao?", đo 15/12/2026) → chỉ nhận bản dịch máy (MT!), hoặc câu người dịch có điểm từ 70 */
+function motMM(x,a,b){return hen(fetch('https://api.mymemory.translated.net/get?langpair='+a+'%7C'+b+'&q='+encodeURIComponent(x)).then(function(r){return r.json();}),12000).then(function(j){if(/WARNING|ALL AVAILABLE FREE/i.test((j&&j.responseData||{}).translatedText||'')||String(j&&j.responseStatus)==='429')throw new Error('het-luot');if(String(j&&j.responseStatus)!=='200')throw new Error('mm');
+    var M=j.matches||[],m=M.filter(function(y){return y['created-by']==='MT!';})[0]||M.filter(function(y){return +y.quality>=70&&chuan(y.segment)===chuan(x);})[0];if(!m)return null;var d=document.createElement('textarea');d.innerHTML=m.translation;return d.value.trim();});}
+function quaMM(q,a,b){var L=[],t='';q.split(/([.!?;\n]+\s+)/).forEach(function(x){if(new Blob([t+x]).size>480&&t){L.push(t);t='';}t+=x;});if(t.trim())L.push(t);
+  return Promise.all(L.map(function(x){x=x.trim();return motMM(x,a,b).then(function(r){if(r)return r;/* kho phụ đề che mất bản dịch máy: hỏi lại không có dấu câu */return motMM(x.toLowerCase().replace(/[.!?]+$/,''),a,b).then(function(r2){if(!r2)throw new Error('mm');return r2;});}).then(function(r){var c=/[.!?]$/.exec(x);r=r.charAt(0).toUpperCase()+r.slice(1);return c&&!/[.!?…]$/.test(r)?r+c[0]:r;});})).then(function(r){return r.join(' ');});}
+function dich(q,a,b){var k=a+'|'+chuan(q);if(NHO[k])return Promise.resolve(NHO[k]);var s=a==='vi'?tuRieng(q):q;
+  function may(){return MAY[a+b]?hen(MAY[a+b].translate(s),8000).then(function(t){return {t:t,n:'Dịch trong máy'};}):Promise.reject(new Error('chua-co'));}
+  return may().catch(function(){return quaMM(s,a,b).then(function(t){return {t:t,n:'MyMemory'};});}).then(function(r){r.t=r.t.trim();NHO[k]=r;return r;});}
+
+/* ---------- đọc ---------- */
+var canSay='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;if(canSay)try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=function(){};}catch(e){}
+/* mạng yếu: giọng hay và bộ nghe của trình duyệt đều phải truyền qua mạng nên giật hoặc im → chuyển sang giọng và bộ nghe nằm trong máy */
+var YEU=0;function ghiYeu(){YEU=Date.now()+18e4;}function yeu(){return navigator.onLine===false||Date.now()<YEU||/2g|3g/.test((navigator.connection||{}).effectiveType||'');}
+addEventListener('online',function(){YEU=0;});
+function giong(l,may){if(!canSay)return null;var T=speechSynthesis.getVoices().filter(function(v){return v.lang.toLowerCase().replace('_','-').indexOf(l)===0;}),M=T.filter(function(v){return v.localService;}),V=may||navigator.onLine===false||yeu()&&M.length?M:T;function d(v){return (/natural|neural|premium|enhanced/i.test(v.name)?4:0)+(/google|siri/i.test(v.name)?2:0)+(/en.us|vi.vn/i.test(v.lang)?1:0);}return V.sort(function(a,b){return d(b)-d(a);})[0]||null;}
+var DOC=0;
+/* câu mẫu có giọng thu sẵn (Kokoro, như các tập): tải một lần rồi nằm trong máy, Wi-Fi yếu vẫn nghe rõ */
+var GC={"Hello! Nice to meet you.":["f3a727dd04.mp3","/həlˈoʊ! nˈaɪs tə mˈiːt juː./"],"Where are you from?":["cfa48a1040.mp3","/wˈɛɹ ɑːɹ juː fɹʌm?/"],"Welcome to Ly Son Island.":["61b9b6f8ce.mp3","/wˈɛlkʌm tə lˈaɪ sˈʌn ˈaɪlənd./"],"Can I help you with anything?":["c4bb1d3b34.mp3","/kæn aɪ hˈɛlp juː wɪð ˈɛnɪθˌɪŋ?/"],"Please speak a little slower.":["c1abf0665c.mp3","/plˈiːz spˈiːk ɐ lˈɪɾəl slˈoʊɚ./"],"I don't understand. Could you say that again?":["c1debdb6cb.mp3","/aɪ dˈoʊnt ˌʌndɚstˈænd. kʊd juː sˈeɪ ðæt ɐɡˈɛn?/"],"Thank you very much.":["a09501ae2f.mp3","/θˈæŋk juː vˈɛɹi mˈʌtʃ./"],"See you again.":["434387b985.mp3","/sˈiː juː ɐɡˈɛn./"],"How much is this?":["f02392943a.mp3","/hˌaʊ mˈʌtʃ ɪz ðˈɪs?/"],"This garlic is grown on the island.":["96d8221986.mp3","/ðɪs ɡˈɑːɹlɪk ɪz ɡɹˈoʊn ɔnðɪ ˈaɪlənd./"],"How many kilos would you like?":["474a390e88.mp3","/hˌaʊ mˈɛni kˈiːloʊz wʊd juː lˈaɪk?/"],"Would you like to pay by cash or bank transfer?":["c6f7fb7d51.mp3","/wʊd juː lˈaɪk tə pˈeɪ baɪ kˈæʃ ɔːɹ bˈæŋk tɹˈænsfɜː?/"],"Please try some first.":["f3a27a46c8.mp3","/plˈiːz tɹˈaɪ sˌʌm fˈɜːst./"],"I'll wrap it up for you.":["97d39a90f6.mp3","/aɪl ɹˈæp ɪɾ ˈʌp fɔːɹ juː./"],"May I see the menu, please?":["cabfc65174.mp3","/mˈeɪ aɪ sˈiː ðə mˈɛnjuː, plˈiːz?/"],"Is this dish spicy?":["33b5a6b7d0.mp3","/ɪz ðɪs dˈɪʃ spˈaɪsi?/"],"I'm allergic to seafood.":["d35125a4b3.mp3","/aɪm ɐlˈɜːdʒɪk tə sˈiːfuːd./"],"Are you vegetarian?":["0954c1e5e7.mp3","/ɑːɹ juː vˌɛdʒɪtˈɛɹiən?/"],"A bottle of water, please.":["2253d3cd5c.mp3","/ɐ bˈɑːɾəl ʌv wˈɔːɾɚ, plˈiːz./"],"Could I have the bill, please?":["06f344dd7a.mp3","/kʊd aɪ hæv ðə bˈɪl, plˈiːz?/"],"What time does the boat leave?":["6e7306879b.mp3","/wˌʌt tˈaɪm dˈʌz ðə bˈoʊt lˈiːv?/"],"How far is it from here to the port?":["7965b31519.mp3","/hˌaʊ fˈɑːɹ ɪz ɪt fɹʌm hˈɪɹ tə ðə pˈɔːɹt?/"],"Where is the restroom?":["642b2dce5f.mp3","/wˌɛɹ ɪz ðə ɹˈɛstɹuːm?/"],"I'd like to rent a motorbike.":["4b812676c0.mp3","/aɪd lˈaɪk tə ɹˈɛnt ɐ mˈoʊɾɚbˌaɪk./"],"Could you take a photo of me, please?":["45942a9567.mp3","/kʊd juː tˈeɪk ɐ fˈoʊɾoʊ ʌv mˌiː, plˈiːz?/"],"Go straight, then turn left.":["bc9c032d29.mp3","/ɡˌoʊ stɹˈeɪt, ðˈɛn tˈɜːn lˈɛft./"],"I need a doctor.":["0413ae345a.mp3","/aɪ nˈiːd ɐ dˈɑːktɚ./"],"Please call an ambulance.":["8e4be6a0e0.mp3","/plˈiːz kˈɔːl ɐn ˈæmbjʊləns./"],"I'm lost.":["8079b24da8.mp3","/aɪm lˈɔst./"],"I've lost my passport.":["60b4cb7479.mp3","/aɪv lˈɔst maɪ pˈæspɔːɹt./"],"Please help me!":["bf3c52ee80.mp3","/plˈiːz hˈɛlp mˌiː!/"],"Where is the nearest medical station?":["ffc85d8b85.mp3","/wˌɛɹ ɪz ðə nˌɪɹɪst mˈɛdɪkəl stˈeɪʃən?/"]},KHOA={},LOA=null;
+function im(){DOC++;if(LOA){LOA.onended=LOA.onerror=null;try{LOA.pause();}catch(e){}}if(canSay)speechSynthesis.cancel();}
+function taiGC(t){if(KHOA[t])return Promise.resolve(KHOA[t]);return fetch('audio/cau/'+GC[t][0]).then(function(r){if(!r.ok)throw new Error('http');return r.blob();}).then(function(b){return KHOA[t]=URL.createObjectURL(b);});}
+function taiHet(){if((navigator.connection||{}).saveData)return;Object.keys(GC).reduce(function(p,t){return p.then(function(){return taiGC(t).catch(function(){});});},Promise.resolve());}
+function docFile(t,cham,xong){im();var so=DOC,k=0;function het(){if(k||so!==DOC)return;k=1;xong&&xong();}function may(){if(k||so!==DOC)return;k=1;docMay(t,'en',cham,xong);}
+  function phat(u){if(so!==DOC||k)return;if(!LOA)LOA=new Audio();LOA.src=u;LOA.playbackRate=cham?.75:1;LOA.onended=het;LOA.onerror=may;var p=LOA.play();if(p&&p.catch)p.catch(may);}
+  if(KHOA[t]){phat(KHOA[t]);return;}hen(taiGC(t),2500).then(phat,function(){ghiYeu();may();});}
+function doc(t,l,cham,xong){if(l==='en'&&GC[t]){docFile(t,cham,xong);return;}docMay(t,l,cham,xong);}
+function docMay(t,l,cham,xong,may){im();var so=DOC,canh=0;if(!canSay){xong&&xong();return;}var v=giong(l,may);if(!v&&l==='vi'&&speechSynthesis.getVoices().length){bao('Máy này chưa có giọng đọc tiếng Việt. Bạn cho người nghe xem chữ, hoặc mở trang bằng Edge hay điện thoại.');xong&&xong();return;}
+  var u=new SpeechSynthesisUtterance(t),het=false;u.lang=NG[l].l;if(v)u.voice=v;u.rate=cham?.7:.95;function ket(){if(het)return;het=true;clearTimeout(canh);xong&&xong();}
+  /* giọng qua mạng không lên tiếng sau 2,5 giây, hoặc đứt giữa chừng: đọc lại bằng giọng trong máy */
+  function doi(){if(het||so!==DOC)return;het=true;clearTimeout(canh);ghiYeu();docMay(t,l,cham,xong,true);}
+  var quaMang=v&&!v.localService&&!may&&!!giong(l,true);u.onend=ket;u.onstart=function(){clearTimeout(canh);};u.onerror=function(e){if(quaMang&&!/cancel|interrupt|not-allowed/.test(e&&e.error||''))doi();else ket();};
+  if(quaMang)canh=setTimeout(doi,2500);setTimeout(ket,(quaMang?5000:2500)+t.length*140);speechSynthesis.speak(u);}
+
+/* ---------- nghe ---------- */
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition,rec=null,luotTu=false,imLang=0,DT=matchMedia('(pointer:coarse)').matches,xem='ht';
+function bao(s){tt.textContent=s;}
+/* bộ nghe trong máy (Chrome máy tính 139+): có sẵn thì dùng khi mạng yếu; chưa có thì mời tải một lần */
+var NGHE={};function doNghe(){if(!SR||!SR.available)return Promise.resolve();return Promise.all(['vi','en'].map(function(l){return Promise.resolve().then(function(){return SR.available({langs:[NG[l].l],processLocally:true});}).then(function(x){NGHE[l]=x;}).catch(function(){});}));}doNghe();
+function moiTai(){if(!SR||!SR.install||!(NGHE.vi==='downloadable'||NGHE.en==='downloadable'))return;var b=el('button',null,'Tải bộ nghe vào máy');b.type='button';b.style.cssText='display:inline-block;margin-left:8px;padding:6px 2px;color:var(--cy,#3EC7D4);font-weight:700;text-decoration:underline;text-underline-offset:3px';
+  b.addEventListener('click',function(){bao('Đang tải bộ nghe, chỉ tải một lần. Xong thì mạng yếu vẫn nói được.');Promise.all(['vi','en'].filter(function(l){return NGHE[l]==='downloadable';}).map(function(l){return SR.install({langs:[NG[l].l],processLocally:true});})).then(function(r){return doNghe().then(function(){bao(r.every(Boolean)?'Đã có bộ nghe trong máy. Bạn chạm micro rồi nói.':'Chưa tải được. Có mạng tốt hơn bạn thử lại nhé.');});}).catch(function(){bao('Chưa tải được. Có mạng tốt hơn bạn thử lại nhé.');});});tt.appendChild(b);}
+function nut(l,on){document.querySelectorAll('.mi[data-l]').forEach(function(b){var m=b.dataset.l===l;b.classList.toggle('nghe',m&&on);b.classList.toggle('mo-di',!m&&on);b.setAttribute('aria-pressed',m&&on);b.querySelector('span').textContent=m&&on?NG[l].x:NG[b.dataset.l].n;});}
+function thoi(){if(window.LuyenGiong)window.LuyenGiong.dung();var r=rec;rec=null;if(r){clearTimeout(r._im);try{r.abort();}catch(e){}}boSong();nut('vi',false);}
+/* khung đang nghe: chữ nhận được hiện ngay; có bộ dịch trong máy thì bản dịch cũng chạy theo từng lúc */
+var songEl=null,songSo=0;
+function boSong(){if(songEl)songEl.remove();songEl=null;songSo++;}
+function song(chu,l){var den=l==='vi'?'en':'vi';if(xem==='lt'){var nt=document.querySelector('.noi-tt');if(nt)nt.textContent=chu;return;}if(xem==='dm'){$(l==='vi'?'dmV':'dmE').textContent=chu;/* dòng tiếng Anh dưới câu Việt, anh yêu cầu 15/12/2026 */$('dmV2').textContent=l==='en'?chu:'';}else{if(!songEl){var m=$('mo');if(m)m.remove();songEl=el('div','song '+l);songEl.appendChild(el('p','kq'));songEl.appendChild(el('p','tam'));hoi.appendChild(songEl);}songEl.firstChild.textContent=chu;$('cuon').scrollTop=1e6;}
+  var n=++songSo;if(MAY[l+den])setTimeout(function(){if(n!==songSo||!MAY[l+den])return;MAY[l+den].translate(chu).then(function(t){if(n!==songSo)return;if(xem==='dm'){$(den==='vi'?'dmV':'dmE').textContent=t;if(den==='en')$('dmV2').textContent=t;}else if(songEl)songEl.lastChild.textContent=t;}).catch(function(){});},180);}
+function nghe(l,tuDong,xong){var den=l==='vi'?'en':'vi';if(rec&&rec._l===l){try{rec.stop();}catch(e){}return;}thoi();im();moMay(l,den);moMay(den,l);
+  if(!SR){bao('Trình duyệt này chưa nhận giọng nói. Mở bằng Chrome, Edge hoặc Safari, hoặc gõ câu cần dịch.');if(xem==='ht')$('o').focus();if(xong)xong('',0,'khong');return;}
+  var me;try{me=rec=new SR();}catch(e){bao('Không mở được micro.');return;}/* máy tính: nghe liên tục, ngừng nói 1,6 giây mới chốt, nên nghĩ giữa câu không bị cắt; điện thoại tự chốt */
+  me._l=l;me.lang=NG[l].l;if(yeu()&&NGHE[l]==='available'){me.processLocally=true;me._may=true;}me.interimResults=true;me.maxAlternatives=1;me.continuous=!DT;var chu='',tin=1,loi='';nut(l,true);bao('');
+  me.onresult=function(e){if(rec!==me)return;var s='';for(var i=0;i<e.results.length;i++){/* Chrome Android lặp lại phần trước trong kết quả sau */var x=e.results[i][0].transcript;s=s&&x.toLowerCase().trim().indexOf(s.toLowerCase().trim())===0?x:s+(s&&!/\s$/.test(s)&&!/^\s/.test(x)?' ':'')+x;if(e.results[i].isFinal!==false&&e.results[i][0].confidence>0)tin=Math.min(tin,e.results[i][0].confidence);}chu=s.trim();song(chu,l);clearTimeout(me._im);if(me.continuous)me._im=setTimeout(function(){try{me.stop();}catch(x){}},1600);};
+  me.onerror=function(e){loi=e.error;};
+  me.onend=function(){clearTimeout(me._im);if(rec!==me)return;rec=null;nut(l,false);boSong();if(loi==='network')ghiYeu();if(me._may&&loi==='language-not-supported')NGHE[l]='';
+    /* mạng vừa đứt mà máy có bộ nghe riêng: mở lại ngay, người nói chỉ cần nói lại */if(!chu&&loi==='network'&&!me._may&&NGHE[l]==='available'){nghe(l,tuDong,xong);bao(l==='vi'?'Mạng yếu, đã chuyển sang nghe trong máy. Bạn nói lại nhé.':'Weak network. Listening on this device now, please say it again.');return;}if(xong){xong(chu,tin,loi);return;}if(chu){imLang=0;xuLy(themDau(chu,l),l,{tin:tin});return;}
+    if(loi==='aborted')return;if(loi==='not-allowed'||loi==='service-not-allowed')bao('Bạn chưa cho phép micro: bấm biểu tượng cạnh địa chỉ trang, chọn Micro, Cho phép.');else if(loi==='network'){bao('Mạng yếu, chưa nhận được giọng. Bạn gõ câu cần dịch nhé.');moiTai();}
+    else if(tuDong&&++imLang>=2){imLang=0;datLuot(false);bao('Không ai nói nữa nên đã tắt Tự đổi lượt.');}else if(tuDong)nghe(den,true);else bao(l==='vi'?'Chưa nghe thấy tiếng. Chạm lại rồi nói gần micro hơn.':'No speech heard. Tap again and speak closer.');};
+  try{me.start();}catch(e){thoi();bao('Không mở được micro.');}}
+
+/* ---------- một lượt nói ---------- */
+function nutB(h,t,f,c){var b=el('button','b'+(c||''));b.type='button';if(h)b.innerHTML=h;b.appendChild(el('span',null,t));b.addEventListener('click',function(e){e.stopPropagation();f(b);});return b;}
+function datMoi(b){hoi.querySelectorAll('.lu.moi').forEach(function(x){x.classList.remove('moi');});b.classList.add('moi');}
+function xuLy(q,l,o){o=o||{};var den=l==='vi'?'en':'vi',m=$('mo');if(m)m.remove();$('bMoi').hidden=false;bao('');var b=o.thay||el('div','lu '+l);b.innerHTML='';b.className='lu '+l;datMoi(b);
+  var h=el('div','huong');h.appendChild(el('i'));h.appendChild(document.createTextNode(NG[l].t+' sang '+NG[den].t.toLowerCase().replace('việt','Việt').replace('anh','Anh')));b.appendChild(h);
+  var g=el('div','goc'),gp=el('p',null,q);gp.lang=l;g.appendChild(gp);var sb=el('button','ico');sb.type='button';sb.innerHTML=H.sua;sb.setAttribute('aria-label','Sửa câu máy nghe được');sb.addEventListener('click',function(e){e.stopPropagation();sua();});g.appendChild(sb);b.appendChild(g);
+  var d=el('p','kq cho','Đang dịch…');d.lang=den;b.appendChild(d);if(!o.thay){hoi.appendChild(b);b.addEventListener('click',function(){if(!b.classList.contains('moi'))datMoi(b);});}$('cuon').scrollTop=1e6;
+  var cham=setTimeout(function(){d.textContent='Đang dịch, mạng hơi chậm…';},3500);
+  function sua(){im();var f=el('div','sua'),x=el('textarea');x.value=q;x.lang=l;x.setAttribute('aria-label','Sửa câu rồi dịch lại');f.appendChild(x);var r=el('div','nut');r.appendChild(nutB('','Dịch lại',function(){var s=x.value.trim();if(s)xuLy(s,l,{thay:b});},' c'));r.appendChild(nutB('','Thôi',function(){f.replaceWith(g);}));f.appendChild(r);g.replaceWith(f);x.focus();}
+  dich(q,l,den).then(function(r){clearTimeout(cham);d.className='kq';d.textContent=r.t;
+    if(o.tin<.6){b.insertBefore(el('p','canh','Máy nghe chưa chắc câu này. Đọc lại câu gốc, sai thì bấm bút chì để sửa.'),d);}
+    if(lechSo(q,r.t))b.appendChild(el('p','canh','Con số ở hai câu không khớp. Kiểm lại trước khi nói với người nghe.'));
+    var ki=el('p','kiem');b.appendChild(ki);kiemNghia(ki,q,r,l,den);
+    var n=el('div','nut');n.appendChild(nutB(H.loa,'Đọc to',function(){doc(r.t,den);},' c'));n.appendChild(nutB(H.cham,'Chậm',function(){doc(r.t,den,true);}));n.appendChild(nutB(H.to,'Chữ lớn',function(){var z=$('lon');z.textContent=r.t;z.lang=den;z.hidden=false;z.focus();}));
+    n.appendChild(nutB(H.chep,'Chép',function(x){var s=x.querySelector('span');(navigator.clipboard?navigator.clipboard.writeText(r.t):Promise.reject()).then(function(){s.textContent='Đã chép';setTimeout(function(){s.textContent='Chép';},1500);}).catch(function(){s.textContent='Chưa chép được';});}));
+    var en=l==='en'?q:r.t,vi=l==='vi'?q:r.t;if(en.length<=140){VUA=VUA.filter(function(x){return x.en!==en;});VUA.unshift({en:en,vi:vi});n.appendChild(nutB(H.mic,'Luyện nói câu này',function(){chonXem('lt');luyen({en:en,vi:vi},'ht');}));}n.appendChild(el('span','nguon',r.n));b.appendChild(n);$('cuon').scrollTop=1e6;
+    $('dmE').textContent=$('dmV2').textContent=l==='en'?q:r.t;$('dmV').textContent=l==='vi'?q:r.t;
+    if(!o.im)doc(r.t,den,false,function(){if(luotTu&&!rec)setTimeout(function(){if(luotTu&&!rec)nghe(den,true);},350);});
+  }).catch(function(e){clearTimeout(cham);d.className='kq cho';d.textContent=navigator.onLine===false?'Đang mất mạng nên chưa dịch được câu này.':String(e&&e.message)==='het-luot'?'Dịch vụ dịch miễn phí đã hết lượt hôm nay. Cập nhật Chrome lên bản mới nhất để dịch ngay trong máy, không giới hạn lượt.':'Chưa dịch được, mạng có thể đang yếu.';if(xem==='dm')$(l==='vi'?'dmV':'dmE').textContent=l==='vi'?'Chưa dịch được. Bạn nói lại nhé.':'Could not translate. Please try again.';var n=el('div','nut');n.appendChild(nutB('','Thử lại',function(){xuLy(q,l,{thay:b});},' c'));b.appendChild(n);$('cuon').scrollTop=1e6;if(luotTu)datLuot(false);});}
+/* dịch ngược bản dịch về tiếng của người nói: họ tự biết người nghe sẽ hiểu ra sao. Dịch trong máy / Google thì tự làm, MyMemory ít lượt nên bấm mới làm */
+function kiemNghia(ki,q,r,l,den){if(r.n==='Có sẵn'){ki.hidden=true;return;}
+  function lam(){ki.textContent='Đang kiểm lại nghĩa…';dich(r.t,den,l).then(function(x){ki.textContent=l==='vi'?'Người nghe sẽ hiểu: ':'The listener will understand: ';ki.appendChild(el('b',null,x.t));}).catch(function(){ki.hidden=true;});}
+  if(r.n!=='MyMemory'){lam();return;}var b=el('button',null,l==='vi'?'Kiểm lại nghĩa':'Check the meaning');b.type='button';b.style.cssText='text-decoration:underline;text-underline-offset:3px;color:var(--mu);padding:4px 0';b.addEventListener('click',function(e){e.stopPropagation();lam();});ki.appendChild(b);}
+function datLuot(v){luotTu=v;$('bLuot').setAttribute('aria-checked',v);}
+/* chữ gõ: có dấu tiếng Việt, hoặc quá nửa là từ Việt hay gặp → tiếng Việt */
+function doan(s){if(/[ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]/i.test(s))return 'vi';var w=s.toLowerCase().match(/[a-z']+/g)||[],v=w.filter(function(x){return /^(toi|ban|khong|la|cua|muon|di|an|uong|nay|bao|nhieu|tien|o|dau|co|duoc|xin|chao|cam|on|anh|em|chi|nha|mot|hai|ba)$/.test(x);}).length;return w.length&&v/w.length>=.5?'vi':'en';}
+
+/* ---------- giao diện ---------- */
+function hangCau(x,f){var b=el('button','hc');b.type='button';b.appendChild(el('b',null,x[0]));var s=el('small',null,x[1]);s.lang='en';b.appendChild(s);b.insertAdjacentHTML('beforeend',H.loa);b.addEventListener('click',f);return b;}
+function moDau(){hoi.innerHTML='';$('bMoi').hidden=true;var c=el('div','mo');c.id='mo';var a=el('div');a.appendChild(el('h2',null,'Bạn nói tiếng Việt, người nghe hiểu tiếng Anh'));a.appendChild(el('p',null,'Chạm nút bên dưới rồi nói một câu. Máy dịch, đọc to và kiểm lại nghĩa cho bạn.'));c.appendChild(a);var v=el('div','vd');[SAN[0][1][0],SAN[1][1][0],SAN[3][1][0]].forEach(function(x){v.appendChild(hangCau(x,function(){xuLy(x[0],'vi');}));});c.appendChild(v);hoi.appendChild(c);}
+function chonNhom(i){$('nhom').querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-pressed',j===i);});var d=$('dsSan');d.innerHTML='';dongGiong();NHOM=i;SAN[i][1].forEach(function(x){d.appendChild(hangMau(x));});}
+/* mỗi câu: chạm chữ để nghe, chạm micro để luyện nói và so sóng âm, đường giọng với mẫu (lõi lấy từ Phòng luyện nói của bài học) */
+var NHOM=0,LG=null,MO=null;
+function napLG(){return LG||(LG=new Promise(function(ok,ko){var s=document.createElement('script');s.src='luyen_giong_v1.js';s.onload=function(){ok(window.LuyenGiong);};s.onerror=function(){LG=null;s.remove();ko(new Error('tai'));};document.head.appendChild(s);}));}
+function dongGiong(){if(!MO)return;if(window.LuyenGiong)window.LuyenGiong.dung();MO.h.classList.remove('mo-lg');MO.b.setAttribute('aria-expanded','false');MO.p.remove();MO=null;}
+function moGiong(x,h,b){var cu=MO&&MO.h===h;dongGiong();thoi();im();if(cu)return;var p=el('div','td lg');p.appendChild(el('p',null,'Đang mở…'));h.appendChild(p);h.classList.add('mo-lg');b.setAttribute('aria-expanded','true');var m=MO={h:h,b:b,p:p};
+  napLG().then(function(f){if(MO!==m)return;f(p,{en:x[1],vi:x[0],file:(GC[x[1]]||[])[0],ipa:(GC[x[1]]||[])[1]});h.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});}).catch(function(){if(MO===m)p.textContent='Chưa tải được phần luyện giọng, mạng có thể đang yếu. Bạn chạm micro lần nữa nhé.';});}
+function hangMau(x){var h=el('div','hm'),n=hangCau(x,function(){if(MO&&window.LuyenGiong)window.LuyenGiong.dung();doc(x[1],'en');}),b=el('button','ico hm-m');b.type='button';b.innerHTML=H.mic;b.setAttribute('aria-label','Luyện nói và so giọng: '+x[1]);b.setAttribute('aria-expanded','false');b.addEventListener('click',function(){moGiong(x,h,b);});h.appendChild(n);h.appendChild(b);return h;}
+SAN.forEach(function(g,i){var b=el('button',null,g[0]);b.type='button';b.addEventListener('click',function(){chonNhom(i);});$('nhom').appendChild(b);});chonNhom(0);
+function chonXem(v){if(v===xem)return;dongGiong();thoi();im();xem=v;bao('');document.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.v===v);});$('cuon').hidden=v!=='ht';$('dm').hidden=v!=='dm';$('san').hidden=v!=='san';$('lt').hidden=v!=='lt';if(v==='lt')nhaLuyen();if(v==='san'||v==='lt')taiHet();$('chan').hidden=v!=='ht';if(v==='ht')$('cuon').scrollTop=1e6;}
+document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){chonXem(b.dataset.v);});});
+document.querySelectorAll('.mi[data-l]').forEach(function(b){var l=b.dataset.l;b.innerHTML=H.mic;b.appendChild(el('span',null,NG[l].n));b.addEventListener('click',function(){imLang=0;nghe(l,luotTu);});});
+$('go').addEventListener('submit',function(e){e.preventDefault();var s=$('o').value.trim();if(!s)return;var l=doan(s);moMay(l,l==='vi'?'en':'vi');moMay(l==='vi'?'en':'vi',l);$('o').value='';thoi();xuLy(themDau(s,l),l);});
+$('bLuot').addEventListener('click',function(){datLuot(!luotTu);bao(luotTu?'Đọc bản dịch xong, máy tự mở micro cho người kia.':'');if(!luotTu)thoi();});
+$('bMoi').addEventListener('click',function(){VUA=[];chonXem('ht');thoi();im();datLuot(false);bao('');moDau();});
+$('lon').addEventListener('click',function(){this.hidden=true;});addEventListener('keydown',function(e){if(e.key==='Escape')$('lon').hidden=true;});
+addEventListener('pagehide',function(){dongGiong();thoi();im();});
+
+/* ---------- LUYỆN NÓI bằng chính câu của mình (anh yêu cầu 15/12/2026: vừa phiên dịch vừa rèn nói) ----------
+   Tự nói trước khi thấy đáp án → thấy chỗ mình thiếu → nói theo mẫu → nói lại từ trí nhớ → hẹn ôn 1 · 3 · 7 · 21 · 60 ngày.
+   Câu đã luyện lưu ở máy người học (el_cau), điểm nói ghi vào el_noi như trang Học trực tiếp để màn Hôm nay đếm được. */
+var VUA=[],KH=[1,3,7,21,60];
+function docJ(k,m){try{return JSON.parse(localStorage.getItem(k)||'null')||m;}catch(e){return m;}}function ghiJ(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+function ngay(n){var d=new Date(Date.now()+(n||0)*864e5);return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+function cauLuu(){var c=docJ('el_cau',{});return c&&typeof c==='object'&&!Array.isArray(c)?c:{};}
+function denHan(){var c=cauLuu(),h=ngay();return Object.keys(c).filter(function(k){return c[k]&&c[k].due<=h;}).sort(function(a,b){return c[a].due<c[b].due?-1:1;}).map(function(k){return {en:k,vi:String(c[k].vi||'')};});}
+function hen2(x,ok){var c=cauLuu(),e=c[x.en]||{vi:x.vi,lv:-1};e.lv=ok?Math.min(KH.length-1,e.lv+1):Math.max(0,e.lv-1);var n=ok?KH[e.lv]:1;e.due=ngay(n);c[x.en]=e;var K=Object.keys(c);if(K.length>300){K.sort(function(a,b){return c[a].due<c[b].due?1:-1;});delete c[K[0]];}ghiJ('el_cau',c);return n;}
+/* tách từ, coi dạng rút gọn và dạng đầy đủ là một: I'd = I would, don't = do not */
+var RG={"i'm":'i am',"i'd":'i would',"i'll":'i will',"i've":'i have',"don't":'do not',"doesn't":'does not',"didn't":'did not',"can't":'can not',"cannot":'can not',"isn't":'is not',"aren't":'are not',"it's":'it is',"that's":'that is',"what's":'what is',"where's":'where is',"you're":'you are',"we're":'we are',"they're":'they are',"won't":'will not',"couldn't":'could not',"let's":'let us',"how's":'how is',"who's":'who is',"there's":'there is',"you'd":'you would',"we'd":'we would',"we'll":'we will',"you'll":'you will'};
+var SO={one:'1',two:'2',three:'3',four:'4',five:'5',six:'6',seven:'7',eight:'8',nine:'9',ten:'10'};
+function tachTu(x){var r=[];String(x).split(/\s+/).forEach(function(w,i){var g=w.toLowerCase().replace(/’/g,"'").replace(/[^a-z0-9']/g,'').replace(/^'+|'+$/g,'');if(!g)return;(RG[g]||SO[g]||g).split(' ').forEach(function(p){r.push({w:p,i:i});});});return r;}
+/* so 2 câu bằng chuỗi con chung dài nhất: từ nào của câu mẫu đã có trong câu nói, theo đúng thứ tự */
+function soCau(noi,mau){var a=tachTu(noi),b=tachTu(mau),m=a.length,n=b.length,T=[],i,j;for(i=0;i<=m;i++){T[i]=[];for(j=0;j<=n;j++)T[i][j]=0;}for(i=m-1;i>=0;i--)for(j=n-1;j>=0;j--)T[i][j]=a[i].w===b[j].w?T[i+1][j+1]+1:Math.max(T[i+1][j],T[i][j+1]);
+  var coA={},thieu={},A={};i=j=0;while(j<n){if(i<m&&a[i].w===b[j].w){A[a[i].i]=1;coA[b[j].i]=1;i++;j++;}else if(i<m&&T[i+1][j]>=T[i][j+1])i++;else{thieu[b[j].i]=1;j++;}}return {d:n?Math.round(100*T[0][0]/n):0,thieu:thieu,dung:A,tong:mau.split(/\s+/).length};}
+function veTu(p,cau,ham){cau.split(/\s+/).forEach(function(w,i){if(i)p.appendChild(document.createTextNode(' '));var c=ham(i);p.appendChild(c?el('span',c,w):document.createTextNode(w));});return p;}
+function goiY(x){return x.replace(/([A-Za-z])([A-Za-z'’]*)/g,function(m,a,z){return a+z.replace(/[A-Za-z]/g,'_');});}
+function nutTo(l,chu){var b=el('button','mi lm '+l);b.type='button';b.innerHTML=H.mic;b.appendChild(el('span',null,chu));return b;}
+/* bấm nói: nút đổi đỏ, xong trả chữ nghe được */
+function nghe2(b,l,f){var chu=b.querySelector('span').textContent,tt2=document.querySelector('.noi-tt');if(rec){try{rec.stop();}catch(e){}return;}tt2.textContent='';nghe(l,false,function(s,tin,loi){b.classList.remove('nghe');b.querySelector('span').textContent=chu;if(s){f(s,tin);return;}tt2.textContent=loi==='khong'?'Trình duyệt này chưa nhận giọng nói. Mở bằng Chrome, Edge hoặc Safari.':loi==='not-allowed'||loi==='service-not-allowed'?'Bạn chưa cho phép micro: bấm biểu tượng cạnh địa chỉ trang, chọn Micro, Cho phép.':loi==='network'?'Mạng yếu, chưa nhận được giọng. Bạn thử lại nhé.':loi==='aborted'?'':'Chưa nghe thấy tiếng. Bấm lại rồi nói gần micro hơn.';});if(rec){b.classList.add('nghe');b.querySelector('span').textContent='Đang nghe, chạm để dừng';}}
+function nhaLuyen(){thoi();var k=$('ltk');k.innerHTML='';k.appendChild(el('h2','lh','Luyện nói bằng chính câu bạn cần'));k.appendChild(el('p','lp','Nói ý của bạn bằng tiếng Việt, tự nói lại bằng tiếng Anh, rồi máy mới cho xem câu chuẩn.'));
+  var b=nutTo('vi','Nói một ý bằng tiếng Việt');k.appendChild(b);k.appendChild(el('p','noi-tt'));function y(q){var nt=document.querySelector('.noi-tt');q=themDau(q,'vi');nt.textContent='Đang soạn câu luyện…';moMay('vi','en');dich(q,'vi','en').then(function(r){luyen({en:r.t,vi:q});}).catch(function(){nt.textContent='Chưa dịch được, mạng có thể đang yếu. Bạn thử lại nhé.';});}
+  b.addEventListener('click',function(){nghe2(b,'vi',y);});var f=el('form','o'),o=el('input');f.style.marginTop='4px';o.type='text';o.maxLength=160;o.placeholder='Hoặc gõ ý của bạn';o.setAttribute('aria-label','Gõ ý của bạn bằng tiếng Việt');f.appendChild(o);var g=el('button','ico');g.type='submit';g.innerHTML=H.gui;g.setAttribute('aria-label','Luyện câu này');f.appendChild(g);f.addEventListener('submit',function(e){e.preventDefault();if(o.value.trim())y(o.value.trim());});k.appendChild(f);
+  function nhom(ten,so,L,tu){if(!L.length)return;var h=el('h3','muc',ten);if(so)h.appendChild(el('span',null,'  '+so));k.appendChild(h);var v=el('div','vd');L.forEach(function(x,i){var r=el('button','hc');r.type='button';r.appendChild(el('b',null,x.vi));r.insertAdjacentHTML('beforeend',H.mic);r.addEventListener('click',function(){luyen(x,tu,L.slice(i+1));});v.appendChild(r);});k.appendChild(v);}
+  var h=denHan(),c=cauLuu();nhom('Đến hạn nói lại hôm nay',h.length+' câu',h.slice(0,10),'han');nhom('Từ cuộc nói chuyện vừa rồi','',VUA.filter(function(x){return !c[x.en];}).slice(0,6),'vua');var M=[];SAN.forEach(function(g){g[1].forEach(function(x){if(!c[x[1]])M.push({vi:x[0],en:x[1]});});});nhom('Câu mẫu nên biết','',M.slice(0,h.length?3:5),'mau');$('lt').scrollTop=0;}
+/* một câu đi qua 4 bước */
+function luyen(x,tu,sau){sau=sau||[];var k=$('ltk'),nt;x.vi=x.vi.trim();x.en=x.en.trim();
+  function khung(b){thoi();k.innerHTML='';var o=el('ol','buoc');['Tự nói','So câu','Nói theo','Nhớ lại'].forEach(function(t,i){var li=el('li',i<b?'qua':i===b?'nay':null,t);if(i===b)li.setAttribute('aria-current','step');o.appendChild(li);});k.appendChild(o);k.appendChild(el('p','y',x.vi));$('lt').scrollTop=0;}
+  function phu(){var r=el('div','nut');for(var i=0;i<arguments.length;i++)if(arguments[i])r.appendChild(arguments[i]);k.appendChild(r);return r;}
+  function cho(){nt=el('p','noi-tt');k.appendChild(nt);}function nLoa(){return nutB(H.loa,'Nghe mẫu',function(){doc(x.en,'en');});}function nCham(){return nutB(H.cham,'Chậm',function(){doc(x.en,'en',true);});}
+  function ghi(d,sai){var a=docJ('el_noi',[]);if(!Array.isArray(a))a=[];a.push({d:ngay(),t:0,k:'cau',s:x.en,p:d,x:sai||[]});ghiJ('el_noi',a.slice(-600));}
+  function b1(){khung(0);k.appendChild(el('p','de','Bạn sẽ nói câu này bằng tiếng Anh thế nào?'));var m=nutTo('en','Tự nói bằng tiếng Anh');k.appendChild(m);cho();m.addEventListener('click',function(){nghe2(m,'en',b2);});
+    var g=nutB('','Gợi ý chữ đầu',function(){var d=k.querySelector('.de');d.textContent=goiY(x.en);g.hidden=true;});phu(g,nutB('','Chưa biết, xem mẫu',function(){b3(null);}));}
+  function b2(s){khung(1);var r=soCau(s,x.en);var a=el('div','kh');a.appendChild(el('small',null,'Bạn nói'));a.appendChild(el('p',null,s));var ng=el('p','lp');a.appendChild(ng);k.appendChild(a);
+    /* nói khác mẫu vẫn có thể đúng: dịch ngược câu vừa nói để người học tự thấy người nghe hiểu gì */
+    if(r.d<100)dich(themDau(s,'en'),'en','vi').then(function(y){ng.textContent='Người nghe hiểu: '+y.t;}).catch(function(){});
+    var c=el('div','kh');c.appendChild(el('small',null,r.d===100?'Giống hệt câu mẫu':'Câu mẫu, chỗ bạn chưa có được gạch chân'));c.appendChild(veTu(el('p','de'),x.en,function(i){return r.thieu[i]?'sa':null;}));k.appendChild(c);if(r.d<100)k.appendChild(el('p','lp','Cách nói của bạn khác mẫu chưa chắc là sai. Hãy so nghĩa ở trên.'));
+    phu(nutB('','Nói theo mẫu',function(){b3(null);},' c'),nLoa(),nCham());doc(x.en,'en');}
+  function ketQua(s,che,tiep){var r=soCau(s,x.en),sai=[];x.en.split(/\s+/).forEach(function(w,i){if(r.thieu[i])sai.push(w.replace(/[^A-Za-z0-9'’-]/g,''));});ghi(r.d,sai);tiep(r,s);}
+  function b3(r,s,thuong){khung(2);if(GC[x.en]&&!thuong){var lg=el('div','td lg');lg.appendChild(el('p',null,'Đang mở…'));k.appendChild(lg);napLG().then(function(f){if(k.contains(lg))f(lg,{en:x.en,vi:x.vi,file:GC[x.en][0],ipa:GC[x.en][1]});}).catch(function(){if(k.contains(lg))b3(null,s,1);});phu(nutB('','Che câu, nói từ trí nhớ',function(){b4(null);},' c'));return;}var p=veTu(el('p','de'),x.en,function(i){return r?(r.thieu[i]?'sa':'ok'):null;});k.appendChild(p);if(r)k.appendChild(el('p','lp',r.d>=80?'Rõ '+r.d+'%. Giờ che câu lại và nói từ trí nhớ.':'Rõ '+r.d+'%. Nghe lại từ gạch chân, rồi nói cả câu lần nữa.'));
+    var m=nutTo('en',r?'Nói lại':'Nói theo mẫu');if(r&&r.d>=80){var t=el('button','mi lm vi');t.type='button';t.appendChild(el('span',null,'Che câu, nói từ trí nhớ'));t.addEventListener('click',function(){b4(null);});k.appendChild(t);}else k.appendChild(m);cho();m.addEventListener('click',function(){nghe2(m,'en',function(s){ketQua(s,false,b3);});});phu(nLoa(),nCham(),r&&r.d>=80?nutB('','Nói theo lần nữa',function(){b3(null);}):r?nutB('','Vẫn qua bước sau',function(){b4(null);}):null);if(!r&&!s)doc(x.en,'en');}
+  var lan=0;function b4(r){khung(3);if(!r){k.appendChild(el('p','de',lan?goiY(x.en):'Không nhìn chữ, nói lại cả câu'));var m=nutTo('en','Nói từ trí nhớ');k.appendChild(m);cho();m.addEventListener('click',function(){nghe2(m,'en',function(s){lan++;ketQua(s,true,b4);});});phu(nutB('','Xem lại câu mẫu',function(){b3(null,1);}));return;}
+    k.appendChild(veTu(el('p','de'),x.en,function(i){return r.thieu[i]?'sa':'ok';}));if(r.d<80&&lan<2){k.appendChild(el('p','lp','Nhớ được '+r.d+'%. Thử một lần nữa, có chữ đầu gợi ý.'));phu(nutB('','Nói lại',function(){b4(null);},' c'),nLoa());return;}
+    var ok=r.d>=80,n=hen2(x,ok);k.appendChild(el('p','lp',(ok?'Bạn đã nói được câu này từ trí nhớ. ':'Nhớ được '+r.d+'%. ')+(n===1?'Ngày mai máy hỏi lại câu này.':n+' ngày nữa máy hỏi lại câu này.')));var kt=sau[0];phu(kt?nutB('','Câu tiếp theo',function(){luyen(kt,tu,sau.slice(1));},' c'):null,GC[x.en]?nutB(H.mic,'So giọng lại',function(){b3(null);}):null,nutB('','Về danh sách',nhaLuyen,kt?'':' c'),nLoa());}
+  b1();}
+if(location.hash==='#luyen')setTimeout(function(){chonXem('lt');},0);
+moDau();window._pd={so:soCau,dich:dich,doan:doan,may:MAY,dau:themDau,lech:lechSo};
+})();
+</script>
+</body>
+</html>
