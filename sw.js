@@ -1,6 +1,6 @@
 // Service worker – Đặc Sản Lý Sơn Quê Tôi
 // Mỗi lần sửa trang: tăng số phiên bản CACHE (lyson-v83, v3...) để app trên điện thoại tự cập nhật.
-const CACHE = "lyson-v126";
+const CACHE = "lyson-v127";
 // Ảnh để riêng, KHÔNG xóa khi cập nhật trang: khách quay lại không phải tải lại ảnh (tiết kiệm băng thông).
 // Quy tắc: thay ảnh thì đặt TÊN FILE MỚI, đừng ghi đè ảnh cũ cùng tên.
 const IMG = "lyson-img-1";
@@ -15,7 +15,7 @@ const ASSETS = [
 ];
 
 // Trang học lưu sẵn để máy chủ bận hoặc mất mạng vẫn mở được; thiếu file nào cũng không hỏng việc cài
-const HOC = ["./hoc_tieng_anh.html", "./phien_dich.html", "./hoc_truc_tiep.html", "./tu_dien_v3.js", "./luyen_giong_v3.js"];
+const HOC = ["./hoc_tieng_anh.html", "./phien_dich.html", "./hoc_truc_tiep.html", "./tu_dien_v4.js", "./luyen_giong_v4.js"];
 const nghi = (ms) => new Promise((ok) => setTimeout(ok, ms));
 // GitHub Pages thỉnh thoảng trả 503: chờ một chút rồi gọi lại, tối đa 3 lần
 async function goi(req) {
@@ -61,8 +61,8 @@ self.addEventListener("fetch", (e) => {
         return res;
       });
       mang.catch(() => {});
-      // mạng yếu quá 5 giây mà có bản lưu thì mở bản lưu trước, bản mới tải ngầm cho lần sau
-      const cho = nghi(5000).then(async () => (await luu()) || mang);
+      // có bản lưu thì không bắt người dùng chờ mạng: trang học quá 0,8 giây, trang khác quá 5 giây như cũ là mở bản lưu, bản mới tải ngầm cho lần sau
+      const cho = nghi(/\/(hoc_tieng_anh|hoc_truc_tiep|phien_dich)\.html$/.test(url.pathname) ? 800 : 5000).then(async () => (await luu()) || mang);
       try {
         const res = await Promise.race([mang, cho]);
         if (res.ok || res.type === "opaqueredirect" || res.status < 500) return res;
