@@ -344,6 +344,29 @@ a.bai:hover b{color:var(--cy)}
   <main id="app"><p class="load">Đang tải bài học…</p></main>
   <div class="foot"><span class="lb">Học tiếng Anh cùng Đạt</span><span class="lb" id="ftR"></span></div>
 </div>
+<script id="doi-unit">/* 16/12/2026: Tập 1–6 cũ thành 3 tập theo unit. Chuyển tiến độ theo từng TỪ, chạy đúng một lần; lịch ôn el_srs lưu theo từ nên không mất. */
+(function(){
+var MOI={"4":2,"5":2,"6":3};
+/* link cũ của tập đã bỏ */
+var q=/[?&]tap=0*([456])(?=&|$)/.exec(location.search),h=/^#tap-0*([456])$/.exec(location.hash);
+try{if(q)history.replaceState(null,'',location.pathname+'?tap='+MOI[q[1]]);else if(h)history.replaceState(null,'',location.pathname+location.search+'#tap-'+MOI[h[1]]);}catch(e){}
+try{
+if(localStorage.getItem('el_doi_unit'))return;
+var TU={"1":["Announce","Conference","Prepare","Brochure","Need","Order","Include","Complete","Hurry","Comma","Whole","Extreme","Certain","Complaint","Contact","Blame","Argue","Admit","Reason","Discuss","Apologize","Postcard","Stamp","Additional","Agree","Confirm","Convince","Interact","Approve","Hint","Brief"],"2":["Recent","Survey","Questionnaire","Paragraph","Material","Initial","Respond","Guess","Trick","Almost","Vowel","Idiom","Mention","Shout","Phase","Interrupt","Express","Scream","Tension","Insist","Emphasize","Inquiry","Issue","Quote","Imply","Warn","Inform","Despite","Reflect","Confidence","Predict","Persuade","Urge"],"3":["Invite","Annual","Speech","Forget","Remind","Address","Advice","Purpose","Several","Borrow","Underline","Diary","Appear","Remember","Matter","Depress","Later","Therefore","Rumor","Deny","Conversation","Claim","Client","Bother","Applause","Appointment","Obtain","Possess","Translate","Symbol"]},doc=function(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}},cu={},biet={},xong={},luc=0,co=false,i,n;
+for(i=1;i<=6;i++){var s=doc('el_hoc_00'+i);if(s){co=true;cu[i]=s;(s.hoc||[]).forEach(function(w){biet[w]=1;});xong[i]=s.xong;luc=Math.max(luc,s.luc||0);}}
+var t8=doc('el_hoc_008');if(t8&&co)(t8.hoc||[]).forEach(function(w){biet[w]=1;});
+if(co){
+/* giữ bản gốc để khôi phục được */
+localStorage.setItem('el_hoc_cu_1_6',JSON.stringify(cu));
+for(n=1;n<=3;n++){var hoc=TU[n].filter(function(w){return biet[w];});
+if(hoc.length){var m={hoc:hoc,cham:{}};if(luc)m.luc=luc;if(hoc.length===TU[n].length)m.xong=new Date().toISOString().slice(0,10);localStorage.setItem('el_hoc_00'+n,JSON.stringify(m));}
+else localStorage.removeItem('el_hoc_00'+n);}
+for(i=4;i<=6;i++)localStorage.removeItem('el_hoc_00'+i);
+var S=doc('el_srs');if(S){var V={};for(n=1;n<=3;n++)TU[n].forEach(function(w){V[w]=n;});for(var w in S)if(S[w]&&S[w].t<=6&&V[w])S[w].t=V[w];localStorage.setItem('el_srs',JSON.stringify(S));}
+}
+localStorage.setItem('el_doi_unit','1');
+}catch(e){}
+})();</script>
 <script>
 (function(){
 "use strict";
