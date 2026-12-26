@@ -2201,7 +2201,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.22</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.23</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -2524,14 +2524,26 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
       .catch(function(){nut.disabled=false;nut.textContent=cu;if(w)w.close();note("Chưa mở được file (mạng yếu).");});}
     /* v2.20 (26/12/2026), v2.21 thêm phần mềm bóc tách: tệp HTML nén gzip gửi từ Apps Script, chỉ khi đã đăng nhập; mở ở tab mới, không có link công khai */
     function tenPm(f){return f.loai==="adp"?{n:"phần mềm BÓC TÁCH",b:"📐 BÓC TÁCH · BOM, list cắt, bản vẽ cửa",p:" · bản xem, sửa không ghi về máy"}:{n:"phần mềm TÍNH KẾT CẤU",b:"🧮 TÍNH KẾT CẤU · bền, võng, neo",p:""};}
-    function moPm(f,nut){var w=null;try{w=window.open("","_blank");if(w){w.document.title="Đang mở phần mềm";w.document.body.textContent="Đang mở "+tenPm(f).n+", khoảng 10 đến 30 giây…";}}catch(e){}
-      var cu=nut.textContent;nut.disabled=true;nut.textContent="Đang mở…";function xong(){nut.disabled=false;nut.textContent=cu;}
-      goi({act:"save_file",id:f.id}).then(function(j){if(!j.ok||!j.gz){if(w)w.close();xong();note(j.loi==="khong_co"?"Có bản mới hơn, bấm Tải lại.":"Chưa mở được phần mềm.");return;}
-        if(typeof DecompressionStream==="undefined"){if(w)w.close();xong();note("Trình duyệt cũ quá, hãy cập nhật Chrome hoặc Edge.");return;}
-        var s=atob(j.gz),u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);
-        return new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("gzip"))).text().then(function(t){xong();
+    /* v2.23 mở nhanh: tải xong thì giữ bản gzip ĐÃ MÃ HOÁ (AES-GCM) trong IndexedDB; chìa f.khoa máy chủ chỉ gửi khi còn phiên quản trị. Bản mới (f.dau đổi) thì tải lại, đè bản cũ */
+    function khoPm(){return new Promise(function(ok,no){var q=indexedDB.open("save_pm",1);q.onupgradeneeded=function(){q.result.createObjectStore("f");};q.onsuccess=function(){ok(q.result);};q.onerror=function(){no(q.error);};});}
+    function b64u(s){s=atob(s);var u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u;}
+    function chiaPm(f){return crypto.subtle.importKey("raw",b64u(f.khoa),"AES-GCM",false,["encrypt","decrypt"]);}
+    function docPm(f){if(!f.dau||!f.khoa||!window.indexedDB||!window.crypto||!crypto.subtle)return Promise.resolve(null);
+      return khoPm().then(function(db){return new Promise(function(ok,no){var q=db.transaction("f").objectStore("f").get(f.loai||"ttkc");q.onsuccess=function(){db.close();ok(q.result);};q.onerror=function(){db.close();no(q.error);};});})
+        .then(function(x){if(!x||x.dau!==f.dau)return null;return chiaPm(f).then(function(c){return crypto.subtle.decrypt({name:"AES-GCM",iv:x.iv},c,x.du);}).then(function(b){return new Uint8Array(b);});}).catch(function(){return null;});}
+    function catPm(f,u){if(!f.dau||!f.khoa||!window.indexedDB||!window.crypto||!crypto.subtle)return;var iv=crypto.getRandomValues(new Uint8Array(12));
+      chiaPm(f).then(function(c){return crypto.subtle.encrypt({name:"AES-GCM",iv:iv},c,u);}).then(function(b){return khoPm().then(function(db){var g=db.transaction("f","readwrite");g.objectStore("f").put({dau:f.dau,iv:iv,du:b},f.loai||"ttkc");g.oncomplete=g.onabort=function(){db.close();};});}).catch(function(){});}
+    function moPm(f,nut){if(!tk()){note("Đăng nhập quản trị xong mới mở được.");return;}var w=null,t0=Date.now(),dem=0,loiCho="Đang mở "+tenPm(f).n;try{w=window.open("","_blank");if(w){w.document.title="Đang mở phần mềm";w.document.body.style.cssText="font:16px system-ui;padding:24px";w.document.body.textContent=loiCho+"…";}}catch(e){}
+      var cu=nut.textContent;nut.disabled=true;nut.textContent="Đang mở…";
+      function xong(){clearInterval(dem);nut.disabled=false;nut.textContent=cu;}
+      function hien(u){return new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("gzip"))).text().then(function(t){xong();
           var url=URL.createObjectURL(new Blob([t],{type:"text/html;charset=utf-8"}));
-          if(w){w.location.href=url;}else{var a=document.createElement("a");a.href=url;a.target="_blank";a.textContent="Bấm vào đây để mở phần mềm";a.className="btn";nut.parentNode.appendChild(a);note("Trình duyệt chặn cửa sổ mới. Bấm nút vừa hiện để mở.");}});})
+          if(w){w.location.href=url;}else{var a=document.createElement("a");a.href=url;a.target="_blank";a.textContent="Bấm vào đây để mở phần mềm";a.className="btn";nut.parentNode.appendChild(a);note("Trình duyệt chặn cửa sổ mới. Bấm nút vừa hiện để mở.");}});}
+      if(typeof DecompressionStream==="undefined"){if(w)w.close();xong();note("Trình duyệt cũ quá, hãy cập nhật Chrome hoặc Edge.");return;}
+      docPm(f).then(function(u){if(u)return hien(u);
+        dem=setInterval(function(){try{if(w&&!w.closed)w.document.body.textContent=loiCho+", đang tải lần đầu… "+Math.round((Date.now()-t0)/1000)+" giây. Lần sau mở nhanh hơn.";}catch(e){}},1000);
+        return goi({act:"save_file",id:f.id}).then(function(j){if(!j.ok||!j.gz){if(w)w.close();xong();note(j.loi==="khong_co"?"Có bản mới hơn, bấm Tải lại.":"Chưa mở được phần mềm.");return;}
+          var g=b64u(j.gz);return hien(g).then(function(){catPm(f,g);});});})
       .catch(function(){if(w)w.close();xong();note("Chưa mở được phần mềm (mạng yếu).");});}
     function dongPm(f){var r=document.createElement("div");r.className="sv-r";var t=document.createElement("div");t.className="sv-t";var b=document.createElement("b");b.textContent=tenPm(f).b;var m=document.createElement("small");m.textContent="Bản "+f.ban+" · "+f.t+" · "+kb(f.kb)+tenPm(f).p;t.appendChild(b);t.appendChild(m);r.appendChild(t);var g=document.createElement("div");g.className="sv-b";var o=document.createElement("button");o.type="button";o.className="btn";o.textContent="Mở";o.addEventListener("click",function(){moPm(f,o);});g.appendChild(o);r.appendChild(g);bd.appendChild(r);}
     function tai(){bd.textContent="Đang tải…";goi({act:"save"}).then(function(j){bd.innerHTML="";
@@ -2545,7 +2557,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
     k.addEventListener("click",function(){if(!tk()){note("Đăng nhập quản trị xong mới mở được SAVE.");return;}tai();if(dl.showModal)dl.showModal();else dl.setAttribute("open","");});
     $("admSaveReload").addEventListener("click",tai);$("admSaveClose").addEventListener("click",function(){dl.close();});})();
   function vao(t,a){try{sessionStorage.setItem(KEY,t);}catch(e){}R.classList.add("adm");bar.hidden=false;doBar();ganMat();if(a)apDung(a);taiFb(true);}
-  function ra(het){var t=tk();try{sessionStorage.removeItem(KEY);}catch(e){}R.classList.remove("adm");$("admBar").hidden=true;var sl=$("admSheet");sl.hidden=true;sl.removeAttribute("href");var kl=$("admKho");if(kl){kl.setAttribute("href","#");kl.removeAttribute("data-ok");}
+  function ra(het){var sb=document.getElementById("admSaveBody"),sd=document.getElementById("admSave");if(sb)sb.textContent="";if(sd&&sd.open)sd.close();var t=tk();try{sessionStorage.removeItem(KEY);}catch(e){}R.classList.remove("adm");$("admBar").hidden=true;var sl=$("admSheet");sl.hidden=true;sl.removeAttribute("href");var kl=$("admKho");if(kl){kl.setAttribute("href","#");kl.removeAttribute("data-ok");}
     ["admFb","admMuc"].forEach(function(i){var d=$(i);if(d&&d.open)d.close();});
     if(t&&!het)fetch(API,{method:"POST",body:JSON.stringify({act:"logout",token:t})}).catch(function(){});
     baoTop(het?"Phiên quản trị đã hết hạn, anh đăng nhập lại nhé.":"Đã thoát chế độ quản trị.");}
