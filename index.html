@@ -2201,7 +2201,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.20</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.21</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -2522,8 +2522,9 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
         if(w&&!tai){w.location.href=url;}else{var a=document.createElement("a");a.href=url;a.download=j.ten||f.ten;document.body.appendChild(a);a.click();a.remove();if(tai===2)note("Đã tải PDF về máy. Bấm \"Mở\" ở thông báo tải xuống để xem.");}
         setTimeout(function(){URL.revokeObjectURL(url);},120000);})
       .catch(function(){nut.disabled=false;nut.textContent=cu;if(w)w.close();note("Chưa mở được file (mạng yếu).");});}
-    /* v2.20 (26/12/2026): phần mềm tính kết cấu – tệp HTML nén gzip gửi từ Apps Script, chỉ khi đã đăng nhập; mở ở tab mới, không có link công khai */
-    function moPm(f,nut){var w=null;try{w=window.open("","_blank");if(w){w.document.title="Đang mở phần mềm";w.document.body.textContent="Đang mở phần mềm tính kết cấu, khoảng 10 đến 30 giây…";}}catch(e){}
+    /* v2.20 (26/12/2026), v2.21 thêm phần mềm bóc tách: tệp HTML nén gzip gửi từ Apps Script, chỉ khi đã đăng nhập; mở ở tab mới, không có link công khai */
+    function tenPm(f){return f.loai==="adp"?{n:"phần mềm bóc tách nhôm kính",b:"📐 Phần mềm bóc tách nhôm kính (ADP Bóc Tách PM)",p:" · bản xem, sửa không ghi về máy"}:{n:"phần mềm tính kết cấu",b:"🧮 Phần mềm tính kết cấu nhôm kính",p:""};}
+    function moPm(f,nut){var w=null;try{w=window.open("","_blank");if(w){w.document.title="Đang mở phần mềm";w.document.body.textContent="Đang mở "+tenPm(f).n+", khoảng 10 đến 30 giây…";}}catch(e){}
       var cu=nut.textContent;nut.disabled=true;nut.textContent="Đang mở…";function xong(){nut.disabled=false;nut.textContent=cu;}
       goi({act:"save_file",id:f.id}).then(function(j){if(!j.ok||!j.gz){if(w)w.close();xong();note(j.loi==="khong_co"?"Có bản mới hơn, bấm Tải lại.":"Chưa mở được phần mềm.");return;}
         if(typeof DecompressionStream==="undefined"){if(w)w.close();xong();note("Trình duyệt cũ quá, hãy cập nhật Chrome hoặc Edge.");return;}
@@ -2532,7 +2533,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
           var url=URL.createObjectURL(new Blob([t],{type:"text/html;charset=utf-8"}));
           if(w){w.location.href=url;}else{var a=document.createElement("a");a.href=url;a.target="_blank";a.textContent="Bấm vào đây để mở phần mềm";a.className="btn";nut.parentNode.appendChild(a);note("Trình duyệt chặn cửa sổ mới. Bấm nút vừa hiện để mở.");}});})
       .catch(function(){if(w)w.close();xong();note("Chưa mở được phần mềm (mạng yếu).");});}
-    function dongPm(f){var r=document.createElement("div");r.className="sv-r";var t=document.createElement("div");t.className="sv-t";var b=document.createElement("b");b.textContent="🧮 Phần mềm tính kết cấu nhôm kính";var m=document.createElement("small");m.textContent="Bản "+f.ban+" · "+f.t+" · "+kb(f.kb);t.appendChild(b);t.appendChild(m);r.appendChild(t);var g=document.createElement("div");g.className="sv-b";var o=document.createElement("button");o.type="button";o.className="btn";o.textContent="Mở";o.addEventListener("click",function(){moPm(f,o);});g.appendChild(o);r.appendChild(g);bd.appendChild(r);}
+    function dongPm(f){var r=document.createElement("div");r.className="sv-r";var t=document.createElement("div");t.className="sv-t";var b=document.createElement("b");b.textContent=tenPm(f).b;var m=document.createElement("small");m.textContent="Bản "+f.ban+" · "+f.t+" · "+kb(f.kb)+tenPm(f).p;t.appendChild(b);t.appendChild(m);r.appendChild(t);var g=document.createElement("div");g.className="sv-b";var o=document.createElement("button");o.type="button";o.className="btn";o.textContent="Mở";o.addEventListener("click",function(){moPm(f,o);});g.appendChild(o);r.appendChild(g);bd.appendChild(r);}
     function tai(){bd.textContent="Đang tải…";goi({act:"save"}).then(function(j){bd.innerHTML="";
       if(!j.ok){bd.textContent=j.loi==="bad"?"Máy chủ chưa cập nhật phần SAVE (Apps Script cần Triển khai bản mới).":"Chưa tải được danh sách.";return;}
       (j.pm||[]).forEach(dongPm);var fs=j.files||[];if(!fs.length){if(!(j.pm||[]).length)bd.textContent="Chưa có file nào.";return;}
