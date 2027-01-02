@@ -6,14 +6,12 @@
 <!-- (trang web Lý Sơn) v2.4 NHÁP 09/12/2026: "Học trực tiếp" – bài học tương tác theo đúng các bước + tông màu video EL tập 10+ (kiểu PA3, /kieuchu than chì).
      Dữ liệu: videos/el/bai/tap_NNN.json (xuat_bai_hoc_web.ps1 xuất từ pa3.json). Tiến độ học lưu trên máy khách (localStorage el_hoc_NNN), không gửi đi đâu.
      Giọng: từ = file videos/el/am/<slug>.mp3; câu = giọng đọc của trình duyệt. Nói theo: nhận giọng của trình duyệt (Chrome gửi âm thanh tới máy chủ Google) – chỉ khi khách bấm 🎤. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://abacus.jasoncameron.dev; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://abacus.jasoncameron.dev; base-uri 'self'; form-action 'none'">
 <title>Học trực tiếp – Học tiếng Anh cùng Đạt</title>
 <meta name="description" content="Học từ vựng tiếng Anh trực tiếp trên trang: ôn cách quãng, đoán trước, thẻ từ có phiên âm, hội thoại, nói theo, đố nhanh – cùng Đạt và Lan.">
 <meta name="theme-color" content="#1E1E20">
 <link rel="icon" href="icons/logo-v3-32.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&display=swap">
+<style id="phong">/* phông để trên web mình (02/01/2027), giấy phép OFL: chu/GIAY_PHEP.txt */@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:400;font-display:swap;src:url(chu/bvp_400_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:500;font-display:swap;src:url(chu/bvp_500_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:700;font-display:swap;src:url(chu/bvp_700_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:800;font-display:swap;src:url(chu/bvp_800_v1.woff2) format("woff2")}@font-face{font-family:"JetBrains Mono";font-weight:500 700;font-display:swap;src:url(chu/jbm_v1.woff2) format("woff2")}</style>
 <style>
 :root{--bg:#1E1E20;--pan:#28292C;--pan2:#2F3034;--bd:#38393E;--tx:#EDEDEF;--mu:#9A9BA3;
  --red:#A9474F;--red2:#7E343B;--red3:#C97A80;--tea:#3F7E78;--tea2:#2F5F5B;--tea3:#88AAA6;

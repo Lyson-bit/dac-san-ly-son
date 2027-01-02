@@ -1,0 +1,11 @@
+Phông chữ dùng trên trang, rút gọn (giữ chữ Việt, Anh, số, dấu câu) từ bản gốc. Giấy phép SIL Open Font License 1.1: https://openfontlicense.org
+
+Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro)
+Be Vietnam Pro
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
+
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+JetBrains Mono
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL
+https://scripts.sil.org/OFL

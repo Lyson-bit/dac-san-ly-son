@@ -7,6 +7,7 @@
      CSP: chỉ chạy mã của chính trang, phông Google; video, ảnh, dữ liệu cùng nguồn. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://abacus.jasoncameron.dev https://script.google.com https://script.googleusercontent.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Học tiếng Anh cùng Đạt – Đặc Sản Lý Sơn</title>
+<link rel="preload" href="videos/el/danh_sach.json" as="fetch" crossorigin="anonymous">
 <meta name="description" content="Mỗi ngày một tập phim ngắn: Minh và Lan ở quán cà phê, chêm từ tiếng Anh mới, Tép ôn lại có phiên âm. Trên trang Đặc Sản Lý Sơn Quê Tôi.">
 <meta name="theme-color" content="#1E1E20">
 <link rel="icon" href="icons/logo-v3-32.png">
@@ -37,8 +38,7 @@ localStorage.setItem('el_doi_unit','1');
 <script>/* v2.0 (09/12/2026): nền than chì (/kieuchu) mặc định, khách chọn "Sáng" ở trang chủ thì theo */document.documentElement.setAttribute("data-theme","dark");try{var n=localStorage.getItem("lsd_nen");if(n==="light")document.documentElement.setAttribute("data-theme","light");var c=localStorage.getItem("lsd_co");if(["87.5","112.5","125","137.5"].indexOf(c)>=0)document.documentElement.style.fontSize=c+"%"}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&display=swap"></noscript>
+<style id="phong">/* phông để trên web mình (02/01/2027), giấy phép OFL: chu/GIAY_PHEP.txt */@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:400;font-display:swap;src:url(chu/bvp_400_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:500;font-display:swap;src:url(chu/bvp_500_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:600;font-display:swap;src:url(chu/bvp_600_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:700;font-display:swap;src:url(chu/bvp_700_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:800;font-display:swap;src:url(chu/bvp_800_v1.woff2) format("woff2")}@font-face{font-family:"JetBrains Mono";font-weight:500 700;font-display:swap;src:url(chu/jbm_v1.woff2) format("woff2")}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@1,500&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#F3F5F1; --surface:#FFFFFF; --fg:#1E2422; --muted:#5B6662; --line:#D7DDD7;

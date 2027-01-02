@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.youtube.com https://s.ytimg.com; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://www.google.com https://maps.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://api.met.no https://abacus.jasoncameron.dev https://script.google.com https://script.googleusercontent.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; frame-src 'self' https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://api.met.no https://abacus.jasoncameron.dev https://script.google.com https://script.googleusercontent.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Tỏi cô đơn, tỏi nhiều tép, hành tím và hải sản khô đảo Lý Sơn. Đặt hàng qua Zalo 0363 594 167.">
@@ -48,8 +48,7 @@ try{var lsdAn=JSON.parse(localStorage.getItem("lsd_an")||"[]");if(lsdAn&&lsdAn.l
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v1.77: Fraunces cố định cỡ quang học (opsz 48 chữ đứng, 24 chữ nghiêng), bỏ Fraunces 500 đứng không dùng: phông nhẹ ~45%. v1.68: font tải không chặn hiển thị (media=print → all khi tải xong); bỏ Dancing Script 700 vì chữ "Đặc Sản Lý Sơn" trên ảnh bìa đã gỡ -->
 <!-- v2.0 (09/12/2026, /kieuchu): bỏ Fraunces; tiêu đề Be Vietnam Pro 800, nhãn + số JetBrains Mono -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&family=Dancing+Script:wght@400&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=JetBrains+Mono:wght@500;700&family=Dancing+Script:wght@400&display=swap"></noscript>
+<style id="phong">/* phông để trên web mình (02/01/2027), giấy phép OFL: chu/GIAY_PHEP.txt */@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:400;font-display:swap;src:url(chu/bvp_400_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:500;font-display:swap;src:url(chu/bvp_500_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:600;font-display:swap;src:url(chu/bvp_600_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:700;font-display:swap;src:url(chu/bvp_700_v1.woff2) format("woff2")}@font-face{font-family:"Be Vietnam Pro";font-style:normal;font-weight:800;font-display:swap;src:url(chu/bvp_800_v1.woff2) format("woff2")}@font-face{font-family:"JetBrains Mono";font-weight:500 700;font-display:swap;src:url(chu/jbm_v1.woff2) format("woff2")}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@1,500&family=Dancing+Script:wght@400&display=swap" media="print" onload="this.media='all'">
 <style>
 /* v1.81: mục nằm dưới màn hình chưa cần vẽ thì trình duyệt bỏ qua tính bố cục (trang dài ~25 000 px, máy yếu khựng ~300 ms lúc mở). Không áp cho #nhac (trình phát YouTube chạy nền). */
 main>section:not(#nhac){content-visibility:auto;contain-intrinsic-size:auto 900px}
@@ -2201,7 +2200,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.25</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.26</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -3020,13 +3019,33 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
   }
   function setPlaying(on){isPlaying=on;ui();}
   function showSong(i){var s=songs[i];nowTitle.textContent=s.t;nowArtist.textContent=s.a;miniTitle.textContent=s.t+" · "+s.a;}
-  function loadApi(cb){
-    if(window.YT&&YT.Player){cb();return;}
-    pending=cb;if(apiLoading)return;apiLoading=true;
-    window.onYouTubeIframeAPIReady=function(){if(pending)pending();};
-    var sc=document.createElement("script");sc.src="https://www.youtube.com/iframe_api";
-    sc.onerror=function(){apiLoading=false;musicMsg.textContent="Chưa tải được trình phát. Kiểm tra mạng rồi bấm lại.";};
-    document.head.appendChild(sc);
+  /* 02/01/2027 (anh dặn: không chạy mã ngoài tự đổi): không nạp iframe_api của YouTube nữa. Khung nhạc nằm trong iframe có sandbox,
+     trang chỉ gửi lệnh và nhận số (giây, trạng thái) qua postMessage, không dòng mã nào của YouTube chạy trong trang này. */
+  var YTG="https://www.youtube-nocookie.com";
+  function KhungNhac(o){
+    var f=document.createElement("iframe"),T=this,i={s:-1,t:0,d:0,luc:0},ok=false,hoi=null,lan=0;
+    var q=[];for(var k in o.playerVars)q.push(k+"="+o.playerVars[k]);
+    f.id="ytHolder";f.title="Trình phát nhạc YouTube";f.width=640;f.height=360;f.setAttribute("frameborder","0");f.referrerPolicy="strict-origin-when-cross-origin";
+    f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.setAttribute("allowfullscreen","");f.setAttribute("sandbox","allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox");
+    f.src=YTG+"/embed/"+encodeURIComponent(o.videoId)+"?enablejsapi=1&origin="+encodeURIComponent(location.origin)+"&widgetid=1&"+q.join("&");
+    function gui(m){m.id=1;m.channel="widget";if(f.contentWindow)f.contentWindow.postMessage(JSON.stringify(m),YTG);}
+    function lenh(h,a){gui({event:"command",func:h,args:a||[]});}
+    function doi(s){if(typeof s!=="number"||s===i.s)return;i.s=s;i.luc=Date.now();o.events.onStateChange({data:s,target:T});}
+    function nhan(e){
+      if(e.source!==f.contentWindow||e.origin!==YTG||typeof e.data!=="string")return;
+      var m;try{m=JSON.parse(e.data);}catch(x){return;}if(!m||typeof m!=="object")return;
+      var v=m.info;if(!ok){ok=true;clearInterval(hoi);["onStateChange","onError"].forEach(function(x){lenh("addEventListener",[x]);});setTimeout(function(){o.events.onReady({target:T});},0);}
+      if(m.event==="onStateChange")doi(v);
+      else if(m.event==="onError")o.events.onError({data:v,target:T});
+      else if(v&&typeof v==="object"){if(typeof v.currentTime==="number"){i.t=v.currentTime;i.luc=Date.now();}if(typeof v.duration==="number")i.d=v.duration;doi(v.playerState);}
+    }
+    window.addEventListener("message",nhan);
+    /* khung chưa trả lời thì chào lại; 15 giây vẫn im (mất mạng, bị chặn) thì gỡ khung để bấm lại được */
+    hoi=setInterval(function(){if(++lan>60){clearInterval(hoi);window.removeEventListener("message",nhan);f.remove();o.hong();return;}gui({event:"listening"});},250);
+    T.playVideo=function(){lenh("playVideo");};T.pauseVideo=function(){lenh("pauseVideo");};T.mute=function(){lenh("mute");};T.unMute=function(){lenh("unMute");};
+    T.setVolume=function(v){lenh("setVolume",[v]);};T.seekTo=function(g,x){i.t=g;i.luc=Date.now();lenh("seekTo",[g,x]);};T.loadVideoById=function(v){i.t=(v&&v.startSeconds)||0;i.luc=Date.now();lenh("loadVideoById",[v]);};
+    T.getPlayerState=function(){return i.s;};T.getDuration=function(){return i.d;};T.getCurrentTime=function(){return i.s===1?Math.min(i.d||1e9,i.t+(Date.now()-i.luc)/1000):i.t;};
+    o.cho.appendChild(f);
   }
   /* Tạo trình phát một lần. Mở trang là phát ngay ở chế độ tắt tiếng (trình duyệt cho phép), chạm lần đầu thì bật tiếng */
   /* v1.67: điện thoại (màn cảm ứng) không phát ngầm lúc còn tắt tiếng – video chạy ngầm làm nóng máy mà khách chưa nghe được; chạm lần đầu unmute() mới phát */
@@ -3039,9 +3058,9 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
     if(e.intersectionRatio>=.5&&!seen50){seen50=true;if(ytReady&&muted&&!isPlaying&&autoOk()){try{yt.playVideo();}catch(x){}}}
   });},{threshold:[.5]}).observe(screen);}
   function makePlayer(idx){
-    var holder=document.createElement("div");holder.id="ytHolder";screen.appendChild(holder);
+
     var quiet=muted&&!autoOk();
-    yt=new YT.Player("ytHolder",{host:"https://www.youtube-nocookie.com",videoId:songs[idx].id,
+    yt=new KhungNhac({cho:screen,hong:function(){yt=null;musicMsg.textContent="Chưa tải được trình phát. Kiểm tra mạng rồi bấm lại.";},videoId:songs[idx].id,
       playerVars:{autoplay:quiet?0:1,mute:muted?1:0,playsinline:1,rel:0,modestbranding:1},
       events:{
         onReady:function(e){
@@ -3063,7 +3082,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
     cur=i;wantPlay=true;showSong(i);musicMsg.textContent="Đang mở bài…";renderList();
     if(ytReady){yt.loadVideoById(songs[i].id);return;}
     if(yt)return; /* đang tạo, onReady sẽ phát bài cur */
-    loadApi(function(){if(!yt)makePlayer(cur);});
+    makePlayer(cur);
   }
   /* Bật tiếng – phải gọi trong lúc khách chạm/bấm thì điện thoại mới cho có tiếng */
   function unmute(){
@@ -3146,7 +3165,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
     AUTO_EVT.forEach(function(t){document.addEventListener(t,firstTouch,true);});
     cur=0;showSong(0);renderList();ui();
     /* Tăng tốc (v1.64): trình phát YouTube nặng ~1–2 MB, nên chỉ tải sau khi trang hiện xong 2,5 giây (khách chạm sớm hơn thì unmute() tự mở ngay) */
-    var startYT=function(){if(!yt&&!apiLoading)loadApi(function(){if(!yt)makePlayer(cur);});};
+    var startYT=function(){if(!yt)makePlayer(cur);};
     /* v1.67: điện thoại tải trình phát trễ hơn (5 giây) và chỉ "xếp sẵn" bài, không phát ngầm khi tắt tiếng (xem makePlayer) */
     var dly=COARSE?5000:2500;
     if(document.readyState==="complete")setTimeout(startYT,dly);else window.addEventListener("load",function(){setTimeout(startYT,dly);});
