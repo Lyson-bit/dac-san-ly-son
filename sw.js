@@ -1,6 +1,6 @@
 // Service worker – Đặc Sản Lý Sơn Quê Tôi
 // Mỗi lần sửa trang: tăng số phiên bản CACHE (lyson-v83, v3...) để app trên điện thoại tự cập nhật.
-const CACHE = "lyson-v132";
+const CACHE = "lyson-v133";
 // Ảnh để riêng, KHÔNG xóa khi cập nhật trang: khách quay lại không phải tải lại ảnh (tiết kiệm băng thông).
 // Quy tắc: thay ảnh thì đặt TÊN FILE MỚI, đừng ghi đè ảnh cũ cùng tên.
 const IMG = "lyson-img-1";
@@ -35,7 +35,7 @@ self.addEventListener("install", (e) => {
 self.addEventListener("activate", (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== IMG).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== IMG && k !== "lyson-nghe-1").map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -48,6 +48,8 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== self.location.origin && !/fonts\.(googleapis|gstatic)\.com$|cdnjs\.cloudflare\.com$/.test(url.hostname)) return;
   // Video (videos/*.mp4): để trình duyệt tự tải theo đoạn (Range), không qua bộ nhớ đệm, iPhone phát được
   if (url.pathname.indexOf("/videos/") >= 0) return;
+  // Bộ nghe trong máy (nghe/*.bin, 73 MB): trang Phiên dịch tự tải, tự kiểm mã băm và tự cất ở kho lyson-nghe-1
+  if (url.pathname.indexOf("/nghe/") >= 0) return;
 
   // Trang HTML: lấy bản mới từ mạng, mất mạng thì dùng bản đã lưu.
   // Trang chủ lưu vào "./index.html"; trang khác (hanh_trinh_3d.html) lưu theo đúng địa chỉ của nó,
