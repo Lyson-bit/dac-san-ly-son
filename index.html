@@ -2200,7 +2200,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.26</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.27</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -3034,6 +3034,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
     function nhan(e){
       if(e.source!==f.contentWindow||e.origin!==YTG||typeof e.data!=="string")return;
       var m;try{m=JSON.parse(e.data);}catch(x){return;}if(!m||typeof m!=="object")return;
+      if(m.event==="readyToListen"){if(!ok)gui({event:"listening"});return;}
       var v=m.info;if(!ok){ok=true;clearInterval(hoi);["onStateChange","onError"].forEach(function(x){lenh("addEventListener",[x]);});setTimeout(function(){o.events.onReady({target:T});},0);}
       if(m.event==="onStateChange")doi(v);
       else if(m.event==="onError")o.events.onError({data:v,target:T});
