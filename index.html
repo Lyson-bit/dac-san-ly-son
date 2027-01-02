@@ -2201,7 +2201,7 @@ Lý Sơn chờ bạn! 💙</div>
       <a href="#dat-hang">Đặt hàng</a>
     </nav>
     <p class="foot-bottom">Giá và hàng có sẵn thay đổi theo mùa vụ. Công dụng của tỏi nêu trên trang là kinh nghiệm dân gian, không thay thế thuốc chữa bệnh. Người bán không gửi link hay file cài đặt qua tin nhắn.</p>
-    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.23</span>_<span id="visits">…</span></p>
+    <p class="ver" title="Phiên bản trang _ số người đã truy cập (mỗi máy tính 1 lần)">Version: <span id="verNo">2.25</span>_<span id="visits">…</span></p>
   </div>
 </footer>
 <!-- v1.89: CSS đàn cá (trước nằm ở đây) đã dời lên <head> – để cuối trang thì khung cá đầu trang chưa có kiểu, chiếm chỗ rồi co lại làm cả đầu trang nhảy -->
@@ -2523,7 +2523,7 @@ function caBoi(cv,O){O=O||{};if(!cv||!cv.getContext)return;var x=cv.getContext('
         setTimeout(function(){URL.revokeObjectURL(url);},120000);})
       .catch(function(){nut.disabled=false;nut.textContent=cu;if(w)w.close();note("Chưa mở được file (mạng yếu).");});}
     /* v2.20 (26/12/2026), v2.21 thêm phần mềm bóc tách: tệp HTML nén gzip gửi từ Apps Script, chỉ khi đã đăng nhập; mở ở tab mới, không có link công khai */
-    function tenPm(f){return f.loai==="adp"?{n:"phần mềm BÓC TÁCH",b:"📐 BÓC TÁCH · BOM, list cắt, bản vẽ cửa",p:" · bản xem, sửa không ghi về máy"}:{n:"phần mềm TÍNH KẾT CẤU",b:"🧮 TÍNH KẾT CẤU · bền, võng, neo",p:""};}
+    function tenPm(f){return f.loai==="nghebe"?{n:"NGHE BÉ",b:"👶 NGHE BÉ · khóc, cười, ê a, ăn uống theo tuổi",p:" · nghe ngay trong máy, không gửi âm thanh"}:f.loai==="adp"?{n:"phần mềm BÓC TÁCH",b:"📐 BÓC TÁCH · BOM, list cắt, bản vẽ cửa",p:" · bản xem, sửa không ghi về máy"}:{n:"phần mềm TÍNH KẾT CẤU",b:"🧮 TÍNH KẾT CẤU · bền, võng, neo",p:""};}
     /* v2.23 mở nhanh: tải xong thì giữ bản gzip ĐÃ MÃ HOÁ (AES-GCM) trong IndexedDB; chìa f.khoa máy chủ chỉ gửi khi còn phiên quản trị. Bản mới (f.dau đổi) thì tải lại, đè bản cũ */
     function khoPm(){return new Promise(function(ok,no){var q=indexedDB.open("save_pm",1);q.onupgradeneeded=function(){q.result.createObjectStore("f");};q.onsuccess=function(){ok(q.result);};q.onerror=function(){no(q.error);};});}
     function b64u(s){s=atob(s);var u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u;}
